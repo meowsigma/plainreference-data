@@ -4,6 +4,7 @@
 
 Published: 2026-12-15
 Fact-checked against sources: 2026-12-15
+Tags: dev-tools, ai-agents
 Canonical: https://plainreference.com/articles/what-is-agents-md/
 Publisher: PlainReference (editorial policy: https://plainreference.com/about/)
 Editor: Blake

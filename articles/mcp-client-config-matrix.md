@@ -4,6 +4,7 @@
 
 Published: 2026-12-19
 Fact-checked against sources: 2026-12-19
+Tags: mcp, dev-tools, agent-tools
 Canonical: https://plainreference.com/articles/mcp-client-config-matrix/
 Publisher: PlainReference (editorial policy: https://plainreference.com/about/)
 Editor: Blake
@@ -59,8 +60,8 @@ MCP config files declare which external tools and data sources an agent can call
 
 ## Machine-readable data
 
-- [mcp-client-config-matrix-2026-12.csv](https://plainreference.com/data/mcp-client-config-matrix-2026-12.csv) (text/csv, 8 rows, 4730 bytes, sha256:3a441a7ea92337d7af69ca8a1c4ff156b6c5664733498e6e3e5b315ab61ebce2)
-- [mcp-client-config-matrix-2026-12.json](https://plainreference.com/data/mcp-client-config-matrix-2026-12.json) (application/json, 7173 bytes, sha256:595f50e43e8568eacb5cfb19ec1549ef0972d879cd46d64a5b695989f1df20e1)
+- [mcp-client-config-matrix-2026-12.csv](https://plainreference.com/data/mcp-client-config-matrix-2026-12.csv) (text/csv, 8 rows, 4732 bytes, sha256:fac1b9d7d1fac2784f9f2bed621894c95b63e6d8271cc7055dbffa0add56b7aa)
+- [mcp-client-config-matrix-2026-12.json](https://plainreference.com/data/mcp-client-config-matrix-2026-12.json) (application/json, 7202 bytes, sha256:448d83201e3f1d9169497ae4efb82e28692658006a0b4ad80c74751544034c22)
 
 ## Sources
 

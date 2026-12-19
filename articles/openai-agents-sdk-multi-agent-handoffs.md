@@ -4,6 +4,7 @@
 
 Published: 2026-12-15 · Updated: 2026-12-19
 Fact-checked against sources: 2026-12-19
+Tags: multi-agent, ai-agents
 Canonical: https://plainreference.com/articles/openai-agents-sdk-multi-agent-handoffs/
 Publisher: PlainReference (editorial policy: https://plainreference.com/about/)
 Editor: Blake

@@ -1,5 +1,6 @@
 {
   "dataset": "mcp-client-config-matrix-2026-12",
+  "schema_version": "1.1",
   "verified_date": "2026-12-19",
   "count": 8,
   "clients": [
@@ -63,7 +64,7 @@
       "project_config_path": "Native Copilot: .mcp.json; Deprecated Local harness: .vscode/mcp.json",
       "transports_documented": "stdio, http (Streamable HTTP), sse (legacy)",
       "streamable_http_type_field": "http (native Copilot); deprecated Local harness tries Streamable HTTP then falls back to SSE",
-      "cli_add_command": "Native Copilot: UI guided flow; Deprecated Local harness only: code --add-mcp <json>",
+      "cli_add_command": "Native Copilot: UI guided flow; Deprecated Local harness only: code --add-mcp '<json>'",
       "oauth_support": "Supported (flat oauthClientId in native Copilot format)",
       "verified_date": "2026-12-19",
       "primary_doc_url": "https://code.visualstudio.com/docs/agents/reference/mcp-configuration.md"

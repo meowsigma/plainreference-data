@@ -4,6 +4,7 @@
 
 Published: 2026-12-03
 Fact-checked against sources: 2026-12-03
+Tags: mcp, ai-agents
 Canonical: https://plainreference.com/articles/mcp-tools-vs-resources-vs-prompts/
 Publisher: PlainReference (editorial policy: https://plainreference.com/about/)
 Editor: Blake

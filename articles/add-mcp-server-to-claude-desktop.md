@@ -4,6 +4,7 @@
 
 Published: 2026-11-23
 Fact-checked against sources: 2026-11-23
+Tags: mcp, dev-tools
 Canonical: https://plainreference.com/articles/add-mcp-server-to-claude-desktop/
 Publisher: PlainReference (editorial policy: https://plainreference.com/about/)
 Editor: Blake

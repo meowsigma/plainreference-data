@@ -1,7 +1,7 @@
 {
   "name": "PlainReference Datasets",
   "url": "https://plainreference.com/datasets/",
-  "generated": "2026-12-19",
+  "latest_content_date": "2026-12-19",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "datasets": [
     {
@@ -22,8 +22,8 @@
           "url": "https://plainreference.com/data/ai-crawler-user-agents-2026-12.csv",
           "name": "ai-crawler-user-agents-2026-12.csv",
           "encodingFormat": "text/csv",
-          "bytes": 6590,
-          "sha256": "892d891ad2e41669a6587bf60123198734459a5f613d2c1efd4024c0d9ca578f",
+          "bytes": 6635,
+          "sha256": "be1c80b03b947c66582d5b4525838bc913ef7affadc2437dfc03435c3fe3cf89",
           "rows": 27
         },
         {
@@ -31,8 +31,8 @@
           "url": "https://plainreference.com/data/ai-crawler-user-agents-2026-12.json",
           "name": "ai-crawler-user-agents-2026-12.json",
           "encodingFormat": "application/json",
-          "bytes": 12324,
-          "sha256": "79566b1ef0115e83ffc24b907360bc66328d9cb6edd32192856e83ebca583be0"
+          "bytes": 13242,
+          "sha256": "580102489aa3e61fd0bdd2fda9371cb878125638d40cd0b50b113caa58f46369"
         }
       ]
     },
@@ -55,8 +55,8 @@
           "url": "https://plainreference.com/data/mcp-client-config-matrix-2026-12.csv",
           "name": "mcp-client-config-matrix-2026-12.csv",
           "encodingFormat": "text/csv",
-          "bytes": 4730,
-          "sha256": "3a441a7ea92337d7af69ca8a1c4ff156b6c5664733498e6e3e5b315ab61ebce2",
+          "bytes": 4732,
+          "sha256": "fac1b9d7d1fac2784f9f2bed621894c95b63e6d8271cc7055dbffa0add56b7aa",
           "rows": 8
         },
         {
@@ -64,8 +64,8 @@
           "url": "https://plainreference.com/data/mcp-client-config-matrix-2026-12.json",
           "name": "mcp-client-config-matrix-2026-12.json",
           "encodingFormat": "application/json",
-          "bytes": 7173,
-          "sha256": "595f50e43e8568eacb5cfb19ec1549ef0972d879cd46d64a5b695989f1df20e1"
+          "bytes": 7202,
+          "sha256": "448d83201e3f1d9169497ae4efb82e28692658006a0b4ad80c74751544034c22"
         }
       ]
     },

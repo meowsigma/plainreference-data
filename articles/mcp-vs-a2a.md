@@ -4,6 +4,7 @@
 
 Published: 2026-12-14
 Fact-checked against sources: 2026-12-14
+Tags: mcp, multi-agent
 Canonical: https://plainreference.com/articles/mcp-vs-a2a/
 Publisher: PlainReference (editorial policy: https://plainreference.com/about/)
 Editor: Blake

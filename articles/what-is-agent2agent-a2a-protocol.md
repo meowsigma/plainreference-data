@@ -4,6 +4,7 @@
 
 Published: 2026-12-06
 Fact-checked against sources: 2026-12-06
+Tags: ai-agents, multi-agent
 Canonical: https://plainreference.com/articles/what-is-agent2agent-a2a-protocol/
 Publisher: PlainReference (editorial policy: https://plainreference.com/about/)
 Editor: Blake

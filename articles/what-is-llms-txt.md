@@ -4,6 +4,7 @@
 
 Published: 2026-11-22
 Fact-checked against sources: 2026-11-22
+Tags: web-indexing
 Canonical: https://plainreference.com/articles/what-is-llms-txt/
 Publisher: PlainReference (editorial policy: https://plainreference.com/about/)
 Editor: Blake

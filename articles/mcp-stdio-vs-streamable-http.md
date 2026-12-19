@@ -4,6 +4,7 @@
 
 Published: 2026-12-02
 Fact-checked against sources: 2026-12-02
+Tags: mcp, ai-agents
 Canonical: https://plainreference.com/articles/mcp-stdio-vs-streamable-http/
 Publisher: PlainReference (editorial policy: https://plainreference.com/about/)
 Editor: Blake

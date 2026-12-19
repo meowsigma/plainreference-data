@@ -1,5 +1,6 @@
 {
   "dataset": "ai-crawler-user-agents-2026-12",
+  "schema_version": "1.1",
   "verified_date": "2026-12-19",
   "count": 27,
   "crawlers": [
@@ -10,6 +11,7 @@
       "respects_robots_txt": "Yes",
       "robots_caveat": "Independent from OAI-SearchBot",
       "ip_verification_url": "https://openai.com/gptbot.json",
+      "verification_note": null,
       "primary_doc_url": "https://developers.openai.com/api/docs/bots",
       "verified_date": "2026-12-19"
     },
@@ -20,6 +22,7 @@
       "respects_robots_txt": "Yes",
       "robots_caveat": "~24h propagation for search results; opted-out sites can still appear as navigational links",
       "ip_verification_url": "https://openai.com/searchbot.json",
+      "verification_note": null,
       "primary_doc_url": "https://developers.openai.com/api/docs/bots",
       "verified_date": "2026-12-19"
     },
@@ -30,6 +33,7 @@
       "respects_robots_txt": "May not apply",
       "robots_caveat": "User-initiated fetch; robots.txt rules may not apply; not used for Search indexing",
       "ip_verification_url": "https://openai.com/chatgpt-user.json",
+      "verification_note": null,
       "primary_doc_url": "https://developers.openai.com/api/docs/bots",
       "verified_date": "2026-12-19"
     },
@@ -40,6 +44,7 @@
       "respects_robots_txt": "Not stated",
       "robots_caveat": "Visits ad-submitted pages only; not used to train foundation models",
       "ip_verification_url": "https://openai.com/adsbot.json",
+      "verification_note": null,
       "primary_doc_url": "https://developers.openai.com/api/docs/bots",
       "verified_date": "2026-12-19"
     },
@@ -50,6 +55,7 @@
       "respects_robots_txt": "Yes",
       "robots_caveat": "Supports Crawl-delay; began recognizing IETF aipref training signal Oct 30, 2026 (robots.txt takes priority)",
       "ip_verification_url": "https://claude.com/crawling/bots.json",
+      "verification_note": null,
       "primary_doc_url": "https://privacy.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
       "verified_date": "2026-12-19"
     },
@@ -60,6 +66,7 @@
       "respects_robots_txt": "Yes",
       "robots_caveat": "Honors robots.txt directives",
       "ip_verification_url": "https://claude.com/crawling/bots.json",
+      "verification_note": null,
       "primary_doc_url": "https://privacy.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
       "verified_date": "2026-12-19"
     },
@@ -70,6 +77,7 @@
       "respects_robots_txt": "Yes",
       "robots_caveat": "Disallowing may reduce visibility for user-directed web search",
       "ip_verification_url": "https://claude.com/crawling/bots.json",
+      "verification_note": null,
       "primary_doc_url": "https://privacy.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
       "verified_date": "2026-12-19"
     },
@@ -80,6 +88,7 @@
       "respects_robots_txt": "Not stated",
       "robots_caveat": "Real browser on Anthropic infrastructure acting on user behalf",
       "ip_verification_url": "https://claude.com/.well-known/sail",
+      "verification_note": null,
       "primary_doc_url": "https://support.claude.com/en/articles/18234133-how-do-anthropic-hosted-browsers-identify-themselves-when-they-browse-the-web-on-a-user-s-behalf",
       "verified_date": "2026-12-19"
     },
@@ -90,6 +99,7 @@
       "respects_robots_txt": "Yes",
       "robots_caveat": "Not used for AI foundation model training; up to 24h propagation",
       "ip_verification_url": "https://www.perplexity.ai/perplexitybot.json",
+      "verification_note": null,
       "primary_doc_url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
       "verified_date": "2026-12-19"
     },
@@ -100,6 +110,7 @@
       "respects_robots_txt": "Generally ignores",
       "robots_caveat": "User-requested fetch; not used for crawling or training",
       "ip_verification_url": "https://www.perplexity.ai/perplexity-user.json",
+      "verification_note": null,
       "primary_doc_url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
       "verified_date": "2026-12-19"
     },
@@ -110,6 +121,7 @@
       "respects_robots_txt": "Yes",
       "robots_caveat": "Always respects robots.txt for automatic crawls",
       "ip_verification_url": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json",
+      "verification_note": null,
       "primary_doc_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
       "verified_date": "2026-12-19"
     },
@@ -119,7 +131,8 @@
       "role": "Product control token (training & non-Search grounding)",
       "respects_robots_txt": "Control token",
       "robots_caveat": "No separate HTTP UA string; does not impact Google Search inclusion or ranking",
-      "ip_verification_url": "Uses existing Google crawler UAs",
+      "ip_verification_url": null,
+      "verification_note": "Uses existing Google crawler UAs",
       "primary_doc_url": "https://developers.google.com/crawling/docs/google-extended",
       "verified_date": "2026-12-19"
     },
@@ -130,6 +143,7 @@
       "respects_robots_txt": "Yes",
       "robots_caveat": "Responds to Google-CloudVertexBot and Googlebot; no effect on Google Search",
       "ip_verification_url": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json",
+      "verification_note": null,
       "primary_doc_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
       "verified_date": "2026-12-19"
     },
@@ -140,6 +154,7 @@
       "respects_robots_txt": "Yes",
       "robots_caveat": "Falls back to Googlebot rules if Applebot omitted; ignores crawl-delay",
       "ip_verification_url": "https://search.developer.apple.com/applebot.json",
+      "verification_note": null,
       "primary_doc_url": "https://support.apple.com/en-us/119829",
       "verified_date": "2026-12-19"
     },
@@ -149,7 +164,8 @@
       "role": "Product control token (foundation model training)",
       "respects_robots_txt": "Control token",
       "robots_caveat": "Does not crawl webpages; opting out does not affect Search inclusion or ranking",
-      "ip_verification_url": "Does not crawl",
+      "ip_verification_url": null,
+      "verification_note": "Does not crawl",
       "primary_doc_url": "https://support.apple.com/en-us/119829",
       "verified_date": "2026-12-19"
     },
@@ -159,7 +175,8 @@
       "role": "Training & direct product indexing",
       "respects_robots_txt": "Yes",
       "robots_caveat": "Up to 24h propagation",
-      "ip_verification_url": "Not published on docs page",
+      "ip_verification_url": null,
+      "verification_note": "Not published on docs page",
       "primary_doc_url": "https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers",
       "verified_date": "2026-12-19"
     },
@@ -169,7 +186,8 @@
       "role": "Live user fetch & agentic tasks",
       "respects_robots_txt": "May bypass",
       "robots_caveat": "Fetches links at user request; may bypass robots.txt",
-      "ip_verification_url": "Not published on docs page",
+      "ip_verification_url": null,
+      "verification_note": "Not published on docs page",
       "primary_doc_url": "https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers",
       "verified_date": "2026-12-19"
     },
@@ -179,7 +197,8 @@
       "role": "AI search indexing",
       "respects_robots_txt": "Yes",
       "robots_caveat": "Used to cite and link content in Meta AI products",
-      "ip_verification_url": "Not published on docs page",
+      "ip_verification_url": null,
+      "verification_note": "Not published on docs page",
       "primary_doc_url": "https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers",
       "verified_date": "2026-12-19"
     },
@@ -190,6 +209,7 @@
       "respects_robots_txt": "Yes",
       "robots_caveat": "Honors RFC 9309 and meta noarchive; caches robots.txt up to 30 days; ignores crawl-delay",
       "ip_verification_url": "https://amzndevresources.com/amazonbot/amazonbot-ip-addresses.json",
+      "verification_note": null,
       "primary_doc_url": "https://developer.amazon.com/docs/amazonbot/amazonbot",
       "verified_date": "2026-12-19"
     },
@@ -200,6 +220,7 @@
       "respects_robots_txt": "Yes",
       "robots_caveat": "If omitted, follows directives for other search bots; does not train gen-AI models",
       "ip_verification_url": "https://amzndevresources.com/amazonbot/searchbot-ip-addresses.json",
+      "verification_note": null,
       "primary_doc_url": "https://developer.amazon.com/docs/amazonbot/amazonbot",
       "verified_date": "2026-12-19"
     },
@@ -210,6 +231,7 @@
       "respects_robots_txt": "May not follow all",
       "robots_caveat": "User-initiated; may not follow all robots.txt directives; does not train gen-AI models",
       "ip_verification_url": "https://amzndevresources.com/amazonbot/amznuser-ip-addresses.json",
+      "verification_note": null,
       "primary_doc_url": "https://developer.amazon.com/docs/amazonbot/amazonbot",
       "verified_date": "2026-12-19"
     },
@@ -220,6 +242,7 @@
       "respects_robots_txt": "Yes",
       "robots_caveat": "Governs which sites Vibe user actions can access; not automatic crawling or training",
       "ip_verification_url": "https://mistral.ai/mistralai-user-ips.json",
+      "verification_note": null,
       "primary_doc_url": "https://docs.mistral.ai/robots",
       "verified_date": "2026-12-19"
     },
@@ -230,6 +253,7 @@
       "respects_robots_txt": "Yes",
       "robots_caveat": "Automated indexing only; not used for generative AI training",
       "ip_verification_url": "https://mistral.ai/mistralai-index-ips.json",
+      "verification_note": null,
       "primary_doc_url": "https://docs.mistral.ai/robots",
       "verified_date": "2026-12-19"
     },
@@ -239,7 +263,8 @@
       "role": "Training",
       "respects_robots_txt": "Yes",
       "robots_caveat": "Builds training datasets for Mistral generative AI models",
-      "ip_verification_url": "Not published on docs page",
+      "ip_verification_url": null,
+      "verification_note": "Not published on docs page",
       "primary_doc_url": "https://docs.mistral.ai/robots",
       "verified_date": "2026-12-19"
     },
@@ -250,6 +275,7 @@
       "respects_robots_txt": "Yes",
       "robots_caveat": "Web crawler for DuckDuckGo Search",
       "ip_verification_url": "https://duckduckgo.com/duckduckbot.json",
+      "verification_note": null,
       "primary_doc_url": "https://duckduckgo.com/duckduckgo-help-pages/results/duckduckbot",
       "verified_date": "2026-12-19"
     },
@@ -260,6 +286,7 @@
       "respects_robots_txt": "Yes",
       "robots_caveat": "72h propagation; not used to train AI models; opting out does not impact organic rankings",
       "ip_verification_url": "https://duckduckgo.com/duckassistbot.json",
+      "verification_note": null,
       "primary_doc_url": "https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot",
       "verified_date": "2026-12-19"
     },
@@ -270,6 +297,7 @@
       "respects_robots_txt": "Yes",
       "robots_caveat": "Also supports Common Crawl Opt-Out Registry and IPv4 rDNS verification",
       "ip_verification_url": "https://index.commoncrawl.org/ccbot.json",
+      "verification_note": null,
       "primary_doc_url": "https://commoncrawl.org/ccbot",
       "verified_date": "2026-12-19"
     }

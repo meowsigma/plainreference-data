@@ -4,6 +4,7 @@
 
 Published: 2026-11-15 · Updated: 2026-11-16
 Fact-checked against sources: 2026-11-16
+Tags: agent-tools, multi-agent, mcp
 Canonical: https://plainreference.com/articles/what-is-botsesh/
 Publisher: PlainReference (editorial policy: https://plainreference.com/about/)
 Editor: Blake

@@ -4,6 +4,7 @@
 
 Published: 2026-11-15
 Fact-checked against sources: 2026-11-15
+Tags: mcp, ai-agents, dev-tools
 Canonical: https://plainreference.com/articles/what-is-model-context-protocol-mcp/
 Publisher: PlainReference (editorial policy: https://plainreference.com/about/)
 Editor: Blake

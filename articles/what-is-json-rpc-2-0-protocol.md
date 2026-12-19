@@ -4,6 +4,7 @@
 
 Published: 2026-12-14
 Fact-checked against sources: 2026-12-14
+Tags: dev-tools
 Canonical: https://plainreference.com/articles/what-is-json-rpc-2-0-protocol/
 Publisher: PlainReference (editorial policy: https://plainreference.com/about/)
 Editor: Blake

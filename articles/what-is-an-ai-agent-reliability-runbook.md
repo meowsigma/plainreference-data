@@ -4,6 +4,7 @@
 
 Published: 2026-12-08
 Fact-checked against sources: 2026-12-08
+Tags: ai-agents, local-ai
 Canonical: https://plainreference.com/articles/what-is-an-ai-agent-reliability-runbook/
 Publisher: PlainReference (editorial policy: https://plainreference.com/about/)
 Editor: Blake

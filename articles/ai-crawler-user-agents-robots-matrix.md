@@ -4,6 +4,7 @@
 
 Published: 2026-12-19
 Fact-checked against sources: 2026-12-19
+Tags: web-indexing, ai-agents
 Canonical: https://plainreference.com/articles/ai-crawler-user-agents-robots-matrix/
 Publisher: PlainReference (editorial policy: https://plainreference.com/about/)
 Editor: Blake
@@ -111,8 +112,8 @@ Crawler policies govern how automated fetchers read public pages, whereas site-l
 
 ## Machine-readable data
 
-- [ai-crawler-user-agents-2026-12.csv](https://plainreference.com/data/ai-crawler-user-agents-2026-12.csv) (text/csv, 27 rows, 6590 bytes, sha256:892d891ad2e41669a6587bf60123198734459a5f613d2c1efd4024c0d9ca578f)
-- [ai-crawler-user-agents-2026-12.json](https://plainreference.com/data/ai-crawler-user-agents-2026-12.json) (application/json, 12324 bytes, sha256:79566b1ef0115e83ffc24b907360bc66328d9cb6edd32192856e83ebca583be0)
+- [ai-crawler-user-agents-2026-12.csv](https://plainreference.com/data/ai-crawler-user-agents-2026-12.csv) (text/csv, 27 rows, 6635 bytes, sha256:be1c80b03b947c66582d5b4525838bc913ef7affadc2437dfc03435c3fe3cf89)
+- [ai-crawler-user-agents-2026-12.json](https://plainreference.com/data/ai-crawler-user-agents-2026-12.json) (application/json, 13242 bytes, sha256:580102489aa3e61fd0bdd2fda9371cb878125638d40cd0b50b113caa58f46369)
 
 ## Sources
 

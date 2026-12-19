@@ -4,6 +4,7 @@
 
 Published: 2026-11-16 · Updated: 2026-12-19
 Fact-checked against sources: 2026-12-19
+Tags: local-ai, llms
 Canonical: https://plainreference.com/articles/rtx-3090-local-llm-speed-benchmarks-november/
 Publisher: PlainReference (editorial policy: https://plainreference.com/about/)
 Editor: Blake

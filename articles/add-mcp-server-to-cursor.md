@@ -4,6 +4,7 @@
 
 Published: 2026-11-30
 Fact-checked against sources: 2026-11-30
+Tags: mcp, dev-tools
 Canonical: https://plainreference.com/articles/add-mcp-server-to-cursor/
 Publisher: PlainReference (editorial policy: https://plainreference.com/about/)
 Editor: Blake
