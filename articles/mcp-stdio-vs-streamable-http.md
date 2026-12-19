@@ -66,7 +66,7 @@ Because HTTP servers accept network traffic, the spec attaches three warnings to
 
 Implementers may add their own transports for special environments. The rules are short: preserve the JSON-RPC message format and the lifecycle the spec defines, and document the connection and message-exchange pattern so others can interoperate. 
 
-If you are new to the protocol itself, start with [What is the Model Context Protocol (MCP)?](/articles/what-is-model-context-protocol-mcp/), and see [How to add an MCP server to Claude Desktop](/articles/add-mcp-server-to-claude-desktop/) for a worked stdio setup.
+If you are new to the protocol itself, start with [What is the Model Context Protocol (MCP)?](https://plainreference.com/articles/what-is-model-context-protocol-mcp/), and see [How to add an MCP server to Claude Desktop](https://plainreference.com/articles/add-mcp-server-to-claude-desktop/) for a worked stdio setup.
 
 ## Sources
 

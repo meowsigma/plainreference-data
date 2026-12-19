@@ -10,7 +10,7 @@ Editor: Blake
 
 One RTX 3090 workstation recorded 75.3–94.0 generated tokens per second across 36 short-prompt measurements of Qwen3.8-Flash-Next-FP4-Local-QAD on November 4, 2026. Two Strata settings together increased mean decode speed on both prompts in each of three adjacent control/comparison pairs. This dataset is the site's editor's own original measurement set, self-reported from his own workstation, not manufacturer benchmarks or estimates.
 
-The result is deliberately narrow: one model, one locally patched engine, one workstation and two writing prompts. It is not a ranking of local models, and it does not mean every RTX 3090 will deliver the same speed. The [downloadable CSV](/data/rtx3090-local-llm-benchmarks-2026-11.csv) contains the individual measured rates rather than just the fastest result.
+The result is deliberately narrow: one model, one locally patched engine, one workstation and two writing prompts. It is not a ranking of local models, and it does not mean every RTX 3090 will deliver the same speed. The [downloadable CSV](https://plainreference.com/data/rtx3090-local-llm-benchmarks-2026-11.csv) contains the individual measured rates rather than just the fastest result.
 
 ## Key results: the same model with two settings changed
 
@@ -60,7 +60,7 @@ In the CSV, `context_tokens` means the actual input prompt size, recorded as nat
 
 ## Dataset provenance and scope
 
-The dataset contains **36 individual decode measurements**, dated from the `engine_start_utc` notes of November 4, 2026. Public record labels such as `R10-CTL-A:perf0-r0` identify the round, arm, prompt and repetition without exposing machine addresses or private storage locations. The editor states that the underlying result records, saved launch configurations and matching engine logs are retained; a manifest of their paths, sizes and SHA-256 digests is published at [/data/rtx3090-benchmark-manifest-2026-11.json](/data/rtx3090-benchmark-manifest-2026-11.json).
+The dataset contains **36 individual decode measurements**, dated from the `engine_start_utc` notes of November 4, 2026. Public record labels such as `R10-CTL-A:perf0-r0` identify the round, arm, prompt and repetition without exposing machine addresses or private storage locations. The editor states that the underlying result records, saved launch configurations and matching engine logs are retained; a manifest of their paths, sizes and SHA-256 digests is published at [/data/rtx3090-benchmark-manifest-2026-11.json](https://plainreference.com/data/rtx3090-benchmark-manifest-2026-11.json).
 
 The CSV notes preserve the completion budget, configured capacity, arm settings, record label, the full measured prompt texts, the request parameters, warmup and repetition counts, engine-start times and the cache and VNNI lane facts. The table above is calculated from those rows; it adds no synthetic throughput samples. Prefill rates and peak VRAM usage are not included in this release because they are not the selected measurement question. The dataset is a documented subset of an existing tuning round, not an exhaustive archive of every model attempted on the workstation.
 
@@ -72,7 +72,7 @@ This is one machine and one dated tuning round, with three repetitions per promp
 
 The prompts are short, single-request writing tasks. These data do not establish long-context generation speed, concurrent serving capacity, tool-call reliability, reasoning quality, energy efficiency or equivalence to a higher-precision checkpoint. No fidelity conclusion follows from a higher decode rate.
 
-The useful finding is that the recorded two-setting combination repeatedly improved this particular deployment's short-prompt decode speed. The equally useful caution is that the same hardware and model produced different rates across prompts and starts. A reproducible speed claim needs the model format, actual prompt depth, engine identity and repeat structure—not just the GPU name. For how this same workstation is monitored 24/7 with scheduled probes, see [what an AI agent reliability runbook covers](/articles/what-is-an-ai-agent-reliability-runbook/), and for connecting a local model to external tools, see [the plain explanation of MCP](/articles/what-is-model-context-protocol-mcp/).
+The useful finding is that the recorded two-setting combination repeatedly improved this particular deployment's short-prompt decode speed. The equally useful caution is that the same hardware and model produced different rates across prompts and starts. A reproducible speed claim needs the model format, actual prompt depth, engine identity and repeat structure—not just the GPU name. For how this same workstation is monitored 24/7 with scheduled probes, see [what an AI agent reliability runbook covers](https://plainreference.com/articles/what-is-an-ai-agent-reliability-runbook/), and for connecting a local model to external tools, see [the plain explanation of MCP](https://plainreference.com/articles/what-is-model-context-protocol-mcp/).
 
 ## Machine-readable data
 

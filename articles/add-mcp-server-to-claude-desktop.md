@@ -10,7 +10,7 @@ Editor: Blake
 
 To add a local MCP server to Claude Desktop, open the app's configuration file `claude_desktop_config.json`, add an entry for the server under the top-level `mcpServers` key, save the file, then quit Claude Desktop completely and start it again. Claude Desktop launches the server itself as a subprocess and talks to it over stdin/stdout, so you do not run the server yourself. Servers that run somewhere else on the internet are added a different way, as custom connectors in Settings, not in this file.
 
-This guide follows the official Model Context Protocol quickstart, which uses Claude Desktop as its example client, plus the reference-servers repository maintained by the MCP steering group. If you do not know what MCP is yet, read [What is the Model Context Protocol (MCP)?](/articles/what-is-model-context-protocol-mcp/) first.
+This guide follows the official Model Context Protocol quickstart, which uses Claude Desktop as its example client, plus the reference-servers repository maintained by the MCP steering group. If you do not know what MCP is yet, read [What is the Model Context Protocol (MCP)?](https://plainreference.com/articles/what-is-model-context-protocol-mcp/) first.
 
 ## What you need installed first
 

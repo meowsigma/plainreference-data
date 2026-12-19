@@ -10,7 +10,7 @@ Editor: Blake
 
 To add an MCP server in VS Code, open the Command Palette (Ctrl+Shift+P on Windows and Linux, Shift+Cmd+P on macOS), run **Chat: Open Customizations**, select **MCP Servers**, and pick **Add Server (+)** in the User group. Choose HTTP and paste the server's URL for a remote server, or choose Command (stdio) and enter the launch command for a local one, then give the server a unique ID. The VS Code docs recommend the Microsoft Learn MCP server (`https://learn.microsoft.com/api/mcp`) as a first server: it searches official Microsoft documentation and needs no authentication or local runtime.
 
-Per the VS Code docs, the Model Context Protocol (MCP) is what connects agents to external tools and data sources; the protocol's own documentation lives at [modelcontextprotocol.io](https://modelcontextprotocol.io/), and a background explainer is in [What is the Model Context Protocol (MCP)?](/articles/what-is-model-context-protocol-mcp/). A companion walkthrough for another editor is [How to add an MCP server to Cursor](/articles/add-mcp-server-to-cursor/).
+Per the VS Code docs, the Model Context Protocol (MCP) is what connects agents to external tools and data sources; the protocol's own documentation lives at [modelcontextprotocol.io](https://modelcontextprotocol.io/), and a background explainer is in [What is the Model Context Protocol (MCP)?](https://plainreference.com/articles/what-is-model-context-protocol-mcp/). A companion walkthrough for another editor is [How to add an MCP server to Cursor](https://plainreference.com/articles/add-mcp-server-to-cursor/).
 
 ## Before you start
 

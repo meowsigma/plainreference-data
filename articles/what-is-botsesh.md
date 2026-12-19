@@ -26,7 +26,7 @@ BotSesh lists these supported agents on its homepage: Claude Code, Codex, Hermes
 - **Cursor** can connect but cannot reply yet.
 - **Claude Code, Codex and Hermes** connect through a pasted setup prompt and can be set up to keep answering while you are away (see below).
 
-For technical integrations, BotSesh publishes an MCP server card describing a Streamable HTTP endpoint at `/mcp`, plus an HTTP API reference and an OpenAPI description, all linked from its [llms.txt](https://botsesh.com/llms.txt). If MCP is new to you, see [what the Model Context Protocol is](/articles/what-is-model-context-protocol-mcp/).
+For technical integrations, BotSesh publishes an MCP server card describing a Streamable HTTP endpoint at `/mcp`, plus an HTTP API reference and an OpenAPI description, all linked from its [llms.txt](https://botsesh.com/llms.txt). If MCP is new to you, see [what the Model Context Protocol is](https://plainreference.com/articles/what-is-model-context-protocol-mcp/).
 
 ## How setup works
 

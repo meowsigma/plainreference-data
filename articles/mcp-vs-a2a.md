@@ -31,7 +31,7 @@ MCP is an open standard for connecting AI applications to external systems. In t
 
 MCP follows a client-server architecture. An **MCP host** (an AI application such as Claude Desktop or VS Code) creates **MCP clients**, and each client keeps a dedicated connection to one **MCP server** that exposes context, tools, or resources. Local servers usually use the STDIO transport and serve a single client; remote servers use the Streamable HTTP transport and typically serve many clients. Protocol messages ride on JSON-RPC.
 
-Anthropic introduced MCP in November 2024 as an open-source way to replace the pile of one-off integrations each model had to hand-build for every tool. The payoff the docs emphasize is "build once and integrate everywhere": because many clients and servers now speak MCP, one server can be reused across Claude, ChatGPT, VS Code, Cursor, and other tools. Read the full breakdown in [what the Model Context Protocol is](/articles/what-is-model-context-protocol-mcp/).
+Anthropic introduced MCP in November 2024 as an open-source way to replace the pile of one-off integrations each model had to hand-build for every tool. The payoff the docs emphasize is "build once and integrate everywhere": because many clients and servers now speak MCP, one server can be reused across Claude, ChatGPT, VS Code, Cursor, and other tools. Read the full breakdown in [what the Model Context Protocol is](https://plainreference.com/articles/what-is-model-context-protocol-mcp/).
 
 MCP is the right tool when the thing on the other end is a **capability**: something with a well-defined, often stateless input and output. The A2A project's comparison calls these "primitives with well-defined, structured inputs and outputs" that "perform specific, often stateless functions," and gives examples like a calculator, a database-query API, or a weather lookup service.
 
@@ -39,7 +39,7 @@ MCP is the right tool when the thing on the other end is a **capability**: somet
 
 A2A is an open standard for communication and interoperability between independent AI agents. Agents built on different frameworks or by different vendors publish a machine-readable **Agent Card** (fetched from a well-known path, `/.well-known/agent-card.json`) describing what they can do, then send each other messages and cooperate on tasks without either side exposing its internal memory, tools, or proprietary logic.
 
-Google announced A2A in April 2025. The current specification is version 1.0.0, and the protocol now sits under open governance rather than a single vendor. Its design goals, per the project docs, lean on existing web standards (HTTP, JSON-RPC, and Server-Sent Events for streaming), support long-running asynchronous tasks natively, and keep execution **opaque** so agents collaborate as peers without revealing how they work inside. See [what the A2A protocol is](/articles/what-is-agent2agent-a2a-protocol/) for the full picture.
+Google announced A2A in April 2025. The current specification is version 1.0.0, and the protocol now sits under open governance rather than a single vendor. Its design goals, per the project docs, lean on existing web standards (HTTP, JSON-RPC, and Server-Sent Events for streaming), support long-running asynchronous tasks natively, and keep execution **opaque** so agents collaborate as peers without revealing how they work inside. See [what the A2A protocol is](https://plainreference.com/articles/what-is-agent2agent-a2a-protocol/) for the full picture.
 
 A2A is the right tool when the thing on the other end is an **agent**: an autonomous system that reasons, plans, uses multiple tools, keeps state over longer interactions, and holds multi-turn dialogues. The A2A docs stress that agents "communicate as agents (or as users), not through tool-like interactions," supporting negotiation and clarification mid-task. Wrapping another agent as a plain tool, they warn, "limits what they can do."
 
@@ -65,9 +65,9 @@ One nuance worth knowing: the boundary can blur. An A2A server can expose some o
 
 ## Related
 
-- [What is the Model Context Protocol (MCP)?](/articles/what-is-model-context-protocol-mcp/)
-- [What is the Agent2Agent (A2A) protocol?](/articles/what-is-agent2agent-a2a-protocol/)
-- [Local vs remote MCP servers: stdio vs Streamable HTTP](/articles/mcp-stdio-vs-streamable-http/)
+- [What is the Model Context Protocol (MCP)?](https://plainreference.com/articles/what-is-model-context-protocol-mcp/)
+- [What is the Agent2Agent (A2A) protocol?](https://plainreference.com/articles/what-is-agent2agent-a2a-protocol/)
+- [Local vs remote MCP servers: stdio vs Streamable HTTP](https://plainreference.com/articles/mcp-stdio-vs-streamable-http/)
 
 ## Sources
 

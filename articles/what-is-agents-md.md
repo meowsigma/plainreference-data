@@ -60,7 +60,7 @@ Other tools have their own knobs. To point Aider at the file, add `read: AGENTS.
 
 AGENTS.md emerged from collaboration across several AI coding tool vendors, including OpenAI Codex, Amp, Jules from Google, Cursor, and Factory. The format's repository, [agentsmd/agents.md](https://github.com/agentsmd/agents.md), was created in August 2025 under an MIT license and had roughly 26,000 stars by December 2026. The site states a commitment to maintaining it as an open format "regardless of which coding agent you use," now under Agentic AI Foundation (Linux Foundation) stewardship.
 
-It is worth distinguishing AGENTS.md from [llms.txt](/articles/what-is-llms-txt/), a file that solves a similar discoverability problem on the other side of the fence: llms.txt tells AI systems what a *website* contains, while AGENTS.md tells a coding agent how to work inside a *repository*. Neither is a ratified standard from a formal standards body; both are conventions backed by primary specifications that tools can adopt freely.
+It is worth distinguishing AGENTS.md from [llms.txt](https://plainreference.com/articles/what-is-llms-txt/), a file that solves a similar discoverability problem on the other side of the fence: llms.txt tells AI systems what a *website* contains, while AGENTS.md tells a coding agent how to work inside a *repository*. Neither is a ratified standard from a formal standards body; both are conventions backed by primary specifications that tools can adopt freely.
 
 ## Should you add one
 

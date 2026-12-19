@@ -10,7 +10,7 @@ Editor: Blake
 
 As of December 2026, AI operators separate web access into distinct roles: **model training** (`GPTBot`, `ClaudeBot`, `MistralAI-Training`), **search indexing** (`OAI-SearchBot`, `Claude-SearchBot`, `PerplexityBot`, `Meta-WebIndexer`, `Amzn-SearchBot`, `MistralAI-Index`), **real-time AI-assisted answers** (`DuckAssistBot`), **live user-initiated fetches** (`ChatGPT-User`, `Claude-User`, `Perplexity-User`, `Meta-ExternalFetcher`, `Amzn-User`, `MistralAI-User`), and **robots.txt product control tokens** that do not crawl webpages on their own (`Google-Extended` has no separate HTTP `User-Agent` string, and `Applebot-Extended` does not crawl webpages).
 
-The complete 27-token dataset is downloadable as [CSV](/data/ai-crawler-user-agents-2026-12.csv) and [JSON](/data/ai-crawler-user-agents-2026-12.json). Every token, role, `robots.txt` policy, and IP verification URL below was checked against the operator documentation listed in Sources on December 19, 2026.
+The complete 27-token dataset is downloadable as [CSV](https://plainreference.com/data/ai-crawler-user-agents-2026-12.csv) and [JSON](https://plainreference.com/data/ai-crawler-user-agents-2026-12.json). Every token, role, `robots.txt` policy, and IP verification URL below was checked against the operator documentation listed in Sources on December 19, 2026.
 
 ## Verified AI and search crawler matrix
 
@@ -107,7 +107,7 @@ User-agent: DuckAssistBot
 Allow: /
 ```
 
-Crawler policies govern how automated fetchers read public pages, whereas site-level index files such as [llms.txt](/articles/what-is-llms-txt/) summarize documentation paths, repository files such as [AGENTS.md](/articles/what-is-agents-md/) guide coding agents inside a codebase, and tool/agent protocols such as the [MCP client configuration matrix](/articles/mcp-client-config-matrix/), [Agent2Agent (A2A)](/articles/what-is-agent2agent-a2a-protocol/), and [BotSesh](/articles/what-is-botsesh/) govern direct tool calls and multi-agent rooms.
+Crawler policies govern how automated fetchers read public pages, whereas site-level index files such as [llms.txt](https://plainreference.com/articles/what-is-llms-txt/) summarize documentation paths, repository files such as [AGENTS.md](https://plainreference.com/articles/what-is-agents-md/) guide coding agents inside a codebase, and tool/agent protocols such as the [MCP client configuration matrix](https://plainreference.com/articles/mcp-client-config-matrix/), [Agent2Agent (A2A)](https://plainreference.com/articles/what-is-agent2agent-a2a-protocol/), and [BotSesh](https://plainreference.com/articles/what-is-botsesh/) govern direct tool calls and multi-agent rooms.
 
 ## Machine-readable data
 

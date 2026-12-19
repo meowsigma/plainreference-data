@@ -10,7 +10,7 @@ Editor: Blake
 
 To add an MCP server to Claude Code, run `claude mcp add` in your terminal from the project directory where you want the server available, choosing a transport with `--transport` (`http` for remote servers, or a local stdio command after a `--` separator). Claude Code writes the configuration immediately, then connects to the server when a session starts or when a tool is first called. You verify the result with `/mcp` inside a Claude Code session, or with `claude mcp list` in your shell.
 
-This guide follows the "Connect Claude Code to tools via MCP" page at code.claude.com, as of November 2026. If you are not sure what the Model Context Protocol itself is, read [What is the Model Context Protocol (MCP)?](/articles/what-is-model-context-protocol-mcp/) first. If you are configuring the desktop app rather than the CLI, the process is different: see [How to Add an MCP Server to Claude Desktop](/articles/add-mcp-server-to-claude-desktop/).
+This guide follows the "Connect Claude Code to tools via MCP" page at code.claude.com, as of November 2026. If you are not sure what the Model Context Protocol itself is, read [What is the Model Context Protocol (MCP)?](https://plainreference.com/articles/what-is-model-context-protocol-mcp/) first. If you are configuring the desktop app rather than the CLI, the process is different: see [How to Add an MCP Server to Claude Desktop](https://plainreference.com/articles/add-mcp-server-to-claude-desktop/).
 
 ## What you need first
 

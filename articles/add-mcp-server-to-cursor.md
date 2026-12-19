@@ -10,7 +10,7 @@ Editor: Blake
 
 To add an MCP server to Cursor, either install one from the Customize panel's marketplace with one click, or edit an `mcp.json` file by hand. A project-specific server goes in `.cursor/mcp.json` inside the project; a server you want in every project goes in `~/.cursor/mcp.json` in your home folder. Local servers are declared with a `command` (the `stdio` transport), remote servers with a `url`. Once a server is configured and enabled, Cursor uses the tools it exposes automatically when they are relevant.
 
-This guide follows Cursor's "Model Context Protocol (MCP)" documentation page (cursor.com/docs/mcp), as of November 2026. If you are not sure what the Model Context Protocol itself is, start with [What is the Model Context Protocol (MCP)?](/articles/what-is-model-context-protocol-mcp/). The same protocol is wired differently in other tools: see [How to Add an MCP Server to Claude Code](/articles/add-mcp-server-to-claude-code/) for the CLI route.
+This guide follows Cursor's "Model Context Protocol (MCP)" documentation page (cursor.com/docs/mcp), as of November 2026. If you are not sure what the Model Context Protocol itself is, start with [What is the Model Context Protocol (MCP)?](https://plainreference.com/articles/what-is-model-context-protocol-mcp/). The same protocol is wired differently in other tools: see [How to Add an MCP Server to Claude Code](https://plainreference.com/articles/add-mcp-server-to-claude-code/) for the CLI route.
 
 ## What Cursor supports
 

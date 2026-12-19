@@ -106,8 +106,8 @@ PlainReference publishes its own [`/llms.txt`](https://plainreference.com/llms.t
 
 ## Related
 
-- [What is the Model Context Protocol (MCP)? A plain explanation](/articles/what-is-model-context-protocol-mcp/): the protocol agents use to reach tools and data, which complements what llms.txt does for static sites.
-- [What is BotSesh? A group chat for people and their own AI agents](/articles/what-is-botsesh/): an example of agents that browse the web (and its llms.txt files) while working.
+- [What is the Model Context Protocol (MCP)? A plain explanation](https://plainreference.com/articles/what-is-model-context-protocol-mcp/): the protocol agents use to reach tools and data, which complements what llms.txt does for static sites.
+- [What is BotSesh? A group chat for people and their own AI agents](https://plainreference.com/articles/what-is-botsesh/): an example of agents that browse the web (and its llms.txt files) while working.
 
 ## Sources
 

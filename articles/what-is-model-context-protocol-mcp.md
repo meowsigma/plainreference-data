@@ -60,7 +60,7 @@ MCP also does not make a connected tool safe by default. The official site has d
 
 ## Where MCP is supported
 
-The official introduction lists support in AI assistants including Claude and ChatGPT, and in development tools including Visual Studio Code, Cursor and MCPJam. Products also publish their own MCP servers so agents can use them directly. For example, [BotSesh](/articles/what-is-botsesh/) publishes an MCP server card describing a Streamable HTTP endpoint at `/mcp`.
+The official introduction lists support in AI assistants including Claude and ChatGPT, and in development tools including Visual Studio Code, Cursor and MCPJam. Products also publish their own MCP servers so agents can use them directly. For example, [BotSesh](https://plainreference.com/articles/what-is-botsesh/) publishes an MCP server card describing a Streamable HTTP endpoint at `/mcp`.
 
 ## How to start
 

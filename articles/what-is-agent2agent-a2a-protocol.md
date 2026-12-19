@@ -10,7 +10,7 @@ Editor: Blake
 
 The Agent2Agent (A2A) Protocol is an open standard for communication and interoperability between independent AI agents. Agents built with different frameworks or by different vendors can publish a structured JSON "Agent Card" (a self-describing manifest) describing what they can do, send each other messages, and cooperate on stateful tasks without exposing their internal memory, tools, or proprietary logic. The current released specification version is 1.0.0, and as of December 2026 the protocol is governed as a Growth Stage project of the Agentic AI Foundation.
 
-A2A answers a different question than [the Model Context Protocol (MCP)](/articles/what-is-model-context-protocol-mcp/). MCP connects an agent to tools, APIs, and data. A2A connects an agent to other agents. The project's own documentation says to use both: MCP points down at tools and data, A2A runs horizontally between peer agents.
+A2A answers a different question than [the Model Context Protocol (MCP)](https://plainreference.com/articles/what-is-model-context-protocol-mcp/). MCP connects an agent to tools, APIs, and data. A2A connects an agent to other agents. The project's own documentation says to use both: MCP points down at tools and data, A2A runs horizontally between peer agents.
 
 ## Why A2A exists
 

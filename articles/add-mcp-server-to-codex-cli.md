@@ -155,8 +155,8 @@ guidance is visible while Codex is deciding how to use the server.
 
 ## Related
 
-- [How to add an MCP server to Claude Code](/articles/add-mcp-server-to-claude-code/)
-- [What is the Model Context Protocol (MCP)?](/articles/what-is-model-context-protocol-mcp/)
+- [How to add an MCP server to Claude Code](https://plainreference.com/articles/add-mcp-server-to-claude-code/)
+- [What is the Model Context Protocol (MCP)?](https://plainreference.com/articles/what-is-model-context-protocol-mcp/)
 
 ## Sources
 

@@ -8,7 +8,7 @@ Canonical: https://plainreference.com/articles/mcp-tools-vs-resources-vs-prompts
 Publisher: PlainReference (editorial policy: https://plainreference.com/about/)
 Editor: Blake
 
-[Model Context Protocol](/articles/what-is-model-context-protocol-mcp/) servers expose three kinds of features, and the difference is who is in control of using them. Tools are actions that the language model itself discovers and invokes, such as querying a database or calling an API. Resources are pieces of context (files, schemas, application data) identified by URIs that the host application decides when to pull in. Prompts are reusable templates that the human user explicitly selects, for example as a slash command. In short: tools are model-controlled, resources are application-driven, and prompts are user-controlled.
+[Model Context Protocol](https://plainreference.com/articles/what-is-model-context-protocol-mcp/) servers expose three kinds of features, and the difference is who is in control of using them. Tools are actions that the language model itself discovers and invokes, such as querying a database or calling an API. Resources are pieces of context (files, schemas, application data) identified by URIs that the host application decides when to pull in. Prompts are reusable templates that the human user explicitly selects, for example as a slash command. In short: tools are model-controlled, resources are application-driven, and prompts are user-controlled.
 
 ## Tools: model-controlled actions
 

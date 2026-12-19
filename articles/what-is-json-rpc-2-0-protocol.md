@@ -10,7 +10,7 @@ Editor: Blake
 
 JSON-RPC 2.0 is a stateless, lightweight remote procedure call (RPC) protocol that uses JSON as its data format. Per the specification, it is "transport agnostic in that the concepts can be used within the same process, over sockets, over http, or in many various message passing environments." You invoke a named method with JSON parameters, and the other side answers with a JSON result or a JSON error. It is designed, in the spec's own words, "to be simple".
 
-The two agent protocols you may have met both sit on top of it. The [Model Context Protocol](/articles/what-is-model-context-protocol-mcp/) documentation says "All messages between MCP clients and servers MUST follow the JSON-RPC 2.0 specification", and the [Agent2Agent (A2A) Protocol](/articles/what-is-agent2agent-a2a-protocol/) documentation states that "JSON-RPC 2.0 is used as the payload format for all requests and responses" over HTTP(S). Learning JSON-RPC once explains a large part of how both protocols talk.
+The two agent protocols you may have met both sit on top of it. The [Model Context Protocol](https://plainreference.com/articles/what-is-model-context-protocol-mcp/) documentation says "All messages between MCP clients and servers MUST follow the JSON-RPC 2.0 specification", and the [Agent2Agent (A2A) Protocol](https://plainreference.com/articles/what-is-agent2agent-a2a-protocol/) documentation states that "JSON-RPC 2.0 is used as the payload format for all requests and responses" over HTTP(S). Learning JSON-RPC once explains a large part of how both protocols talk.
 
 ## Where the spec comes from
 
