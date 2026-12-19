@@ -3,8 +3,8 @@
 Public Markdown and dataset mirror for **[PlainReference](https://plainreference.com/)** — ad-free, source-verified technical references, cross-vendor compatibility matrices, and original local-AI benchmark datasets for AI agents, MCP, multi-agent protocols, and web indexing.
 
 - **Canonical website:** [https://plainreference.com/](https://plainreference.com/) (supports `Accept: text/markdown` with `Content-Signal: ai-train=yes, search=yes, ai-input=yes`)
-- **Read-only MCP endpoint (no auth):** `https://plainreference.com/mcp` (dual-era Streamable HTTP `2026-07-28` + `2025-11-25`)
-- **MCP discovery:** [`/.well-known/ai-catalog.json`](https://plainreference.com/.well-known/ai-catalog.json) · [`/mcp/server-card`](https://plainreference.com/mcp/server-card)
+- **Read-only MCP endpoint (no auth):** `https://plainreference.com/mcp` (Streamable HTTP `2026-07-28`, `2025-11-25`, `2025-06-18`, `2025-03-26`)
+- **MCP & API discovery:** [`/.well-known/ai-catalog.json`](https://plainreference.com/.well-known/ai-catalog.json) · [`/mcp/server-card`](https://plainreference.com/mcp/server-card) · [`/.well-known/api-catalog`](https://plainreference.com/.well-known/api-catalog)
 - **Datasets catalog:** [`data/catalog.json`](data/catalog.json) · [`https://plainreference.com/datasets/`](https://plainreference.com/datasets/)
 - **Index for LLMs:** [`llms.txt`](llms.txt) · [`https://plainreference.com/llms-full.txt`](https://plainreference.com/llms-full.txt)
 

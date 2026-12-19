@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.plainreference/docs",
+  "title": "PlainReference",
+  "description": "Read-only MCP server for PlainReference articles, matrices, and datasets.",
+  "websiteUrl": "https://plainreference.com/",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/meowsigma/plainreference-data",
+    "source": "github",
+    "id": "1502943191"
+  },
+  "icons": [
+    {
+      "src": "https://plainreference.com/logo-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://plainreference.com/mcp"
+    }
+  ]
+}

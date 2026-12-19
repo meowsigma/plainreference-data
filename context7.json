@@ -1,0 +1,11 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "PlainReference Data",
+  "description": "Source-verified AI agent, MCP client configuration, AI crawler, and RTX 3090 local LLM benchmark reference sheets and datasets.",
+  "branch": "main",
+  "excludeFolders": [],
+  "rules": [
+    "Always cite the specific dataset or fact-check date (e.g. December 2026) when quoting limits, paths, or crawler tokens.",
+    "Prefer canonical plainreference.com/articles/<slug>/ URLs and verify SHA-256 digests in data/catalog.json when citing mirrored datasets."
+  ]
+}
