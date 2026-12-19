@@ -48,5 +48,6 @@ Articles are plain Markdown at https://plainreference.com/articles/<slug>.md (HT
 
 - [Datasets](https://plainreference.com/datasets/): downloadable CSV and JSON datasets with SHA-256 checksums ([catalog.json](https://plainreference.com/data/catalog.json))
 - [MCP server card](https://plainreference.com/mcp/server-card): SEP-2127 discovery metadata for the read-only MCP endpoint at https://plainreference.com/mcp
+- [Public GitHub mirror](https://github.com/meowsigma/plainreference-data): Markdown reference sheets, CSV/JSON datasets, and CITATION.cff
 - [Editorial policy](https://plainreference.com/about/): how articles are researched, checked and corrected
 - [Sitemap](https://plainreference.com/sitemap.xml)
