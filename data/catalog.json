@@ -1,0 +1,128 @@
+{
+  "name": "PlainReference Datasets",
+  "url": "https://plainreference.com/datasets/",
+  "generated": "2026-12-19",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "datasets": [
+    {
+      "slug": "ai-crawler-user-agents-robots-matrix",
+      "title": "AI Crawler User-Agents and robots.txt Controls Matrix (December 2026)",
+      "description": "Documented User-Agent and robots.txt tokens, roles, IP list URLs, and Content-Signal headers for 27 AI crawler, fetcher, agent, and control tokens.",
+      "article_url": "https://plainreference.com/articles/ai-crawler-user-agents-robots-matrix/",
+      "markdown_url": "https://plainreference.com/articles/ai-crawler-user-agents-robots-matrix.md",
+      "date_published": "2026-12-19",
+      "date_modified": "2026-12-19",
+      "tags": [
+        "web-indexing",
+        "ai-agents"
+      ],
+      "files": [
+        {
+          "path": "/data/ai-crawler-user-agents-2026-12.csv",
+          "url": "https://plainreference.com/data/ai-crawler-user-agents-2026-12.csv",
+          "name": "ai-crawler-user-agents-2026-12.csv",
+          "encodingFormat": "text/csv",
+          "bytes": 6590,
+          "sha256": "892d891ad2e41669a6587bf60123198734459a5f613d2c1efd4024c0d9ca578f",
+          "rows": 27
+        },
+        {
+          "path": "/data/ai-crawler-user-agents-2026-12.json",
+          "url": "https://plainreference.com/data/ai-crawler-user-agents-2026-12.json",
+          "name": "ai-crawler-user-agents-2026-12.json",
+          "encodingFormat": "application/json",
+          "bytes": 12324,
+          "sha256": "79566b1ef0115e83ffc24b907360bc66328d9cb6edd32192856e83ebca583be0"
+        }
+      ]
+    },
+    {
+      "slug": "mcp-client-config-matrix",
+      "title": "MCP Client Configuration Matrix: Paths, Scopes and Transports (Dec 2026)",
+      "description": "Side-by-side MCP config file paths, JSON/TOML root keys, scopes, transports, and CLI add commands for 8 coding and desktop clients as of December 2026.",
+      "article_url": "https://plainreference.com/articles/mcp-client-config-matrix/",
+      "markdown_url": "https://plainreference.com/articles/mcp-client-config-matrix.md",
+      "date_published": "2026-12-19",
+      "date_modified": "2026-12-19",
+      "tags": [
+        "mcp",
+        "dev-tools",
+        "agent-tools"
+      ],
+      "files": [
+        {
+          "path": "/data/mcp-client-config-matrix-2026-12.csv",
+          "url": "https://plainreference.com/data/mcp-client-config-matrix-2026-12.csv",
+          "name": "mcp-client-config-matrix-2026-12.csv",
+          "encodingFormat": "text/csv",
+          "bytes": 4730,
+          "sha256": "3a441a7ea92337d7af69ca8a1c4ff156b6c5664733498e6e3e5b315ab61ebce2",
+          "rows": 8
+        },
+        {
+          "path": "/data/mcp-client-config-matrix-2026-12.json",
+          "url": "https://plainreference.com/data/mcp-client-config-matrix-2026-12.json",
+          "name": "mcp-client-config-matrix-2026-12.json",
+          "encodingFormat": "application/json",
+          "bytes": 7173,
+          "sha256": "595f50e43e8568eacb5cfb19ec1549ef0972d879cd46d64a5b695989f1df20e1"
+        }
+      ]
+    },
+    {
+      "slug": "what-is-an-ai-agent-reliability-runbook",
+      "title": "What Is an AI Agent Reliability Runbook?",
+      "description": "An AI agent reliability runbook is the document that says how you know an agent is working, how you detect failure, and what to do when it breaks.",
+      "article_url": "https://plainreference.com/articles/what-is-an-ai-agent-reliability-runbook/",
+      "markdown_url": "https://plainreference.com/articles/what-is-an-ai-agent-reliability-runbook.md",
+      "date_published": "2026-12-08",
+      "date_modified": "2026-12-08",
+      "tags": [
+        "ai-agents",
+        "local-ai"
+      ],
+      "files": [
+        {
+          "path": "/data/agentops-runbook-demo/manifest.json",
+          "url": "https://plainreference.com/data/agentops-runbook-demo/manifest.json",
+          "name": "manifest.json",
+          "encodingFormat": "application/json",
+          "bytes": 2249,
+          "sha256": "9ceb87717f889d1bad988e9b522137f79e3da82442d8438ce4a0159da7780a36"
+        }
+      ]
+    },
+    {
+      "slug": "rtx-3090-local-llm-speed-benchmarks-november",
+      "title": "RTX 3090 Local LLM Benchmarks: Qwen3.8-Flash-Next on Strata (Nov 2026)",
+      "description": "36 measured RTX 3090 decode runs of Qwen3.8-Flash-Next-FP4-Local-QAD on Strata (75.3-94.0 tok/s) with downloadable CSV and SHA-256 manifest.",
+      "article_url": "https://plainreference.com/articles/rtx-3090-local-llm-speed-benchmarks-november/",
+      "markdown_url": "https://plainreference.com/articles/rtx-3090-local-llm-speed-benchmarks-november.md",
+      "date_published": "2026-11-16",
+      "date_modified": "2026-12-19",
+      "tags": [
+        "local-ai",
+        "llms"
+      ],
+      "files": [
+        {
+          "path": "/data/rtx3090-local-llm-benchmarks-2026-11.csv",
+          "url": "https://plainreference.com/data/rtx3090-local-llm-benchmarks-2026-11.csv",
+          "name": "rtx3090-local-llm-benchmarks-2026-11.csv",
+          "encodingFormat": "text/csv",
+          "bytes": 57872,
+          "sha256": "f5047e138b439a811ffcb956ea359e6fb212178685217c50960a470cc6c05ede",
+          "rows": 36
+        },
+        {
+          "path": "/data/rtx3090-benchmark-manifest-2026-11.json",
+          "url": "https://plainreference.com/data/rtx3090-benchmark-manifest-2026-11.json",
+          "name": "rtx3090-benchmark-manifest-2026-11.json",
+          "encodingFormat": "application/json",
+          "bytes": 4360,
+          "sha256": "7b6971800b1731a1e7d0f0950ce831220e1dd4a436cae4047af6e2117da443e0"
+        }
+      ]
+    }
+  ]
+}

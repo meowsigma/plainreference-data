@@ -1,0 +1,5 @@
+2026-12-06T15:51:10+00:00 shitbox systemd[1360]: Starting shitbox-probe-r292.service - Nightshift quality probe round 292 (armed by wake-1795315780)...
+2026-12-06T16:06:37+00:00 shitbox python3[3268151]: {"all_pass": false, "text_arith": true, "image_ocr": true, "longctx": false, "reuse": 0.0, "log_append": "appended", "out": "scripts/probes/probe-wake-1795315780-r292.json"}
+2026-12-06T16:06:37+00:00 shitbox systemd[1360]: shitbox-probe-r292.service: Main process exited, code=exited, status=1/FAILURE
+2026-12-06T16:06:37+00:00 shitbox systemd[1360]: shitbox-probe-r292.service: Failed with result 'exit-code'.
+2026-12-06T16:06:37+00:00 shitbox systemd[1360]: Failed to start shitbox-probe-r292.service - Nightshift quality probe round 292 (armed by wake-1795315780).

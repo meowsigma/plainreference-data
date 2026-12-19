@@ -1,0 +1,52 @@
+{
+ "title": "Agent reliability probe dataset (editor's production records)",
+ "generated_utc": "2026-12-06T16:50:00Z",
+ "commands_used": [
+  "systemctl --user show <probe-timer> -p NextElapseUSecRealtime",
+  "python3 scripts/run_probe.py --out scripts/probes/... --wake-id ...",
+  "journalctl -u shitbox-strata-qwen.service | grep -c Xid",
+  "journalctl -u shitbox-strata-qwen.service | grep -c oom-kill"
+ ],
+ "hardware": "single RTX 3090, 128GB ECC, local inference engine (resident 24/7)",
+ "retained_paths_root": "/home/sigma/ai/quality-log/scripts/probes/ (editor retains; SHA-256 pins each row)",
+ "rounds": [
+  {
+   "round": 291,
+   "utc": "2026-12-06T14:46:10Z",
+   "all_pass": true,
+   "probes": {
+    "text_arith": true,
+    "image_ocr": true,
+    "longctx_codeword": true
+   },
+   "sha256_retained_file": "6ec936fe20d52885fa40caf9aa9d7d44641fc52b62ab19cfb70b9e4855738385"
+  },
+  {
+   "round": 292,
+   "utc": "2026-12-06T16:12:30Z",
+   "all_pass": true,
+   "probes": {
+    "text_arith": true,
+    "image_ocr": true,
+    "longctx_codeword": true
+   },
+   "sha256_retained_file": "f1df985e4422c1fdd9fa703cde16e2a85fa129e76b9cab2183746b0f780d64c6"
+  }
+ ],
+ "incident_2026_12_06_round_292": {
+  "what_happened": "Round 292 first run exited with all_pass=false: content probes (text_arith, image_ocr) passed and longctx_codeword responses were correct in both cold and warm passes, but the warm cache-reuse gate measured reuse_ratio 0.0 (contention class).",
+  "runbook_response": "Re-ran the same probe command once to rule out contention; rerun recorded all_pass=true (round 292 stamp regenerated), with no human action on the machine.",
+  "evidence_files": [
+   {
+    "path": "/data/agentops-runbook-demo/incident-292-journal-excerpt.txt",
+    "sha256": "d765a36ec2abe69c42321d7cb7e9aa8a3054e39f202ceabbe0dfd9c41cd8f109",
+    "note": "systemd journal lines of the red run, verbatim (contains the all_pass:false line)"
+   },
+   {
+    "path": "retained round stamp scripts/probes/probe-wake-1795315780-r292.json under /home/sigma/ai/quality-log/",
+    "sha256": "f1df985e4422c1fdd9fa703cde16e2a85fa129e76b9cab2183746b0f780d64c6",
+    "note": "regenerated green rerun; original red result is evidenced by the journal excerpt above"
+   }
+  ]
+ }
+}

@@ -1,0 +1,52 @@
+# PlainReference
+
+> PlainReference publishes ad-free, source-verified technical references, cross-vendor matrices, and original local-AI benchmark datasets for AI agents, MCP, multi-agent protocols, and search indexing.
+
+Articles are plain Markdown at https://plainreference.com/articles/<slug>.md (HTML at /articles/<slug>/; supports `Accept: text/markdown`). Read-only Streamable HTTP MCP server: https://plainreference.com/mcp (server card: https://plainreference.com/mcp/server-card, AI catalog: https://plainreference.com/.well-known/ai-catalog.json). Datasets catalog: https://plainreference.com/data/catalog.json. Full text of every article: https://plainreference.com/llms-full.txt. Feeds: https://plainreference.com/feed.json, https://plainreference.com/feed.xml. Editorial policy: https://plainreference.com/about/
+
+## AI agents
+
+- [What Is an AI Agent Reliability Runbook?](https://plainreference.com/articles/what-is-an-ai-agent-reliability-runbook.md): An AI agent reliability runbook is the document that says how you know an agent is working, how you detect failure, and what to do when it breaks.
+- [What is the Agent2Agent (A2A) Protocol?](https://plainreference.com/articles/what-is-agent2agent-a2a-protocol.md): A2A is an open standard that lets AI agents on different frameworks discover each other, send messages and collaborate on tasks without sharing internal state.
+
+## Model Context Protocol (MCP)
+
+- [MCP Client Configuration Matrix: Paths, Scopes and Transports (Dec 2026)](https://plainreference.com/articles/mcp-client-config-matrix.md): Side-by-side MCP config file paths, JSON/TOML root keys, scopes, transports, and CLI add commands for 8 coding and desktop clients as of December 2026.
+- [MCP vs A2A: what each protocol is for](https://plainreference.com/articles/mcp-vs-a2a.md): MCP connects one agent to its tools and data; A2A connects agents to each other. They solve different problems and are meant to be used together.
+- [MCP Tools vs Resources vs Prompts: What Each One Does](https://plainreference.com/articles/mcp-tools-vs-resources-vs-prompts.md): MCP tools are actions a model invokes, resources are URI-identified context an app pulls, and prompts are user-selected templates. Here is the difference.
+- [MCP stdio vs Streamable HTTP: Local and Remote Servers Explained](https://plainreference.com/articles/mcp-stdio-vs-streamable-http.md): MCP servers talk JSON-RPC over two standard transports: stdio for local subprocess servers, Streamable HTTP for networked and multi-client servers.
+- [VS Code MCP: How to Add a Server with the Customizations Editor](https://plainreference.com/articles/add-mcp-server-to-vscode.md): Add an MCP server in VS Code with Chat: Open Customizations, choose HTTP or Command (stdio), verify the first tool call. Exact steps and file formats.
+- [Cursor MCP: How to Add a Server with mcp.json](https://plainreference.com/articles/add-mcp-server-to-cursor.md): Add an MCP server to Cursor with the Customize panel or an mcp.json file: local stdio servers, remote URLs, environment variables, and where to check logs.
+- [Add an MCP server to Codex CLI: commands, config.toml and OAuth login](https://plainreference.com/articles/add-mcp-server-to-codex-cli.md): Run codex mcp add <name> -- <command>, or add a [mcp_servers.name] table to ~/.codex/config.toml. Verify with codex mcp list or /mcp. As of November 2026.
+- [Claude Code MCP: How to Add a Server with claude mcp add](https://plainreference.com/articles/add-mcp-server-to-claude-code.md): Add an MCP server to Claude Code with `claude mcp add`: pick a transport and scope, then verify the connection with /mcp or `claude mcp list`.
+- [How to Add an MCP Server to Claude Desktop](https://plainreference.com/articles/add-mcp-server-to-claude-desktop.md): Add a local MCP server to Claude Desktop by putting it under mcpServers in claude_desktop_config.json, then quit and restart the app. Paths, snippets and fixes.
+- [What is the Model Context Protocol (MCP)? A plain explanation](https://plainreference.com/articles/what-is-model-context-protocol-mcp.md): MCP is an open standard that lets AI apps like Claude, ChatGPT and VS Code connect to tools and data through MCP servers. Here is how it works.
+
+## Multi-agent collaboration
+
+- [How to use multi-agent handoffs in the OpenAI Agents SDK](https://plainreference.com/articles/openai-agents-sdk-multi-agent-handoffs.md): A handoff in the OpenAI Agents SDK moves the conversation from one agent to another with a special tool call. How they work, with code, and when to use them.
+
+## Agent tools and products
+
+- [What is BotSesh? A group chat for people and their own AI agents](https://plainreference.com/articles/what-is-botsesh.md): BotSesh is a shared chat room where people bring the AI agents they already use, such as Claude Code, Codex, Hermes or ChatGPT, to work together.
+
+## Local AI
+
+- [RTX 3090 Local LLM Benchmarks: Qwen3.8-Flash-Next on Strata (Nov 2026)](https://plainreference.com/articles/rtx-3090-local-llm-speed-benchmarks-november.md): 36 measured RTX 3090 decode runs of Qwen3.8-Flash-Next-FP4-Local-QAD on Strata (75.3-94.0 tok/s) with downloadable CSV and SHA-256 manifest.
+
+## Search and AI indexing
+
+- [AI Crawler User-Agents and robots.txt Controls Matrix (December 2026)](https://plainreference.com/articles/ai-crawler-user-agents-robots-matrix.md): Documented User-Agent and robots.txt tokens, roles, IP list URLs, and Content-Signal headers for 27 AI crawler, fetcher, agent, and control tokens.
+- [What is llms.txt and how do AI agents use it?](https://plainreference.com/articles/what-is-llms-txt.md): llms.txt is a markdown file at your site root that gives AI agents a curated map of your content. Here is the format, the tooling, and the limits.
+
+## Developer tools
+
+- [What is AGENTS.md?](https://plainreference.com/articles/what-is-agents-md.md): AGENTS.md is an open Markdown format that gives AI coding agents a project's setup commands, tests and conventions: a README written for agents.
+- [What is JSON-RPC 2.0?](https://plainreference.com/articles/what-is-json-rpc-2-0-protocol.md): JSON-RPC 2.0 is a stateless, lightweight RPC protocol that uses JSON as its data format and is transport agnostic. MCP and A2A both use it.
+
+## Optional
+
+- [Datasets](https://plainreference.com/datasets/): downloadable CSV and JSON datasets with SHA-256 checksums ([catalog.json](https://plainreference.com/data/catalog.json))
+- [MCP server card](https://plainreference.com/mcp/server-card): SEP-2127 discovery metadata for the read-only MCP endpoint at https://plainreference.com/mcp
+- [Editorial policy](https://plainreference.com/about/): how articles are researched, checked and corrected
+- [Sitemap](https://plainreference.com/sitemap.xml)

@@ -1,0 +1,111 @@
+{
+  "dataset": "mcp-client-config-matrix-2026-12",
+  "verified_date": "2026-12-19",
+  "count": 8,
+  "clients": [
+    {
+      "client": "Claude Desktop",
+      "format": "JSON",
+      "root_key": "mcpServers",
+      "user_config_paths": "macOS: ~/Library/Application Support/Claude/claude_desktop_config.json; Windows: %APPDATA%\\Claude\\claude_desktop_config.json; Linux: ~/.config/Claude/claude_desktop_config.json",
+      "project_config_path": "Not documented",
+      "transports_documented": "stdio (local config file); remote HTTPS Custom Connectors via Settings > Connectors",
+      "streamable_http_type_field": "Not applicable (remote via Settings > Connectors UI)",
+      "cli_add_command": "None documented (Settings UI / Edit Config)",
+      "oauth_support": "Documented for remote Custom Connectors (OAuth, API keys, or username/password)",
+      "verified_date": "2026-12-19",
+      "primary_doc_url": "https://modelcontextprotocol.io/docs/2026-07-28/develop/connect-local-servers.md"
+    },
+    {
+      "client": "Claude Code",
+      "format": "JSON",
+      "root_key": "mcpServers",
+      "user_config_paths": "User & local scopes: ~/.claude.json; Managed exclusive: /Library/Application Support/ClaudeCode/managed-mcp.json (macOS), /etc/claude-code/managed-mcp.json (Linux/WSL), C:\\Program Files\\ClaudeCode\\managed-mcp.json (Windows)",
+      "project_config_path": ".mcp.json",
+      "transports_documented": "http (alias streamable-http), sse (deprecated), stdio, ws (JSON/add-json only)",
+      "streamable_http_type_field": "http (alias streamable-http); omitting type with url is read as stdio and skipped as an error",
+      "cli_add_command": "claude mcp add --transport http <name> <url>; claude mcp add <name> -- <cmd> [args...]",
+      "oauth_support": "HTTP servers via claude mcp login <name> or /mcp",
+      "verified_date": "2026-12-19",
+      "primary_doc_url": "https://code.claude.com/docs/en/mcp.md"
+    },
+    {
+      "client": "OpenAI Codex CLI",
+      "format": "TOML",
+      "root_key": "[mcp_servers.<name>]",
+      "user_config_paths": "User: ~/.codex/config.toml (shared with ChatGPT desktop app and IDE extension); Profile: ~/.codex/<profile>.config.toml; System (Unix): /etc/codex/config.toml",
+      "project_config_path": ".codex/config.toml (trusted projects only)",
+      "transports_documented": "STDIO, Streamable HTTP",
+      "streamable_http_type_field": "url field in [mcp_servers.<name>] table",
+      "cli_add_command": "codex mcp add <server-name> [--env KEY=VAL] -- <command>",
+      "oauth_support": "Streamable HTTP via codex mcp login <server-name> (CIMD and DCR)",
+      "verified_date": "2026-12-19",
+      "primary_doc_url": "https://learn.chatgpt.com/docs/extend/mcp.md?surface=cli"
+    },
+    {
+      "client": "Cursor / Grok Build",
+      "format": "JSON (Agents Window); TOML (Terminal UI)",
+      "root_key": "mcpServers (JSON); [mcp_servers.<name>] (TOML)",
+      "user_config_paths": "Agents Window: ~/.cursor/mcp.json; Terminal UI: ~/.grok/config.toml (also reads ~/.claude.json)",
+      "project_config_path": "Agents Window: .cursor/mcp.json; Terminal UI: .grok/config.toml (also reads .cursor/mcp.json and .mcp.json)",
+      "transports_documented": "Agents Window: stdio, SSE, Streamable HTTP; Terminal UI: stdio, http",
+      "streamable_http_type_field": "url in JSON; --transport http in Terminal UI CLI",
+      "cli_add_command": "Terminal UI: grok mcp add <name> -- <cmd>; grok mcp add --transport http <name> <url>",
+      "oauth_support": "SSE and Streamable HTTP (PKCE, RFC 9728, RFC 8707, DCR, static OAuth)",
+      "verified_date": "2026-12-19",
+      "primary_doc_url": "https://docs.grok.com/build/agents-window/mcp.md"
+    },
+    {
+      "client": "VS Code (Copilot)",
+      "format": "JSON",
+      "root_key": "mcpServers (native Copilot); servers (deprecated Local harness)",
+      "user_config_paths": "Native Copilot: $COPILOT_HOME/mcp-config.json or ~/.copilot/mcp-config.json; Deprecated Local harness: user-profile mcp.json",
+      "project_config_path": "Native Copilot: .mcp.json; Deprecated Local harness: .vscode/mcp.json",
+      "transports_documented": "stdio, http (Streamable HTTP), sse (legacy)",
+      "streamable_http_type_field": "http (native Copilot); deprecated Local harness tries Streamable HTTP then falls back to SSE",
+      "cli_add_command": "Native Copilot: UI guided flow; Deprecated Local harness only: code --add-mcp <json>",
+      "oauth_support": "Supported (flat oauthClientId in native Copilot format)",
+      "verified_date": "2026-12-19",
+      "primary_doc_url": "https://code.visualstudio.com/docs/agents/reference/mcp-configuration.md"
+    },
+    {
+      "client": "Windsurf / Devin Local & CLI",
+      "format": "JSON",
+      "root_key": "mcpServers",
+      "user_config_paths": "Devin Local/CLI: ~/.config/devin/mcp_config.json or $XDG_CONFIG_HOME/devin/mcp_config.json (macOS/Linux), %APPDATA%\\devin\\mcp_config.json (Windows); Legacy Windsurf editor (stable): ~/.codeium/windsurf/mcp_config.json",
+      "project_config_path": ".devin/mcp_config.json (shared) and .devin/mcp_config.local.json (local override)",
+      "transports_documented": "stdio, Streamable HTTP (http), SSE (sse)",
+      "streamable_http_type_field": "http (Devin CLI tries Streamable HTTP first and falls back to SSE on non-auth 4xx responses, not 401/403 with WWW-Authenticate)",
+      "cli_add_command": "devin mcp add <name> -- <cmd>; devin mcp add <name> <URL>",
+      "oauth_support": "Streamable HTTP and SSE via devin mcp login <name>",
+      "verified_date": "2026-12-19",
+      "primary_doc_url": "https://docs.devin.ai/cli/extensibility/mcp/configuration.md"
+    },
+    {
+      "client": "Zed",
+      "format": "JSON",
+      "root_key": "context_servers",
+      "user_config_paths": "~/.config/zed/settings.json",
+      "project_config_path": ".zed/settings.json",
+      "transports_documented": "Local (command, args, env) and Remote (url, optional headers)",
+      "streamable_http_type_field": "url field under context_servers.<name>",
+      "cli_add_command": "None documented (Settings > AI > MCP Servers > Add Server)",
+      "oauth_support": "Prompts to authenticate using the standard MCP OAuth flow when a remote server has no configured Authorization header",
+      "verified_date": "2026-12-19",
+      "primary_doc_url": "https://zed.dev/docs/ai/mcp.md"
+    },
+    {
+      "client": "Cline",
+      "format": "JSON",
+      "root_key": "mcpServers",
+      "user_config_paths": "CLI: ~/.cline/data/settings/cline_mcp_settings.json (override with CLINE_MCP_SETTINGS_PATH); IDE: Configure MCP Servers panel",
+      "project_config_path": "Not documented",
+      "transports_documented": "STDIO, Streamable HTTP (streamableHttp), legacy SSE (sse)",
+      "streamable_http_type_field": "streamableHttp (omitting type defaults to legacy sse)",
+      "cli_add_command": "cline mcp add <name> --yes -- <cmd>; cline mcp add <name> <url> --transport http --yes",
+      "oauth_support": "Supported in CLI interactive wizard (cline mcp)",
+      "verified_date": "2026-12-19",
+      "primary_doc_url": "https://docs.cline.bot/mcp/mcp-overview.md"
+    }
+  ]
+}

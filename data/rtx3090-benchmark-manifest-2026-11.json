@@ -1,0 +1,100 @@
+{
+  "dataset": "rtx3090-local-llm-benchmarks-2026-11",
+  "retained_by": "the site's editor",
+  "statement": "The editor states that these underlying records for the November 2026 RTX 3090 benchmark set are retained on the editor workstation at the listed paths with the listed digests.",
+  "recorded_date": "2026-11-04",
+  "published_date": "2026-11-16",
+  "files": [
+    {
+      "path": "/home/sigma/ai/benchmarks/qad-speed-20261103/results.json",
+      "size_bytes": 3552582,
+      "sha256": "1145678030063ba7c0440ccb3dff7b8ce328332a07c241b76ead439f9453b5f7",
+      "mtime_utc": "2026-11-06T11:39:52Z"
+    },
+    {
+      "path": "/home/sigma/ai/benchmarks/qad-speed-20261103/round10-variants.json",
+      "size_bytes": 953,
+      "sha256": "7d1c06b1d81046294267fa26b75a4ff6870e9611fb08c1f42d486ac4e17d48fd",
+      "mtime_utc": "2026-11-04T09:12:55Z"
+    },
+    {
+      "path": "/home/sigma/ai/benchmarks/qad-speed-20261103/qwen_speed_qad.py",
+      "size_bytes": 18619,
+      "sha256": "97cb67b1df95a0f566b26a1b467f981aac0404d7f4fd578e7ff10960bb4e718f",
+      "mtime_utc": "2026-11-04T01:13:07Z"
+    },
+    {
+      "path": "/home/sigma/ai/benchmarks/qad-speed-20261103/r10-ctl-a.config.json",
+      "size_bytes": 3489,
+      "sha256": "cd4464ae62b0637cda345216ea396ac2ee708fa7d9cc44664e0abe799fb8ec1b",
+      "mtime_utc": "2026-11-04T09:26:02Z"
+    },
+    {
+      "path": "/home/sigma/ai/benchmarks/qad-speed-20261103/r10-ctl-a.engine.log",
+      "size_bytes": 12910,
+      "sha256": "de088432256ab2c962308c4c924a3be3eb81214a9815b7bdc08ab53f16cf07b7",
+      "mtime_utc": "2026-11-04T09:28:57Z"
+    },
+    {
+      "path": "/home/sigma/ai/benchmarks/qad-speed-20261103/r10-nh-a.config.json",
+      "size_bytes": 3521,
+      "sha256": "f434118093634d2ce4da215dcd3fe9655c9b026b02881febec4bf6aef530c4c8",
+      "mtime_utc": "2026-11-04T09:29:00Z"
+    },
+    {
+      "path": "/home/sigma/ai/benchmarks/qad-speed-20261103/r10-nh-a.engine.log",
+      "size_bytes": 12755,
+      "sha256": "5efc097c44837e15e46d997b85b4b72fafd49a256fa581d507a7a4f0d2e2fa06",
+      "mtime_utc": "2026-11-04T09:32:08Z"
+    },
+    {
+      "path": "/home/sigma/ai/benchmarks/qad-speed-20261103/r10-ctl-b.config.json",
+      "size_bytes": 3489,
+      "sha256": "0c8bfdea9084bfa008b0b91764daeabbfe94d9121d36c0014806b11dfd5b3a9f",
+      "mtime_utc": "2026-11-04T09:32:10Z"
+    },
+    {
+      "path": "/home/sigma/ai/benchmarks/qad-speed-20261103/r10-ctl-b.engine.log",
+      "size_bytes": 13059,
+      "sha256": "47c5ee4dfac08cb2ea2d5d55370b5a618be4cd83b82415ef6144e12c7e257986",
+      "mtime_utc": "2026-11-04T09:35:23Z"
+    },
+    {
+      "path": "/home/sigma/ai/benchmarks/qad-speed-20261103/r10-nh-b.config.json",
+      "size_bytes": 3521,
+      "sha256": "bc9009c0ca5beafb03a1528ea4dca0b15d0855a28de76b5622930d0902fb7892",
+      "mtime_utc": "2026-11-04T09:35:25Z"
+    },
+    {
+      "path": "/home/sigma/ai/benchmarks/qad-speed-20261103/r10-nh-b.engine.log",
+      "size_bytes": 12508,
+      "sha256": "d3d4c148c87e40356e54423b69664daff8db9634ea3bfcc3a3f541314bd377ce",
+      "mtime_utc": "2026-11-04T09:38:34Z"
+    },
+    {
+      "path": "/home/sigma/ai/benchmarks/qad-speed-20261103/r10-ctl-c.config.json",
+      "size_bytes": 3489,
+      "sha256": "f2121aaad5d10f140b27f1b43699c74c80691c9a89d4dba912c905c79ef0c4d7",
+      "mtime_utc": "2026-11-04T09:38:36Z"
+    },
+    {
+      "path": "/home/sigma/ai/benchmarks/qad-speed-20261103/r10-ctl-c.engine.log",
+      "size_bytes": 12857,
+      "sha256": "6608a69a55603a1138c4edb28ee596adeef705ba3e46540d2d7aadbbe284248c",
+      "mtime_utc": "2026-11-04T09:41:47Z"
+    },
+    {
+      "path": "/home/sigma/ai/benchmarks/qad-speed-20261103/r10-nh-c.config.json",
+      "size_bytes": 3521,
+      "sha256": "0eeca92103aa0c4749db0dc180fa53b6af6bca43f07c03c933b0734aabbc50d1",
+      "mtime_utc": "2026-11-04T09:41:49Z"
+    },
+    {
+      "path": "/home/sigma/ai/benchmarks/qad-speed-20261103/r10-nh-c.engine.log",
+      "size_bytes": 12508,
+      "sha256": "8766cbe5e152d261c5c946918220e55e7bac425e7d9d44df6064481d8025904c",
+      "mtime_utc": "2026-11-04T09:44:58Z"
+    }
+  ],
+  "comparability": "The editor states that the six retained per-arm launch configurations (r10-ctl-a/b/c.config.json and r10-nh-a/b/c.config.json) are identical apart from the comparison arms setting STRATA_ADAPT_NOWAIT=1 and adding the --mtp-hnorm stream argument."
+}

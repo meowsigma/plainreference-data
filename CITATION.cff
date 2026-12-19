@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you cite PlainReference datasets or reference matrices, please use this metadata."
+title: "PlainReference: Source-Verified Reference Sheets and Datasets for AI Agents"
+type: dataset
+authors:
+  - name: "PlainReference Editorial"
+    alias: "Blake"
+url: "https://plainreference.com/"
+repository-code: "https://github.com/meowsigma/plainreference-data"
+license: CC-BY-4.0
+date-released: "2026-12-19"
+keywords:
+  - ai-agents
+  - model-context-protocol
+  - mcp
+  - local-ai
+  - llm-benchmarks
+  - web-indexing
+  - robots-txt
