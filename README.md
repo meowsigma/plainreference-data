@@ -49,10 +49,11 @@ cline mcp add plainreference https://plainreference.com/mcp --transport http --y
 | [What Is an AI Agent Reliability Runbook?](https://plainreference.com/articles/what-is-an-ai-agent-reliability-runbook/) | [manifest.json](data/agentops-runbook-demo/manifest.json) | 2026-12-08 |
 | [RTX 3090 Local LLM Benchmarks: Qwen3.8-Flash-Next on Strata (Nov 2026)](https://plainreference.com/articles/rtx-3090-local-llm-speed-benchmarks-november/) | [rtx3090-local-llm-benchmarks-2026-11.csv](data/rtx3090-local-llm-benchmarks-2026-11.csv) (36 rows), [rtx3090-benchmark-manifest-2026-11.json](data/rtx3090-benchmark-manifest-2026-11.json) | 2026-12-19 |
 
-## Reference Articles (19 published)
+## Reference Articles (20 published)
 
 | Title (Canonical HTML) | Markdown Mirror | Tags | Updated |
 |---|---|---|---|
+| [MCP Protocol Revisions: Stateless 2026-07-28 vs Handshake 2025-11-25](https://plainreference.com/articles/mcp-stateless-vs-handshake-revisions/) | [Markdown](articles/mcp-stateless-vs-handshake-revisions.md) | mcp, dev-tools | 2026-12-20 |
 | [AI Crawler User-Agents and robots.txt Controls Matrix (December 2026)](https://plainreference.com/articles/ai-crawler-user-agents-robots-matrix/) | [Markdown](articles/ai-crawler-user-agents-robots-matrix.md) | web-indexing, ai-agents | 2026-12-19 |
 | [MCP Client Configuration Matrix: Paths, Scopes and Transports (Dec 2026)](https://plainreference.com/articles/mcp-client-config-matrix/) | [Markdown](articles/mcp-client-config-matrix.md) | mcp, dev-tools, agent-tools | 2026-12-19 |
 | [How to use multi-agent handoffs in the OpenAI Agents SDK](https://plainreference.com/articles/openai-agents-sdk-multi-agent-handoffs/) | [Markdown](articles/openai-agents-sdk-multi-agent-handoffs.md) | multi-agent, ai-agents | 2026-12-19 |
