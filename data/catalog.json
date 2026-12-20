@@ -1,9 +1,41 @@
 {
   "name": "PlainReference Datasets",
   "url": "https://plainreference.com/datasets/",
-  "latest_content_date": "2026-12-19",
+  "latest_content_date": "2026-12-20",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "datasets": [
+    {
+      "slug": "agent-instruction-files-matrix",
+      "title": "Agent Instruction Files Matrix (December 2026)",
+      "description": "Source-verified project paths, global paths, scoped rules directories, YAML frontmatter keys, AGENTS.md support, nested discovery, precedence order, and documented limits for 12 AI coding agents as of December 2026.",
+      "article_url": "https://plainreference.com/articles/agent-instruction-files-matrix/",
+      "markdown_url": "https://plainreference.com/articles/agent-instruction-files-matrix.md",
+      "date_published": "2026-12-20",
+      "date_modified": "2026-12-20",
+      "tags": [
+        "ai-agents",
+        "dev-tools"
+      ],
+      "files": [
+        {
+          "path": "/data/agent-instruction-files-matrix-2026-12.csv",
+          "url": "https://plainreference.com/data/agent-instruction-files-matrix-2026-12.csv",
+          "name": "agent-instruction-files-matrix-2026-12.csv",
+          "encodingFormat": "text/csv",
+          "bytes": 8963,
+          "sha256": "abf79adf2df6841cda1ec745570a83e170eefb763d6b68cbe0543b3d7592aa91",
+          "rows": 12
+        },
+        {
+          "path": "/data/agent-instruction-files-matrix-2026-12.json",
+          "url": "https://plainreference.com/data/agent-instruction-files-matrix-2026-12.json",
+          "name": "agent-instruction-files-matrix-2026-12.json",
+          "encodingFormat": "application/json",
+          "bytes": 13087,
+          "sha256": "ae0e95f8629b28607ccec67eb32e23a2d69f24aeee4a53ed9d2b33a77e7e726c"
+        }
+      ]
+    },
     {
       "slug": "ai-crawler-user-agents-robots-matrix",
       "title": "AI Crawler User-Agents and robots.txt Controls Matrix (December 2026)",

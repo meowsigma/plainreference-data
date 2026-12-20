@@ -44,15 +44,17 @@ cline mcp add plainreference https://plainreference.com/mcp --transport http --y
 
 | Dataset & Canonical Page | Files | Updated |
 |---|---|---|
+| [Agent Instruction Files Matrix (December 2026)](https://plainreference.com/articles/agent-instruction-files-matrix/) | [agent-instruction-files-matrix-2026-12.csv](data/agent-instruction-files-matrix-2026-12.csv) (12 rows), [agent-instruction-files-matrix-2026-12.json](data/agent-instruction-files-matrix-2026-12.json) | 2026-12-20 |
 | [AI Crawler User-Agents and robots.txt Controls Matrix (December 2026)](https://plainreference.com/articles/ai-crawler-user-agents-robots-matrix/) | [ai-crawler-user-agents-2026-12.csv](data/ai-crawler-user-agents-2026-12.csv) (27 rows), [ai-crawler-user-agents-2026-12.json](data/ai-crawler-user-agents-2026-12.json) | 2026-12-19 |
 | [MCP Client Configuration Matrix: Paths, Scopes and Transports (Dec 2026)](https://plainreference.com/articles/mcp-client-config-matrix/) | [mcp-client-config-matrix-2026-12.csv](data/mcp-client-config-matrix-2026-12.csv) (8 rows), [mcp-client-config-matrix-2026-12.json](data/mcp-client-config-matrix-2026-12.json) | 2026-12-19 |
 | [What Is an AI Agent Reliability Runbook?](https://plainreference.com/articles/what-is-an-ai-agent-reliability-runbook/) | [manifest.json](data/agentops-runbook-demo/manifest.json) | 2026-12-08 |
 | [RTX 3090 Local LLM Benchmarks: Qwen3.8-Flash-Next on Strata (Nov 2026)](https://plainreference.com/articles/rtx-3090-local-llm-speed-benchmarks-november/) | [rtx3090-local-llm-benchmarks-2026-11.csv](data/rtx3090-local-llm-benchmarks-2026-11.csv) (36 rows), [rtx3090-benchmark-manifest-2026-11.json](data/rtx3090-benchmark-manifest-2026-11.json) | 2026-12-19 |
 
-## Reference Articles (20 published)
+## Reference Articles (21 published)
 
 | Title (Canonical HTML) | Markdown Mirror | Tags | Updated |
 |---|---|---|---|
+| [Agent Instruction Files Matrix: AGENTS.md, CLAUDE.md, Rules](https://plainreference.com/articles/agent-instruction-files-matrix/) | [Markdown](articles/agent-instruction-files-matrix.md) | ai-agents, dev-tools | 2026-12-20 |
 | [MCP Protocol Revisions: Stateless 2026-07-28 vs Handshake 2025-11-25](https://plainreference.com/articles/mcp-stateless-vs-handshake-revisions/) | [Markdown](articles/mcp-stateless-vs-handshake-revisions.md) | mcp, dev-tools | 2026-12-20 |
 | [AI Crawler User-Agents and robots.txt Controls Matrix (December 2026)](https://plainreference.com/articles/ai-crawler-user-agents-robots-matrix/) | [Markdown](articles/ai-crawler-user-agents-robots-matrix.md) | web-indexing, ai-agents | 2026-12-19 |
 | [MCP Client Configuration Matrix: Paths, Scopes and Transports (Dec 2026)](https://plainreference.com/articles/mcp-client-config-matrix/) | [Markdown](articles/mcp-client-config-matrix.md) | mcp, dev-tools, agent-tools | 2026-12-19 |

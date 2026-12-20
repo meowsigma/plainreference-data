@@ -6,6 +6,7 @@ Articles are plain Markdown at https://plainreference.com/articles/<slug>.md (HT
 
 ## AI agents
 
+- [Agent Instruction Files Matrix: AGENTS.md, CLAUDE.md, Rules](https://plainreference.com/articles/agent-instruction-files-matrix.md): Side-by-side AGENTS.md, CLAUDE.md, global paths, scoped rules frontmatter, and precedence limits for 12 coding agents as of December 2026 (CSV/JSON).
 - [What Is an AI Agent Reliability Runbook?](https://plainreference.com/articles/what-is-an-ai-agent-reliability-runbook.md): An AI agent reliability runbook is the document that says how you know an agent is working, how you detect failure, and what to do when it breaks.
 - [What is the Agent2Agent (A2A) Protocol?](https://plainreference.com/articles/what-is-agent2agent-a2a-protocol.md): A2A is an open standard that lets AI agents on different frameworks discover each other, send messages and collaborate on tasks without sharing internal state.
 
