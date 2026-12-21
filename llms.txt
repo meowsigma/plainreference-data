@@ -38,6 +38,7 @@ Articles are plain Markdown at https://plainreference.com/articles/<slug>.md (HT
 
 ## Search and AI indexing
 
+- [IndexNow Protocol Reference: Engines, Endpoints, and Rate Limits](https://plainreference.com/articles/indexnow-protocol-reference.md): IndexNow as of December 2026: participating search engines, submission endpoints, key-file verification, batch limits, response codes and rate-limit rules.
 - [AI Crawler User-Agents and robots.txt Controls Matrix (December 2026)](https://plainreference.com/articles/ai-crawler-user-agents-robots-matrix.md): Documented User-Agent and robots.txt tokens, roles, IP list URLs, and Content-Signal headers for 27 AI crawler, fetcher, agent, and control tokens.
 - [What is llms.txt and how do AI agents use it?](https://plainreference.com/articles/what-is-llms-txt.md): llms.txt is a markdown file at your site root that gives AI agents a curated map of your content. Here is the format, the tooling, and the limits.
 
