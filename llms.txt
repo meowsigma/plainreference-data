@@ -12,6 +12,7 @@ Articles are plain Markdown at https://plainreference.com/articles/<slug>.md (HT
 
 ## Model Context Protocol (MCP)
 
+- [MCP Server Discovery: Server Cards, AI Catalog and Registries](https://plainreference.com/articles/mcp-server-discovery-server-cards-ai-catalog-registries.md): How MCP clients find remote servers: server/discover requests, SEP-2127 Server Cards, the AI Catalog at /.well-known/ai-catalog.json, and registry APIs.
 - [MCP Protocol Revisions: Stateless 2026-07-28 vs Handshake 2025-11-25](https://plainreference.com/articles/mcp-stateless-vs-handshake-revisions.md): MCP 2026-07-28 removes the initialize handshake and protocol sessions by putting version and capabilities in every request; 2025-11-25 negotiates them in initialize.
 - [MCP Client Configuration Matrix: Paths, Scopes and Transports (Dec 2026)](https://plainreference.com/articles/mcp-client-config-matrix.md): Side-by-side MCP config file paths, JSON/TOML root keys, scopes, transports, and CLI add commands for 8 coding and desktop clients as of December 2026.
 - [MCP vs A2A: what each protocol is for](https://plainreference.com/articles/mcp-vs-a2a.md): MCP connects one agent to its tools and data; A2A connects agents to each other. They solve different problems and are meant to be used together.

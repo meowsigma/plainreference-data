@@ -50,10 +50,11 @@ cline mcp add plainreference https://plainreference.com/mcp --transport http --y
 | [What Is an AI Agent Reliability Runbook?](https://plainreference.com/articles/what-is-an-ai-agent-reliability-runbook/) | [manifest.json](data/agentops-runbook-demo/manifest.json) | 2026-12-08 |
 | [RTX 3090 Local LLM Benchmarks: Qwen3.8-Flash-Next on Strata (Nov 2026)](https://plainreference.com/articles/rtx-3090-local-llm-speed-benchmarks-november/) | [rtx3090-local-llm-benchmarks-2026-11.csv](data/rtx3090-local-llm-benchmarks-2026-11.csv) (36 rows), [rtx3090-benchmark-manifest-2026-11.json](data/rtx3090-benchmark-manifest-2026-11.json) | 2026-12-19 |
 
-## Reference Articles (24 published)
+## Reference Articles (25 published)
 
 | Title (Canonical HTML) | Markdown Mirror | Tags | Updated |
 |---|---|---|---|
+| [MCP Server Discovery: Server Cards, AI Catalog and Registries](https://plainreference.com/articles/mcp-server-discovery-server-cards-ai-catalog-registries/) | [Markdown](articles/mcp-server-discovery-server-cards-ai-catalog-registries.md) | mcp, web-indexing, dev-tools | 2026-12-25 |
 | [How AI Search Engines Index and Cite Pages (December 2026)](https://plainreference.com/articles/how-ai-search-engines-index-and-cite-pages/) | [Markdown](articles/how-ai-search-engines-index-and-cite-pages.md) | web-indexing, llms | 2026-12-24 |
 | [IndexNow Protocol Reference: Engines, Endpoints, and Rate Limits](https://plainreference.com/articles/indexnow-protocol-reference/) | [Markdown](articles/indexnow-protocol-reference.md) | web-indexing | 2026-12-21 |
 | [Used RTX 3090 vs new mid-range GPU for local AI, as of December 2026](https://plainreference.com/articles/used-rtx-3090-vs-new-mid-range-gpu-for-local-ai/) | [Markdown](articles/used-rtx-3090-vs-new-mid-range-gpu-for-local-ai.md) | local-ai, llms | 2026-12-21 |
