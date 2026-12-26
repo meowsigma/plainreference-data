@@ -36,6 +36,7 @@ Articles are plain Markdown at https://plainreference.com/articles/<slug>.md (HT
 
 ## Local AI
 
+- [LLM Quantization Formats Compared: GGUF, AWQ, EXL2 and NVFP4](https://plainreference.com/articles/llm-quantization-formats-compared.md): How GGUF, AWQ, EXL2 and NVFP4 differ as of December 2026: containers, bits per weight, block scaling, engine support and hardware.
 - [Used RTX 3090 vs new mid-range GPU for local AI, as of December 2026](https://plainreference.com/articles/used-rtx-3090-vs-new-mid-range-gpu-for-local-ai.md): RTX 3090 versus RTX 5070 Ti and RTX 5070 for a home AI lab: VRAM, power and dated December 2026 prices from NVIDIA specs and Newegg listings.
 - [RTX 3090 Local LLM Benchmarks: Qwen3.8-Flash-Next on Strata (Nov 2026)](https://plainreference.com/articles/rtx-3090-local-llm-speed-benchmarks-november.md): 36 measured RTX 3090 decode runs of Qwen3.8-Flash-Next-FP4-Local-QAD on Strata (75.3-94.0 tok/s) with downloadable CSV and SHA-256 manifest.
 
