@@ -1,0 +1,132 @@
+{
+  "dataset": "coding-agent-skills-plugins-matrix-2026-12",
+  "schema_version": "1.0",
+  "name": "Coding Agent Skills and Plugin Formats Matrix (December 2026)",
+  "verified_date": "2026-12-26",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "count": 8,
+  "columns": [
+    "vendor_surface",
+    "skill_project_locations",
+    "skill_user_locations",
+    "skill_required_frontmatter",
+    "skill_optional_frontmatter",
+    "plugin_manifest",
+    "plugin_component_layout",
+    "instruction_files",
+    "rule_format_and_frontmatter",
+    "verified_date",
+    "primary_source_urls"
+  ],
+  "rows": [
+    {
+      "vendor_surface": "Claude Code",
+      "skill_project_locations": ".claude/skills/<skill-name>/SKILL.md; nested <subdir>/.claude/skills/<skill-name>/SKILL.md; plugin <plugin>/skills/<skill-name>/SKILL.md; enterprise managed settings dir; --add-dir .claude/skills/",
+      "skill_user_locations": "~/.claude/skills/<skill-name>/SKILL.md; claude.ai account skills sync to ~/.claude/skills/synced/",
+      "skill_required_frontmatter": "All fields optional; description recommended",
+      "skill_optional_frontmatter": "name, when_to_use, argument-hint, arguments, disable-model-invocation, user-invocable, allowed-tools, disallowed-tools, model, effort, context, agent, background, hooks, paths, shell, metadata, license, compatibility; claude.ai uploads, Skills API and package_skill.py accept only name, description, license, compatibility, metadata, allowed-tools",
+      "plugin_manifest": ".claude-plugin/plugin.json (optional); marketplaces at .claude-plugin/marketplace.json",
+      "plugin_component_layout": "skills/, commands/, agents/, hooks/hooks.json, MCP servers (.mcp.json with ${CLAUDE_PLUGIN_ROOT}); install scopes user, project, local; ~/.claude/plugins/",
+      "instruction_files": "CLAUDE.md or .claude/CLAUDE.md; ~/.claude/CLAUDE.md",
+      "rule_format_and_frontmatter": ".claude/rules/*.md with paths globs (list or comma-separated string); ~/.claude/rules",
+      "verified_date": "2026-12-26",
+      "primary_source_urls": "https://code.claude.com/docs/en/skills ; https://code.claude.com/docs/en/plugins/manifest-reference ; https://code.claude.com/docs/en/plugins/components ; https://code.visualstudio.com/docs/agents/reference/custom-instructions-reference"
+    },
+    {
+      "vendor_surface": "VS Code (harnesses: Copilot",
+      "skill_project_locations": " Anthropic Claude",
+      "skill_user_locations": " OpenAI Codex",
+      "skill_required_frontmatter": " Local)",
+      "skill_optional_frontmatter": "Copilot .github/skills/; Anthropic Claude .claude/skills/; OpenAI Codex .agents/skills/; Local .github/skills/, .claude/skills/, .agents/skills/",
+      "plugin_manifest": "Copilot ~/.copilot/skills/; Anthropic Claude ~/.claude/skills/; OpenAI Codex ~/.agents/skills/; Local ~/.copilot/skills/, ~/.claude/skills/, ~/.agents/skills/",
+      "plugin_component_layout": "name and description required (Copilot harness)",
+      "instruction_files": "argument-hint, user-invocable (default true), disable-model-invocation (default false), context fork (experimental)",
+      "rule_format_and_frontmatter": "Agent Plugins 1.0 plugin.json ($schema https://agent-plugins.org/schemas/1.0.0/plugin.schema.json); Copilot plugin.json; Claude .claude-plugin/plugin.json; Legacy OpenPlugin .plugin/plugin.json",
+      "verified_date": "Agent Plugins: skills/, mcp.json, hooks.json; com.github.copilot/ agents/, commands/, rules/, hooks/, automations/; ${PLUGIN_ROOT}/${PLUGIN_DATA}, ${CLAUDE_PLUGIN_ROOT}",
+      "primary_source_urls": "Copilot .github/copilot-instructions.md or AGENTS.md; Anthropic Claude CLAUDE.md or .claude/CLAUDE.md; OpenAI Codex AGENTS.md; Local .github/copilot-instructions.md, AGENTS.md or CLAUDE.md",
+      "null": [
+        ".github/instructions/**/*.instructions.md with name, description, applyTo; .claude/rules/*.md with paths; nested AGENTS.md",
+        "2026-12-26",
+        "https://code.visualstudio.com/docs/agents/reference/agent-skills-reference ; https://code.visualstudio.com/docs/agents/reference/agent-plugin-reference ; https://code.visualstudio.com/docs/agents/reference/custom-instructions-reference ; https://code.visualstudio.com/docs/agent-customization/agent-plugins"
+      ]
+    },
+    {
+      "vendor_surface": "OpenAI Codex",
+      "skill_project_locations": "$CWD/.agents/skills; $CWD/../.agents/skills; $REPO_ROOT/.agents/skills",
+      "skill_user_locations": "$HOME/.agents/skills; /etc/codex/skills (admin); bundled system skills skill-creator and skill-installer",
+      "skill_required_frontmatter": "name and description required",
+      "skill_optional_frontmatter": "agents/openai.yaml metadata; [[skills.config]] path or name with enabled false; skills.max_context_tokens up to 10,000 tokens; omit_skill_descriptions",
+      "plugin_manifest": "Plugins distribute skills and connectors through the universal plugin directory shared by ChatGPT and Codex; no manifest path documented on the plugin pages reviewed",
+      "plugin_component_layout": "Plugin bundles one or more skills; optional registered MCP server connections, bundled MCP server configuration and presentation assets",
+      "instruction_files": "AGENTS.md and AGENTS.override.md chain from repo root to working dir; ~/.codex/AGENTS.md; project_doc_fallback_filenames; project_doc_max_bytes default 32 KiB",
+      "rule_format_and_frontmatter": ".codex/rules/*.rules prefix_rule Starlark command policy (experimental); ~/.codex/rules/default.rules; decisions allow, prompt, forbidden",
+      "verified_date": "2026-12-26",
+      "primary_source_urls": "https://learn.chatgpt.com/codex/build-skills ; https://learn.chatgpt.com/codex/agent-configuration/agents-md ; https://learn.chatgpt.com/codex/agent-configuration/rules ; https://learn.chatgpt.com/codex/build-plugins"
+    },
+    {
+      "vendor_surface": "Grok Build - Agents Window",
+      "skill_project_locations": ".agents/skills/, .cursor/skills/; nested project directories scoped to their directory",
+      "skill_user_locations": "~/.agents/skills/, ~/.cursor/skills/; compatibility reads .claude/skills/, .codex/skills/, ~/.claude/skills/, ~/.codex/skills/",
+      "skill_required_frontmatter": "name (lowercase letters, numbers, hyphens; must match parent folder) and description required",
+      "skill_optional_frontmatter": "paths, disable-model-invocation, icon, color, metadata; legacy globs accepted",
+      "plugin_manifest": "Agent Plugins plugin.json at root; Grok Build Plugins .cursor-plugin/plugin.json",
+      "plugin_component_layout": "Agent Plugins: skills/, mcp.json. Grok Build Plugins: rules/, skills/, agents/, commands/, hooks/hooks.json, mcp.json, assets/, scripts/; variables schema; ${CURSOR_PLUGIN_ROOT}/${CLAUDE_PLUGIN_ROOT}",
+      "instruction_files": ".cursor/rules/*.mdc; AGENTS.md; user rules; team rules on Team and Enterprise plans",
+      "rule_format_and_frontmatter": ".cursor/rules/*.mdc with description, globs, alwaysApply; plain .md ignored in Agents Window",
+      "verified_date": "2026-12-26",
+      "primary_source_urls": "https://docs.grok.com/build/agents-window/skills ; https://docs.grok.com/build/agents-window/reference/plugins ; https://docs.grok.com/build/agents-window/rules"
+    },
+    {
+      "vendor_surface": "Grok Build - Terminal UI",
+      "skill_project_locations": "./.grok/skills/ walked up to repo root; enabled plugin skills/; [skills] paths in ~/.grok/config.toml",
+      "skill_user_locations": "~/.grok/skills/, ~/.agents/skills/ (AGENTS.md compatibility)",
+      "skill_required_frontmatter": "name optional (directory name if omitted); description optional (first body paragraph if omitted)",
+      "skill_optional_frontmatter": "when-to-use (alias when_to_use), paths, allowed-tools (does not grant or restrict tools), argument-hint, user-invocable (only literal true counts), disable-model-invocation, metadata; accepts model, effort, license, compatibility without applying them; extra keys ignored",
+      "plugin_manifest": "Plugins from ./.grok/plugins/, ~/.grok/plugins/, marketplace installs under ~/.grok/plugins/marketplaces/, [plugins] paths, --plugin-dir",
+      "plugin_component_layout": "Skills, agents, hooks, MCP servers, LSP servers; marketplace sources in [[marketplace.sources]] and ~/.grok/plugins/known_marketplaces.json; GROK_PLUGIN_ROOT/GROK_PLUGIN_DATA",
+      "instruction_files": "AGENTS.md family (AGENTS.md, Agents.md, AGENT.md) walked cwd to repo root; CLAUDE.md family; .claude/rules/",
+      "rule_format_and_frontmatter": ".grok/rules/*.md; .cursor/rules *.md and *.mdc (.mdc read except in subfolders); .claude/rules/*.md; plain .md in .cursor/rules read; .md and always-apply .mdc rules load every session in full; .mdc rules with globs or description load as pointer to the file; manual ones do not load",
+      "verified_date": "2026-12-26",
+      "primary_source_urls": "https://docs.grok.com/build/features/skills-plugins-marketplaces ; https://docs.grok.com/build/agents-window/reference/plugins"
+    },
+    {
+      "vendor_surface": "Zed",
+      "skill_project_locations": "<worktree>/.agents/skills/ (flat layout only)",
+      "skill_user_locations": "~/.agents/skills/ (flat layout only); remote projects use remote machine's ~/.agents/skills/",
+      "skill_required_frontmatter": "name (max 64 chars, lowercase letters, numbers, hyphens) and description (keep at 1024 chars or fewer) required",
+      "skill_optional_frontmatter": "disable-model-invocation",
+      "plugin_manifest": "extension.toml in a Git repository (Zed extensions); skills from skills.sh registry or zed://skill links",
+      "plugin_component_layout": "Extensions provide languages, debuggers, themes, icon themes, snippets and MCP servers; procedural parts in Rust compiled to WebAssembly; dev extension install",
+      "instruction_files": "~/.config/zed/AGENTS.md (Windows %APPDATA%\\Zed\\AGENTS.md); project first match of .rules, .cursorrules, .windsurfrules, .clinerules, .github/copilot-instructions.md, AGENT.md, AGENTS.md, CLAUDE.md, GEMINI.md",
+      "rule_format_and_frontmatter": "Rules replaced by Skills and Instructions; .rules remain as compatibility project instruction files",
+      "verified_date": "2026-12-26",
+      "primary_source_urls": "https://zed.dev/docs/ai/skills ; https://zed.dev/docs/ai/instructions ; https://zed.dev/docs/extensions/developing-extensions"
+    },
+    {
+      "vendor_surface": "Cline",
+      "skill_project_locations": ".clinerules/ or .cline/rules/ (rules, not skills)",
+      "skill_user_locations": "~/Documents/Cline/Rules (macOS/Linux/WSL); Documents\\Cline\\Rules (Windows); ~/.cline/rules, ~/Cline/Rules; ~/.agents/AGENTS.md",
+      "skill_required_frontmatter": "Rules page documents rules, not SKILL.md skills",
+      "skill_optional_frontmatter": "Rules use YAML frontmatter with paths for conditional activation",
+      "plugin_manifest": "Rules page documents rules; plugin manifest not covered on that page",
+      "plugin_component_layout": "Rules page documents rules; plugin packaging not covered on that page",
+      "instruction_files": ".clinerules/, .cline/rules/, .cursorrules, .windsurfrules, AGENTS.md, ~/.agents/AGENTS.md",
+      "rule_format_and_frontmatter": "Rules markdown; conditional rules YAML frontmatter paths array of globs; paths [] never activates; invalid YAML fails open",
+      "verified_date": "2026-12-26",
+      "primary_source_urls": "https://docs.cline.bot/customization/cline-rules"
+    },
+    {
+      "vendor_surface": "Continue",
+      "skill_project_locations": ".continue/rules/ at workspace root (rules, not skills)",
+      "skill_user_locations": "Rules page documents rules; user skill directory not covered",
+      "skill_required_frontmatter": "Rules page documents rules, not SKILL.md skills",
+      "skill_optional_frontmatter": "Rules use Markdown or YAML with name, globs, regex, description, alwaysApply",
+      "plugin_manifest": "Rules page documents rules; plugin manifest not covered on that page",
+      "plugin_component_layout": "Rules page documents rules; plugin packaging not covered on that page",
+      "instruction_files": "Rules page documents rules; instruction files not covered on that page",
+      "rule_format_and_frontmatter": ".continue/rules/*.md (Markdown recommended; YAML still supported); frontmatter name (required for YAML), globs, regex, description, alwaysApply",
+      "verified_date": "2026-12-26",
+      "primary_source_urls": "https://docs.continue.dev/customize/deep-dives/rules"
+    }
+  ]
+}
