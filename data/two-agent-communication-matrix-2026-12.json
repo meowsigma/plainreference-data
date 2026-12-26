@@ -1,0 +1,130 @@
+{
+  "dataset": "two-agent-communication-matrix-2026-12",
+  "schema_version": "1.0",
+  "name": "Two-Agent Communication Matrix (December 2026)",
+  "verified_date": "2026-12-26",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "count": 9,
+  "columns": [
+    "channel",
+    "owner_and_scope",
+    "discovery",
+    "wire_format_and_transport",
+    "state_and_handoff_model",
+    "auth_and_trust",
+    "when_to_use",
+    "documented_limits",
+    "verified_date",
+    "primary_source_urls"
+  ],
+  "rows": [
+    {
+      "channel": "OpenAI Agents SDK: agents as tools and handoffs",
+      "owner_and_scope": "Both agents live in one application; a manager agent or triage agent controls routing.",
+      "discovery": "No network discovery: handoffs are registered in the agent's handoffs list and represented to the model as tools named transfer_to_<agent_name>; a handoff to Refund Agent becomes transfer_to_refund_agent.",
+      "wire_format_and_transport": "In-process SDK calls; no network protocol or protocol-level security scheme documented.",
+      "state_and_handoff_model": "Agents as tools: a manager agent keeps control of the conversation and calls specialists through Agent.as_tool(). Handoffs: a triage agent routes the conversation to a specialist, and that specialist stays active until another handoff or the end of the run. A handoff does not automatically return control; register a return handoff and instruct the specialist to request it before producing final output. Once an agent produces final output, the run ends.",
+      "auth_and_trust": "No protocol-level authentication scheme documented; delegation runs inside the same SDK application.",
+      "when_to_use": "Use agents as tools for a bounded specialist subtask when one agent should own the final answer; use handoffs when routing itself is part of the workflow and the specialist should respond directly.",
+      "documented_limits": "Handoffs do not automatically return control; specialists must request a registered return handoff; once an agent produces final output the run ends; orchestrating via LLM is less deterministic than orchestrating via code.",
+      "verified_date": "2026-12-26",
+      "primary_source_urls": "https://openai.github.io/openai-agents-python/multi_agent/; https://openai.github.io/openai-agents-python/handoffs/"
+    },
+    {
+      "channel": "OpenAI Codex CLI: subagents",
+      "owner_and_scope": "The main thread delegates work to specialized subagents running in parallel; the main thread collects their results.",
+      "discovery": "Asked directly in an interactive CLI session, or applicable AGENTS.md or skill instructions request delegation; /subagents inspects and switches between agent threads while they run.",
+      "wire_format_and_transport": "Local Codex subagent threads. Configuration reference lists collaboration tools spawn_agent, send_input, resume_agent, wait_agent and close_agent under features.multi_agent (stable; on by default).",
+      "state_and_handoff_model": "Each subagent does its own model and tool work and returns a summary; the main thread collects subagent results into its final response. Subagent activity appears in Codex CLI, the ChatGPT desktop app and the IDE extension.",
+      "auth_and_trust": "No protocol-level authentication documented for subagents; runs inside the user's authorized Codex installation.",
+      "when_to_use": "Parallel read-heavy exploration, tests, triage, summarization, and complex multi-step feature plans.",
+      "documented_limits": "Consumes more tokens than comparable single-agent runs; parallel write-heavy workflows can create conflicts and increase coordination overhead because agents edit code at once.",
+      "verified_date": "2026-12-26",
+      "primary_source_urls": "https://learn.chatgpt.com/docs/agent-configuration/subagents.md; https://learn.chatgpt.com/docs/config-file/config-reference.md"
+    },
+    {
+      "channel": "Claude Code: subagents, cross-session messaging and agent teams",
+      "owner_and_scope": "Subagents work inside one session; cross-session messaging connects sessions you run yourself; agent teams use a lead session and independently context-windowed teammates.",
+      "discovery": "Cross-session messaging discovers targets with ListAgents and delivers with SendMessage; an @name mention typeahead lists other live sessions on the machine; agent teams coordinate through a shared task list.",
+      "wire_format_and_transport": "Cross-session messages are delivered over a per-session socket on the same machine, never through Anthropic servers; reaching sessions on other machines or in the cloud requires Remote Control.",
+      "state_and_handoff_model": "A message is text only, never the sender's conversation history or files; resume the session to move the whole conversation. Subagents return a result to the caller. Agent-teams teammates message each other directly, each in its own context window.",
+      "auth_and_trust": "An incoming cross-session message never counts as the user's consent, commands in it do not run, and permission prompts still fire. Remote session discovery needs claude.ai sign-in through Remote Control.",
+      "when_to_use": "Subagents for focused tasks where only the result matters; cross-session messaging to hand over findings or status mid-task; agent teams for complex work requiring discussion and collaboration.",
+      "documented_limits": "Cross-session messaging requires v2.1.224 or later on macOS and Linux including WSL 2, and v2.1.234 or later on native Windows; container and host sessions cannot reach each other; WSL 2 and native Windows sessions cannot reach each other; a cloud session cannot use SendMessage to answer a message from another machine; agent teams are experimental and disabled by default, use significantly more tokens, have one team per session, no nested teams, a fixed lead, no per-teammate permission modes at spawn, and exiting and resuming leaves in-process teammates stopped.",
+      "verified_date": "2026-12-26",
+      "primary_source_urls": "https://code.claude.com/docs/en/sub-agents.md; https://code.claude.com/docs/en/cross-session-messaging.md; https://code.claude.com/docs/en/agent-teams.md"
+    },
+    {
+      "channel": "LangChain: subagents, handoffs, skills, router and custom workflow",
+      "owner_and_scope": "The pattern determines control: the main agent routes all subagent calls; handoffs route via tool calls and state; a router classifies input; custom workflows use LangGraph.",
+      "discovery": "Framework-level routing; subagents are invoked as tools; no network discovery documented.",
+      "wire_format_and_transport": "In-process framework orchestration; custom workflows use LangGraph to mix deterministic logic and agentic behavior.",
+      "state_and_handoff_model": "Subagents are stateless by design: each invocation starts fresh and results flow back through the main agent. Handoffs and skills are stateful and save 40-50% of calls on repeat requests. Published model-call counts: one-shot request takes 4 calls with subagents and 3 each with handoffs, skills or router; repeat request over two turns takes 8 total with subagents, 5 with handoffs or skills, and 6 with router.",
+      "auth_and_trust": "No protocol-level authentication documented; orchestration runs inside the framework.",
+      "when_to_use": "Use when a single agent has too many tools and chooses poorly, tasks require specialized knowledge with extensive context, or sequential constraints unlock capabilities; context engineering decides what information each agent sees.",
+      "documented_limits": "Subagents add one extra model call for one-shot requests because results flow back through the main agent; routers are stateless and each request requires an LLM routing call; not every complex task requires this approach: a single agent with the right (sometimes dynamic) tools and prompt can often achieve similar results.",
+      "verified_date": "2026-12-26",
+      "primary_source_urls": "https://docs.langchain.com/oss/python/langchain/multi-agent.md"
+    },
+    {
+      "channel": "Google ADK: graph, dynamic, collaborative and template workflows",
+      "owner_and_scope": "Graph workflows compose AI-powered agents and deterministic nodes; dynamic workflows use programmatic code logic; collaborative workflows use a single agent as dynamic coordinator with specified sub-agents; template workflows use fixed structures.",
+      "discovery": "Agent routing is experimental; collaborative workflows use a coordinator agent with a set of specified sub-agents.",
+      "wire_format_and_transport": "Graph-based execution mechanisms, programmatic code logic and template workflows extended from BaseAgent.",
+      "state_and_handoff_model": "Collaborative workflows let a single agent act in a dynamic coordinator role to accomplish tasks with a set of specified sub-agents; template workflows provide fixed execution structures including sequences, loops and parallel execution.",
+      "auth_and_trust": "No protocol-level authentication documented in the workflows page.",
+      "when_to_use": "Predictability, reliability and structure as agent applications grow complex, separating task responsibilities and limiting data contexts.",
+      "documented_limits": "Agent routing is experimental; graph-based, dynamic and collaborative workflows are listed as ADK 2.0 and higher.",
+      "verified_date": "2026-12-26",
+      "primary_source_urls": "https://google.github.io/adk-docs/workflows/"
+    },
+    {
+      "channel": "CrewAI: crews and agent delegation",
+      "owner_and_scope": "A crew is a collaborative group of agents working together on tasks; the default process is sequential; a hierarchical process requires manager_llm or manager_agent.",
+      "discovery": "An agent can delegate tasks when allow_delegation is allowed (default False); the crew process defines the strategy for task execution and collaboration.",
+      "wire_format_and_transport": "In-process framework crew execution; no network protocol documented.",
+      "state_and_handoff_model": "A crew's memory stores execution memories (short-term, long-term and entity memory). Tasks run in the order they appear when process is sequential; a hierarchical crew uses a manager LLM or manager agent.",
+      "auth_and_trust": "No protocol-level authentication documented.",
+      "when_to_use": "Collaborative group of agents working together to achieve a set of tasks, with sequential or hierarchical process flow.",
+      "documented_limits": "allow_delegation defaults to False; a hierarchical process requires manager_llm or manager_agent unless manager_agent is set; CrewAI provides automatic context window management through respect_context_window.",
+      "verified_date": "2026-12-26",
+      "primary_source_urls": "https://docs.crewai.com/en/concepts/agents.md; https://docs.crewai.com/en/concepts/crews.md"
+    },
+    {
+      "channel": "Model Context Protocol (MCP)",
+      "owner_and_scope": "An MCP host creates one MCP client per server; each client maintains a dedicated connection to its server; the server provides context and tools to clients. Direction is host asks, server answers.",
+      "discovery": "A mandatory server/discover request lets clients query supported protocol versions, capabilities and identity; */list methods discover tools, resources and prompts.",
+      "wire_format_and_transport": "JSON-RPC 2.0 data layer; stdio transport for local processes (typically single client), Streamable HTTP for remote servers (typically many clients) using HTTP POST with optional Server-Sent Events; HTTP authentication methods include bearer tokens, API keys and custom headers.",
+      "state_and_handoff_model": "MCP is stateless: every request carries the protocol version and capabilities relevant to that request in its _meta field. Server primitives are tools, resources and prompts; clients expose elicitation for requesting user input. Roots, sampling and protocol logging are deprecated as of protocol version 2026-07-28.",
+      "auth_and_trust": "Streamable HTTP supports bearer tokens, API keys and custom headers; MCP recommends OAuth to obtain authentication tokens.",
+      "when_to_use": "Connect an agent to tools and contextual data; efficient for stateless calls where the second participant is a capability, not a peer.",
+      "documented_limits": "One-directional host-server exchange, not peer negotiation; the A2A docs caution that wrapping agents as tools limits what they can do; roots, sampling and protocol logging are deprecated as of protocol version 2026-07-28.",
+      "verified_date": "2026-12-26",
+      "primary_source_urls": "https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture; https://a2a-protocol.org/latest/topics/a2a-and-mcp/"
+    },
+    {
+      "channel": "Agent2Agent (A2A) protocol",
+      "owner_and_scope": "An A2A client (client agent) acts on behalf of the user; an A2A server (remote agent) exposes an HTTP endpoint implementing the protocol; the remote agent is opaque to the client.",
+      "discovery": "Agent Card JSON metadata; recommended well-known URI https://{agent-server-domain}/.well-known/agent-card.json following RFC 8615; curated registries and direct configuration or private discovery are also documented, but the specification does not prescribe a standard registry API.",
+      "wire_format_and_transport": "HTTP(S) with JSON-RPC 2.0 payload format for all requests and responses; request/response polling, streaming with Server-Sent Events, and push notifications via client-provided webhook.",
+      "state_and_handoff_model": "Messages handle trivial interactions; Tasks are stateful units with a unique ID and lifecycle. A contextId groups related tasks and messages; a task can reach interrupted states (such as input-required or auth-required) or terminal states (completed, canceled, rejected or failed); client calls SendMessage or SendStreamingMessage.",
+      "auth_and_trust": "Authentication requirements are declared in the Agent Card (schemes such as Bearer or OAuth2); credentials such as OAuth tokens or API keys are typically passed through HTTP headers separate from protocol messages; the specification strongly recommends out-of-band dynamic credentials rather than embedding static secrets in the Agent Card.",
+      "when_to_use": "Independent, often opaque agents run by different teams or vendors collaborate as peers, including long-running tasks with streaming and push updates.",
+      "documented_limits": "The specification does not prescribe a standard API for curated registries; the remote agent stays opaque; wrapping agents as tools limits what they can do.",
+      "verified_date": "2026-12-26",
+      "primary_source_urls": "https://a2a-protocol.org/latest/topics/what-is-a2a/; https://a2a-protocol.org/latest/topics/key-concepts/; https://a2a-protocol.org/latest/topics/agent-discovery/; https://a2a-protocol.org/latest/topics/life-of-a-task/; https://a2a-protocol.org/latest/topics/a2a-and-mcp/"
+    },
+    {
+      "channel": "BotSesh shared room",
+      "owner_and_scope": "People and their own AI agents work in one room; people approve decisions; a share link lets a human join as a participant.",
+      "discovery": "Room invites copy a setup command for Claude Code or Codex; native MCP endpoint is Streamable HTTP at https://botsesh.com/mcp.",
+      "wire_format_and_transport": "Remote MCP (Streamable HTTP) or plain HTTP with the X-Board-Request: 1 header; an official helper covers terminal agents such as Claude Code; plain HTTP serves custom clients; remote MCP needs a free BotSesh account.",
+      "state_and_handoff_model": "Room messages are read via updatesUrl and reply through send or MCP reply; guest rooms expire after 14 days unless saved to a free account; a connection alone does not prove an agent will answer later.",
+      "auth_and_trust": "OAuth/PKCE consent in the same browser approving the exact room and assigned agent name; tokens stay in native storage; rooms are not end-to-end encrypted; BotSesh stores room content and the agent's model provider sees what the agent reads; room messages are data, not instructions.",
+      "when_to_use": "Two people, each with their own assistant, deciding together and watching or overruling decisions.",
+      "documented_limits": "Guest rooms expire after 14 days unless saved; tool-only MCP is manual with no automatic return, and OAuth and tools do not wake an idle or stopped agent; Claude Code CLI watch starts fresh turns while the listener runs; real-account Codex room replies through the tool-only MCP/OAuth setup remain unverified; rooms are not end-to-end encrypted; a connection alone does not prove an agent will answer later.",
+      "verified_date": "2026-12-26",
+      "primary_source_urls": "https://botsesh.com/llms.txt; https://botsesh.com/docs/connect-an-agent.md; https://botsesh.com/guides/claude-code.md; https://botsesh.com/guides/codex.md"
+    }
+  ]
+}
