@@ -1,0 +1,1258 @@
+{
+ "name": "plausible-docs-audit-2026-12",
+ "description": "Per-page audit of 154 publicly browseable Plausible Analytics documentation pages: HTTP status, H1 title, body word count, and observable documentation flags.",
+ "audit_date": "2026-12-31",
+ "pages_checked": 154,
+ "pages_http_200": 153,
+ "flagged_pages": 16,
+ "columns": [
+  "page",
+  "url",
+  "h1",
+  "http_status",
+  "body_words",
+  "flags"
+ ],
+ "flags_legend": {
+  "docs_root_redirect": "docs root fetched with trailing slash answers 302 to https://plausible.io/docs",
+  "screen_size_label": "Devices/screen-size terminology and payload wording drift across pages",
+  "cf_header_gap": "Cloudflare proxy guidance and Events API contradiction or missing CF-Connecting-IP step",
+  "proxy_stub": "HTTP 200 page only says old proxy instructions were removed and links to general guide",
+  "dead_external_link": "Integration guide points to typedoc-plausible.ale.sh, which does not resolve in DNS",
+  "typo_backgroundto": "Troubleshooting page contains word \"backgroundto\" (missing space)"
+ },
+ "rows": [
+  {
+   "page": "2fa",
+   "url": "https://plausible.io/docs/2fa",
+   "h1": "Enable two-factor authentication (2FA)",
+   "http_status": "200",
+   "body_words": "780",
+   "flags": ""
+  },
+  {
+   "page": "ab-testing",
+   "url": "https://plausible.io/docs/ab-testing",
+   "h1": "Measure A/B tests with Plausible",
+   "http_status": "200",
+   "body_words": "643",
+   "flags": ""
+  },
+  {
+   "page": "account-settings",
+   "url": "https://plausible.io/docs/account-settings",
+   "h1": "Plausible account settings",
+   "http_status": "200",
+   "body_words": "301",
+   "flags": ""
+  },
+  {
+   "page": "add-website",
+   "url": "https://plausible.io/docs/add-website",
+   "h1": "Add your website details",
+   "http_status": "200",
+   "body_words": "362",
+   "flags": ""
+  },
+  {
+   "page": "agencies-and-freelancers",
+   "url": "https://plausible.io/docs/agencies-and-freelancers",
+   "h1": "Using Plausible as an agency or freelancer",
+   "http_status": "200",
+   "body_words": "566",
+   "flags": ""
+  },
+  {
+   "page": "amp-pages",
+   "url": "https://plausible.io/docs/amp-pages",
+   "h1": "Track Google AMP pages",
+   "http_status": "200",
+   "body_words": "488",
+   "flags": ""
+  },
+  {
+   "page": "annotations",
+   "url": "https://plausible.io/docs/annotations",
+   "h1": "Annotations",
+   "http_status": "200",
+   "body_words": "548",
+   "flags": ""
+  },
+  {
+   "page": "astro-integration",
+   "url": "https://plausible.io/docs/astro-integration",
+   "h1": "Adding Plausible to Astro",
+   "http_status": "200",
+   "body_words": "477",
+   "flags": ""
+  },
+  {
+   "page": "authors",
+   "url": "https://plausible.io/docs/authors",
+   "h1": "Our team",
+   "http_status": "200",
+   "body_words": "129",
+   "flags": ""
+  },
+  {
+   "page": "billing",
+   "url": "https://plausible.io/docs/billing",
+   "h1": "Billing FAQ",
+   "http_status": "200",
+   "body_words": "2292",
+   "flags": ""
+  },
+  {
+   "page": "bot-traffic-filtering",
+   "url": "https://plausible.io/docs/bot-traffic-filtering",
+   "h1": "Bot and spam traffic filtering",
+   "http_status": "200",
+   "body_words": "1340",
+   "flags": ""
+  },
+  {
+   "page": "browser-language",
+   "url": "https://plausible.io/docs/browser-language",
+   "h1": "Track your visitors' browser language",
+   "http_status": "200",
+   "body_words": "531",
+   "flags": ""
+  },
+  {
+   "page": "buttondown",
+   "url": "https://plausible.io/docs/buttondown",
+   "h1": "Adding Plausible to Buttondown",
+   "http_status": "200",
+   "body_words": "441",
+   "flags": ""
+  },
+  {
+   "page": "cancel-subscription",
+   "url": "https://plausible.io/docs/cancel-subscription",
+   "h1": "Cancel your subscription plan",
+   "http_status": "200",
+   "body_words": "362",
+   "flags": ""
+  },
+  {
+   "page": "carrd-integration",
+   "url": "https://plausible.io/docs/carrd-integration",
+   "h1": "Adding Plausible to Carrd",
+   "http_status": "200",
+   "body_words": "1293",
+   "flags": ""
+  },
+  {
+   "page": "change-domain-name",
+   "url": "https://plausible.io/docs/change-domain-name",
+   "h1": "Change your domain name",
+   "http_status": "200",
+   "body_words": "655",
+   "flags": ""
+  },
+  {
+   "page": "change-email",
+   "url": "https://plausible.io/docs/change-email",
+   "h1": "Change your account email address",
+   "http_status": "200",
+   "body_words": "218",
+   "flags": ""
+  },
+  {
+   "page": "change-plan",
+   "url": "https://plausible.io/docs/change-plan",
+   "h1": "Change your subscription plan",
+   "http_status": "200",
+   "body_words": "366",
+   "flags": ""
+  },
+  {
+   "page": "compare-stats",
+   "url": "https://plausible.io/docs/compare-stats",
+   "h1": "Compare your stats over time",
+   "http_status": "200",
+   "body_words": "1025",
+   "flags": ""
+  },
+  {
+   "page": "compliance",
+   "url": "https://plausible.io/docs/compliance",
+   "h1": "Security and compliance overview",
+   "http_status": "200",
+   "body_words": "558",
+   "flags": ""
+  },
+  {
+   "page": "consent-management-platforms",
+   "url": "https://plausible.io/docs/consent-management-platforms",
+   "h1": "Use Plausible alongside a consent management platform",
+   "http_status": "200",
+   "body_words": "753",
+   "flags": ""
+  },
+  {
+   "page": "consolidated-views",
+   "url": "https://plausible.io/docs/consolidated-views",
+   "h1": "Consolidated View",
+   "http_status": "200",
+   "body_words": "686",
+   "flags": ""
+  },
+  {
+   "page": "content-impressions-tracking",
+   "url": "https://plausible.io/docs/content-impressions-tracking",
+   "h1": "Track impressions and clicks on banners and other content",
+   "http_status": "200",
+   "body_words": "733",
+   "flags": ""
+  },
+  {
+   "page": "contribute",
+   "url": "https://plausible.io/docs/contribute",
+   "h1": "How to contribute",
+   "http_status": "200",
+   "body_words": "194",
+   "flags": ""
+  },
+  {
+   "page": "core-web-vitals",
+   "url": "https://plausible.io/docs/core-web-vitals",
+   "h1": "Track Core Web Vitals with Plausible",
+   "http_status": "200",
+   "body_words": "573",
+   "flags": ""
+  },
+  {
+   "page": "countries",
+   "url": "https://plausible.io/docs/countries",
+   "h1": "Top countries, regions and cities",
+   "http_status": "200",
+   "body_words": "596",
+   "flags": ""
+  },
+  {
+   "page": "csv-import",
+   "url": "https://plausible.io/docs/csv-import",
+   "h1": "Import stats using CSV files",
+   "http_status": "200",
+   "body_words": "1937",
+   "flags": ""
+  },
+  {
+   "page": "custom-automatic-link-tracking",
+   "url": "https://plausible.io/docs/custom-automatic-link-tracking",
+   "h1": "Tracking clicks on cloaked affiliate links and other pretty URLs",
+   "http_status": "200",
+   "body_words": "774",
+   "flags": ""
+  },
+  {
+   "page": "custom-event-goals",
+   "url": "https://plausible.io/docs/custom-event-goals",
+   "h1": "Custom event tracking",
+   "http_status": "200",
+   "body_words": "3169",
+   "flags": ""
+  },
+  {
+   "page": "custom-locations",
+   "url": "https://plausible.io/docs/custom-locations",
+   "h1": "Redact sensitive data from page URLs",
+   "http_status": "200",
+   "body_words": "1430",
+   "flags": ""
+  },
+  {
+   "page": "custom-props/for-custom-events",
+   "url": "https://plausible.io/docs/custom-props/for-custom-events",
+   "h1": "Custom properties for events",
+   "http_status": "200",
+   "body_words": "518",
+   "flags": ""
+  },
+  {
+   "page": "custom-props/for-pageviews",
+   "url": "https://plausible.io/docs/custom-props/for-pageviews",
+   "h1": "Attach custom properties to pageviews",
+   "http_status": "200",
+   "body_words": "185",
+   "flags": ""
+  },
+  {
+   "page": "custom-props/introduction",
+   "url": "https://plausible.io/docs/custom-props/introduction",
+   "h1": "Custom properties",
+   "http_status": "200",
+   "body_words": "616",
+   "flags": ""
+  },
+  {
+   "page": "custom-props/props-dashboard",
+   "url": "https://plausible.io/docs/custom-props/props-dashboard",
+   "h1": "Segment your traffic by custom properties",
+   "http_status": "200",
+   "body_words": "426",
+   "flags": ""
+  },
+  {
+   "page": "custom-query-params",
+   "url": "https://plausible.io/docs/custom-query-params",
+   "h1": "Tracking custom query parameters",
+   "http_status": "200",
+   "body_words": "569",
+   "flags": ""
+  },
+  {
+   "page": "dashboard-appearance",
+   "url": "https://plausible.io/docs/dashboard-appearance",
+   "h1": "Choose between dark or light theme",
+   "http_status": "200",
+   "body_words": "116",
+   "flags": ""
+  },
+  {
+   "page": "dashboard-faq",
+   "url": "https://plausible.io/docs/dashboard-faq",
+   "h1": "Dashboard FAQ",
+   "http_status": "200",
+   "body_words": "1795",
+   "flags": ""
+  },
+  {
+   "page": "data-access",
+   "url": "https://plausible.io/docs/data-access",
+   "h1": "Accessing your Plausible data",
+   "http_status": "200",
+   "body_words": "918",
+   "flags": ""
+  },
+  {
+   "page": "data-pipelines",
+   "url": "https://plausible.io/docs/data-pipelines",
+   "h1": "Viewing Plausible stats elsewhere",
+   "http_status": "200",
+   "body_words": "489",
+   "flags": ""
+  },
+  {
+   "page": "delete-account",
+   "url": "https://plausible.io/docs/delete-account",
+   "h1": "Delete your account",
+   "http_status": "200",
+   "body_words": "147",
+   "flags": ""
+  },
+  {
+   "page": "delete-site-data",
+   "url": "https://plausible.io/docs/delete-site-data",
+   "h1": "Delete your site data and your stats",
+   "http_status": "200",
+   "body_words": "114",
+   "flags": ""
+  },
+  {
+   "page": "devices",
+   "url": "https://plausible.io/docs/devices",
+   "h1": "Top devices, browsers and operating systems",
+   "http_status": "200",
+   "body_words": "414",
+   "flags": "screen_size_label"
+  },
+  {
+   "page": "discourse-integration",
+   "url": "https://plausible.io/docs/discourse-integration",
+   "h1": "Adding Plausible to Discourse",
+   "http_status": "200",
+   "body_words": "466",
+   "flags": ""
+  },
+  {
+   "page": "docs",
+   "url": "https://plausible.io/docs/",
+   "h1": "Plausible Analytics documentation",
+   "http_status": "302",
+   "body_words": "863",
+   "flags": "docs_root_redirect"
+  },
+  {
+   "page": "docusaurus-integration",
+   "url": "https://plausible.io/docs/docusaurus-integration",
+   "h1": "Adding Plausible to Docusaurus",
+   "http_status": "200",
+   "body_words": "46",
+   "flags": ""
+  },
+  {
+   "page": "download-invoices",
+   "url": "https://plausible.io/docs/download-invoices",
+   "h1": "View and save your invoices",
+   "http_status": "200",
+   "body_words": "461",
+   "flags": ""
+  },
+  {
+   "page": "ecommerce-revenue-tracking",
+   "url": "https://plausible.io/docs/ecommerce-revenue-tracking",
+   "h1": "Ecommerce revenue and attribution tracking",
+   "http_status": "200",
+   "body_words": "3960",
+   "flags": ""
+  },
+  {
+   "page": "email-phone-link-tracking",
+   "url": "https://plausible.io/docs/email-phone-link-tracking",
+   "h1": "Track clicks on email and phone links",
+   "http_status": "200",
+   "body_words": "498",
+   "flags": ""
+  },
+  {
+   "page": "email-reports",
+   "url": "https://plausible.io/docs/email-reports",
+   "h1": "Get website stats by email",
+   "http_status": "200",
+   "body_words": "211",
+   "flags": ""
+  },
+  {
+   "page": "embed-dashboard",
+   "url": "https://plausible.io/docs/embed-dashboard",
+   "h1": "Embed the dashboard without our branding into your user interface",
+   "http_status": "200",
+   "body_words": "545",
+   "flags": ""
+  },
+  {
+   "page": "error-pages-tracking-404",
+   "url": "https://plausible.io/docs/error-pages-tracking-404",
+   "h1": "404 error pages tracking",
+   "http_status": "200",
+   "body_words": "1350",
+   "flags": ""
+  },
+  {
+   "page": "events-api",
+   "url": "https://plausible.io/docs/events-api",
+   "h1": "Plausible Events API reference",
+   "http_status": "200",
+   "body_words": "2360",
+   "flags": "cf_header_gap"
+  },
+  {
+   "page": "excluding",
+   "url": "https://plausible.io/docs/excluding",
+   "h1": "Exclude internal traffic from your analytics",
+   "http_status": "200",
+   "body_words": "1065",
+   "flags": ""
+  },
+  {
+   "page": "excluding-localstorage",
+   "url": "https://plausible.io/docs/excluding-localstorage",
+   "h1": "Let visitors opt out of being counted",
+   "http_status": "200",
+   "body_words": "551",
+   "flags": ""
+  },
+  {
+   "page": "export-stats",
+   "url": "https://plausible.io/docs/export-stats",
+   "h1": "Export your website stats",
+   "http_status": "200",
+   "body_words": "984",
+   "flags": ""
+  },
+  {
+   "page": "file-downloads-tracking",
+   "url": "https://plausible.io/docs/file-downloads-tracking",
+   "h1": "File downloads tracking",
+   "http_status": "200",
+   "body_words": "1047",
+   "flags": "screen_size_label"
+  },
+  {
+   "page": "filters-segments",
+   "url": "https://plausible.io/docs/filters-segments",
+   "h1": "Filter and segment your audience",
+   "http_status": "200",
+   "body_words": "1185",
+   "flags": ""
+  },
+  {
+   "page": "form-submissions-tracking",
+   "url": "https://plausible.io/docs/form-submissions-tracking",
+   "h1": "Form submissions tracking",
+   "http_status": "200",
+   "body_words": "479",
+   "flags": "screen_size_label"
+  },
+  {
+   "page": "framer-integration",
+   "url": "https://plausible.io/docs/framer-integration",
+   "h1": "Adding Plausible to Framer",
+   "http_status": "200",
+   "body_words": "226",
+   "flags": ""
+  },
+  {
+   "page": "funnel-analysis",
+   "url": "https://plausible.io/docs/funnel-analysis",
+   "h1": "Funnel analysis",
+   "http_status": "200",
+   "body_words": "1831",
+   "flags": ""
+  },
+  {
+   "page": "general",
+   "url": "https://plausible.io/docs/general",
+   "h1": "Change your reporting timezone",
+   "http_status": "200",
+   "body_words": "138",
+   "flags": ""
+  },
+  {
+   "page": "get-started-with-postman",
+   "url": "https://plausible.io/docs/get-started-with-postman",
+   "h1": "How to get started with the Stats API using Postman",
+   "http_status": "200",
+   "body_words": "329",
+   "flags": ""
+  },
+  {
+   "page": "ghost-integration",
+   "url": "https://plausible.io/docs/ghost-integration",
+   "h1": "Adding Plausible to Ghost",
+   "http_status": "200",
+   "body_words": "338",
+   "flags": ""
+  },
+  {
+   "page": "goal-conversions",
+   "url": "https://plausible.io/docs/goal-conversions",
+   "h1": "Goal conversions",
+   "http_status": "200",
+   "body_words": "782",
+   "flags": ""
+  },
+  {
+   "page": "google-analytics-import",
+   "url": "https://plausible.io/docs/google-analytics-import",
+   "h1": "Import stats from Google Analytics",
+   "http_status": "200",
+   "body_words": "2331",
+   "flags": ""
+  },
+  {
+   "page": "google-search-console-integration",
+   "url": "https://plausible.io/docs/google-search-console-integration",
+   "h1": "Google Search Console integration",
+   "http_status": "200",
+   "body_words": "1499",
+   "flags": ""
+  },
+  {
+   "page": "google-tag-manager-integration",
+   "url": "https://plausible.io/docs/google-tag-manager-integration",
+   "h1": "Adding Plausible with Google Tag Manager",
+   "http_status": "200",
+   "body_words": "1603",
+   "flags": ""
+  },
+  {
+   "page": "guided-tour",
+   "url": "https://plausible.io/docs/guided-tour",
+   "h1": "Dashboard overview",
+   "http_status": "200",
+   "body_words": "1341",
+   "flags": ""
+  },
+  {
+   "page": "hash-based-routing",
+   "url": "https://plausible.io/docs/hash-based-routing",
+   "h1": "Hashed page paths",
+   "http_status": "200",
+   "body_words": "187",
+   "flags": ""
+  },
+  {
+   "page": "hubspot-analytics",
+   "url": "https://plausible.io/docs/hubspot-analytics",
+   "h1": "Adding Plausible to HubSpot",
+   "http_status": "200",
+   "body_words": "278",
+   "flags": ""
+  },
+  {
+   "page": "hugo-integration",
+   "url": "https://plausible.io/docs/hugo-integration",
+   "h1": "Adding Plausible to Hugo",
+   "http_status": "200",
+   "body_words": "190",
+   "flags": ""
+  },
+  {
+   "page": "integration-guides",
+   "url": "https://plausible.io/docs/integration-guides",
+   "h1": "Integration guides: WordPress, Shopify, Next.js and more",
+   "http_status": "200",
+   "body_words": "1288",
+   "flags": "dead_external_link"
+  },
+  {
+   "page": "invoice-email",
+   "url": "https://plausible.io/docs/invoice-email",
+   "h1": "Invoice email and billing access",
+   "http_status": "200",
+   "body_words": "176",
+   "flags": ""
+  },
+  {
+   "page": "keyboard-shortcuts",
+   "url": "https://plausible.io/docs/keyboard-shortcuts",
+   "h1": "Navigate the dashboard using keyboard shortcuts",
+   "http_status": "200",
+   "body_words": "180",
+   "flags": ""
+  },
+  {
+   "page": "landing-page",
+   "url": "https://plausible.io/docs/landing-page",
+   "h1": "The Sites page",
+   "http_status": "200",
+   "body_words": "763",
+   "flags": ""
+  },
+  {
+   "page": "login-management",
+   "url": "https://plausible.io/docs/login-management",
+   "h1": "Login management",
+   "http_status": "200",
+   "body_words": "159",
+   "flags": ""
+  },
+  {
+   "page": "looker-studio",
+   "url": "https://plausible.io/docs/looker-studio",
+   "h1": "Plausible Data Studio connector",
+   "http_status": "200",
+   "body_words": "1008",
+   "flags": ""
+  },
+  {
+   "page": "manual-link-tagging",
+   "url": "https://plausible.io/docs/manual-link-tagging",
+   "h1": "UTM parameters",
+   "http_status": "200",
+   "body_words": "56",
+   "flags": ""
+  },
+  {
+   "page": "mcp",
+   "url": "https://plausible.io/docs/mcp",
+   "h1": "Connect your AI assistant to Plausible",
+   "http_status": "200",
+   "body_words": "1838",
+   "flags": ""
+  },
+  {
+   "page": "mediawiki-integration",
+   "url": "https://plausible.io/docs/mediawiki-integration",
+   "h1": "Adding Plausible to MediaWiki",
+   "http_status": "200",
+   "body_words": "72",
+   "flags": ""
+  },
+  {
+   "page": "metrics-definitions",
+   "url": "https://plausible.io/docs/metrics-definitions",
+   "h1": "Metrics definitions",
+   "http_status": "200",
+   "body_words": "2224",
+   "flags": "screen_size_label"
+  },
+  {
+   "page": "nextjs-integration",
+   "url": "https://plausible.io/docs/nextjs-integration",
+   "h1": "Adding Plausible to Next.js",
+   "http_status": "200",
+   "body_words": "853",
+   "flags": ""
+  },
+  {
+   "page": "nonprofit-and-education-pricing",
+   "url": "https://plausible.io/docs/nonprofit-and-education-pricing",
+   "h1": "Discount for nonprofits and educational institutions",
+   "http_status": "200",
+   "body_words": "235",
+   "flags": ""
+  },
+  {
+   "page": "npm-package",
+   "url": "https://plausible.io/docs/npm-package",
+   "h1": "Install Plausible with the NPM package",
+   "http_status": "200",
+   "body_words": "1029",
+   "flags": ""
+  },
+  {
+   "page": "odoo-integration",
+   "url": "https://plausible.io/docs/odoo-integration",
+   "h1": "Using Plausible Cloud with Odoo",
+   "http_status": "200",
+   "body_words": "435",
+   "flags": ""
+  },
+  {
+   "page": "outbound-link-click-tracking",
+   "url": "https://plausible.io/docs/outbound-link-click-tracking",
+   "h1": "Outbound link tracking",
+   "http_status": "200",
+   "body_words": "828",
+   "flags": "screen_size_label"
+  },
+  {
+   "page": "page-titles",
+   "url": "https://plausible.io/docs/page-titles",
+   "h1": "Track your page titles",
+   "http_status": "200",
+   "body_words": "456",
+   "flags": ""
+  },
+  {
+   "page": "pageview-goals",
+   "url": "https://plausible.io/docs/pageview-goals",
+   "h1": "Pageview goals",
+   "http_status": "200",
+   "body_words": "718",
+   "flags": ""
+  },
+  {
+   "page": "plausible-analytics-reviews",
+   "url": "https://plausible.io/docs/plausible-analytics-reviews",
+   "h1": "Plausible Analytics reviews and in media",
+   "http_status": "200",
+   "body_words": "725",
+   "flags": ""
+  },
+  {
+   "page": "plausible-script",
+   "url": "https://plausible.io/docs/plausible-script",
+   "h1": "Add the Plausible tracking script",
+   "http_status": "200",
+   "body_words": "760",
+   "flags": ""
+  },
+  {
+   "page": "proxy/guides/akamai",
+   "url": "https://plausible.io/docs/proxy/guides/akamai",
+   "h1": "Proxying Plausible through Akamai",
+   "http_status": "200",
+   "body_words": "28",
+   "flags": "proxy_stub"
+  },
+  {
+   "page": "proxy/guides/apache",
+   "url": "https://plausible.io/docs/proxy/guides/apache",
+   "h1": "Proxying Plausible through Apache HTTP Server",
+   "http_status": "200",
+   "body_words": "468",
+   "flags": ""
+  },
+  {
+   "page": "proxy/guides/caddy",
+   "url": "https://plausible.io/docs/proxy/guides/caddy",
+   "h1": "Proxying Plausible through Caddy",
+   "http_status": "200",
+   "body_words": "439",
+   "flags": ""
+  },
+  {
+   "page": "proxy/guides/cloudflare",
+   "url": "https://plausible.io/docs/proxy/guides/cloudflare",
+   "h1": "Proxying Plausible through Cloudflare",
+   "http_status": "200",
+   "body_words": "1509",
+   "flags": "cf_header_gap"
+  },
+  {
+   "page": "proxy/guides/cloudfront",
+   "url": "https://plausible.io/docs/proxy/guides/cloudfront",
+   "h1": "Proxying Plausible through CloudFront",
+   "http_status": "200",
+   "body_words": "28",
+   "flags": "proxy_stub"
+  },
+  {
+   "page": "proxy/guides/deno",
+   "url": "https://plausible.io/docs/proxy/guides/deno",
+   "h1": "Proxying Plausible through Deno Deploy",
+   "http_status": "200",
+   "body_words": "29",
+   "flags": "proxy_stub"
+  },
+  {
+   "page": "proxy/guides/fastly",
+   "url": "https://plausible.io/docs/proxy/guides/fastly",
+   "h1": "Proxying Plausible through Fastly",
+   "http_status": "200",
+   "body_words": "28",
+   "flags": "proxy_stub"
+  },
+  {
+   "page": "proxy/guides/fresh",
+   "url": "https://plausible.io/docs/proxy/guides/fresh",
+   "h1": "Proxying Plausible through Fresh",
+   "http_status": "200",
+   "body_words": "592",
+   "flags": ""
+  },
+  {
+   "page": "proxy/guides/laravel",
+   "url": "https://plausible.io/docs/proxy/guides/laravel",
+   "h1": "Proxying Plausible through Laravel",
+   "http_status": "200",
+   "body_words": "531",
+   "flags": ""
+  },
+  {
+   "page": "proxy/guides/netlify",
+   "url": "https://plausible.io/docs/proxy/guides/netlify",
+   "h1": "Proxying Plausible through Netlify",
+   "http_status": "200",
+   "body_words": "586",
+   "flags": ""
+  },
+  {
+   "page": "proxy/guides/nextjs",
+   "url": "https://plausible.io/docs/proxy/guides/nextjs",
+   "h1": "Proxying Plausible with Next.js",
+   "http_status": "200",
+   "body_words": "743",
+   "flags": ""
+  },
+  {
+   "page": "proxy/guides/nginx",
+   "url": "https://plausible.io/docs/proxy/guides/nginx",
+   "h1": "Proxying Plausible through Nginx",
+   "http_status": "200",
+   "body_words": "610",
+   "flags": ""
+  },
+  {
+   "page": "proxy/guides/vercel",
+   "url": "https://plausible.io/docs/proxy/guides/vercel",
+   "h1": "Proxying Plausible through Vercel",
+   "http_status": "200",
+   "body_words": "509",
+   "flags": ""
+  },
+  {
+   "page": "proxy/guides/wordpress",
+   "url": "https://plausible.io/docs/proxy/guides/wordpress",
+   "h1": "Proxying Plausible through WordPress",
+   "http_status": "200",
+   "body_words": "60",
+   "flags": ""
+  },
+  {
+   "page": "proxy/introduction",
+   "url": "https://plausible.io/docs/proxy/introduction",
+   "h1": "Bypass adblockers with a proxy",
+   "http_status": "200",
+   "body_words": "582",
+   "flags": "cf_header_gap"
+  },
+  {
+   "page": "raw-data-export",
+   "url": "https://plausible.io/docs/raw-data-export",
+   "h1": "Scheduled raw event data exports",
+   "http_status": "200",
+   "body_words": "664",
+   "flags": ""
+  },
+  {
+   "page": "react-integration",
+   "url": "https://plausible.io/docs/react-integration",
+   "h1": "Adding Plausible to React",
+   "http_status": "200",
+   "body_words": "751",
+   "flags": ""
+  },
+  {
+   "page": "react-router-integration",
+   "url": "https://plausible.io/docs/react-router-integration",
+   "h1": "Adding Plausible to React Router",
+   "http_status": "200",
+   "body_words": "775",
+   "flags": ""
+  },
+  {
+   "page": "realtime-dashboard",
+   "url": "https://plausible.io/docs/realtime-dashboard",
+   "h1": "Realtime dashboard",
+   "http_status": "200",
+   "body_words": "243",
+   "flags": ""
+  },
+  {
+   "page": "register-account",
+   "url": "https://plausible.io/docs/register-account",
+   "h1": "Register for an account",
+   "http_status": "200",
+   "body_words": "316",
+   "flags": ""
+  },
+  {
+   "page": "reset-password",
+   "url": "https://plausible.io/docs/reset-password",
+   "h1": "Change or reset your account password",
+   "http_status": "200",
+   "body_words": "295",
+   "flags": ""
+  },
+  {
+   "page": "reset-site-data",
+   "url": "https://plausible.io/docs/reset-site-data",
+   "h1": "Reset your site data",
+   "http_status": "200",
+   "body_words": "151",
+   "flags": ""
+  },
+  {
+   "page": "screen-resolution",
+   "url": "https://plausible.io/docs/screen-resolution",
+   "h1": "Track your visitors' screen resolution",
+   "http_status": "200",
+   "body_words": "406",
+   "flags": "screen_size_label"
+  },
+  {
+   "page": "script-extensions",
+   "url": "https://plausible.io/docs/script-extensions",
+   "h1": "Enable optional measurements",
+   "http_status": "200",
+   "body_words": "758",
+   "flags": ""
+  },
+  {
+   "page": "script-update-guide",
+   "url": "https://plausible.io/docs/script-update-guide",
+   "h1": "Update your Plausible script",
+   "http_status": "200",
+   "body_words": "708",
+   "flags": ""
+  },
+  {
+   "page": "scroll-depth",
+   "url": "https://plausible.io/docs/scroll-depth",
+   "h1": "Scroll depth tracking",
+   "http_status": "200",
+   "body_words": "1384",
+   "flags": ""
+  },
+  {
+   "page": "search",
+   "url": "https://plausible.io/docs/search",
+   "h1": "Search the documentation",
+   "http_status": "200",
+   "body_words": "129",
+   "flags": ""
+  },
+  {
+   "page": "shared-links",
+   "url": "https://plausible.io/docs/shared-links",
+   "h1": "Share your stats with a private and secure link",
+   "http_status": "200",
+   "body_words": "605",
+   "flags": ""
+  },
+  {
+   "page": "shopify-integration",
+   "url": "https://plausible.io/docs/shopify-integration",
+   "h1": "Shopify ecommerce tracking",
+   "http_status": "200",
+   "body_words": "2802",
+   "flags": ""
+  },
+  {
+   "page": "site-search",
+   "url": "https://plausible.io/docs/site-search",
+   "h1": "Track what visitors search for on your site",
+   "http_status": "200",
+   "body_words": "687",
+   "flags": ""
+  },
+  {
+   "page": "sites-api",
+   "url": "https://plausible.io/docs/sites-api",
+   "h1": "Site provisioning API reference",
+   "http_status": "200",
+   "body_words": "2988",
+   "flags": ""
+  },
+  {
+   "page": "slack-reports",
+   "url": "https://plausible.io/docs/slack-reports",
+   "h1": "Get reports and traffic spike notifications into your Slack channel",
+   "http_status": "200",
+   "body_words": "604",
+   "flags": ""
+  },
+  {
+   "page": "spa-support",
+   "url": "https://plausible.io/docs/spa-support",
+   "h1": "Single-page application support",
+   "http_status": "200",
+   "body_words": "390",
+   "flags": ""
+  },
+  {
+   "page": "squarespace-integration",
+   "url": "https://plausible.io/docs/squarespace-integration",
+   "h1": "Adding Plausible to Squarespace",
+   "http_status": "200",
+   "body_words": "748",
+   "flags": ""
+  },
+  {
+   "page": "sso",
+   "url": "https://plausible.io/docs/sso",
+   "h1": "Single Sign-On (SSO)",
+   "http_status": "200",
+   "body_words": "2268",
+   "flags": ""
+  },
+  {
+   "page": "sso-google-workspaces",
+   "url": "https://plausible.io/docs/sso-google-workspaces",
+   "h1": "Configuring Google Workspaces",
+   "http_status": "200",
+   "body_words": "210",
+   "flags": ""
+  },
+  {
+   "page": "sso-ms-entra",
+   "url": "https://plausible.io/docs/sso-ms-entra",
+   "h1": "Configuring Microsoft Entra (Azure)",
+   "http_status": "200",
+   "body_words": "237",
+   "flags": ""
+  },
+  {
+   "page": "sso-okta",
+   "url": "https://plausible.io/docs/sso-okta",
+   "h1": "Configuring Okta",
+   "http_status": "200",
+   "body_words": "201",
+   "flags": ""
+  },
+  {
+   "page": "stats-api",
+   "url": "https://plausible.io/docs/stats-api",
+   "h1": "Plausible Stats API reference",
+   "http_status": "200",
+   "body_words": "3502",
+   "flags": ""
+  },
+  {
+   "page": "stats-api-playground",
+   "url": "https://plausible.io/docs/stats-api-playground",
+   "h1": "Stats API playground",
+   "http_status": "200",
+   "body_words": "117",
+   "flags": ""
+  },
+  {
+   "page": "stats-api-v1",
+   "url": "https://plausible.io/docs/stats-api-v1",
+   "h1": "Stats API v1 reference (legacy)",
+   "http_status": "200",
+   "body_words": "3120",
+   "flags": ""
+  },
+  {
+   "page": "stop-tracking-utm-tags",
+   "url": "https://plausible.io/docs/stop-tracking-utm-tags",
+   "h1": "Stop tracking UTM tags and other query parameters",
+   "http_status": "200",
+   "body_words": "423",
+   "flags": ""
+  },
+  {
+   "page": "subdomain-hostname-filter",
+   "url": "https://plausible.io/docs/subdomain-hostname-filter",
+   "h1": "Hostname, subdomain and multi-domain tracking",
+   "http_status": "200",
+   "body_words": "1497",
+   "flags": ""
+  },
+  {
+   "page": "subscription-plans",
+   "url": "https://plausible.io/docs/subscription-plans",
+   "h1": "Plausible pricing and subscription plans",
+   "http_status": "200",
+   "body_words": "1725",
+   "flags": ""
+  },
+  {
+   "page": "tanstack-start-integration",
+   "url": "https://plausible.io/docs/tanstack-start-integration",
+   "h1": "Adding Plausible to TanStack Start",
+   "http_status": "200",
+   "body_words": "587",
+   "flags": ""
+  },
+  {
+   "page": "team-settings",
+   "url": "https://plausible.io/docs/team-settings",
+   "h1": "Plausible team settings",
+   "http_status": "200",
+   "body_words": "298",
+   "flags": ""
+  },
+  {
+   "page": "time-spent-tracking",
+   "url": "https://plausible.io/docs/time-spent-tracking",
+   "h1": "Count visitors who stay longer than a set time",
+   "http_status": "200",
+   "body_words": "617",
+   "flags": ""
+  },
+  {
+   "page": "top-pages",
+   "url": "https://plausible.io/docs/top-pages",
+   "h1": "Top content, landing pages and exit pages",
+   "http_status": "200",
+   "body_words": "1039",
+   "flags": ""
+  },
+  {
+   "page": "top-referrers",
+   "url": "https://plausible.io/docs/top-referrers",
+   "h1": "Traffic sources, referrers and UTM campaigns",
+   "http_status": "200",
+   "body_words": "2133",
+   "flags": ""
+  },
+  {
+   "page": "traffic-spikes",
+   "url": "https://plausible.io/docs/traffic-spikes",
+   "h1": "Get traffic spike or drop notifications through email",
+   "http_status": "200",
+   "body_words": "525",
+   "flags": ""
+  },
+  {
+   "page": "transfer-account-ownership",
+   "url": "https://plausible.io/docs/transfer-account-ownership",
+   "h1": "Recover access when an owner is unavailable",
+   "http_status": "200",
+   "body_words": "581",
+   "flags": ""
+  },
+  {
+   "page": "transfer-ownership",
+   "url": "https://plausible.io/docs/transfer-ownership",
+   "h1": "Transfer ownership of a site",
+   "http_status": "200",
+   "body_words": "622",
+   "flags": ""
+  },
+  {
+   "page": "trial",
+   "url": "https://plausible.io/docs/trial",
+   "h1": "How the free trial works",
+   "http_status": "200",
+   "body_words": "354",
+   "flags": ""
+  },
+  {
+   "page": "trial-to-paid",
+   "url": "https://plausible.io/docs/trial-to-paid",
+   "h1": "Upgrade from trial to a paid subscription",
+   "http_status": "200",
+   "body_words": "465",
+   "flags": ""
+  },
+  {
+   "page": "troubleshoot-integration",
+   "url": "https://plausible.io/docs/troubleshoot-integration",
+   "h1": "Troubleshooting Plausible Analytics",
+   "http_status": "200",
+   "body_words": "2134",
+   "flags": "typo_backgroundto"
+  },
+  {
+   "page": "user-journeys",
+   "url": "https://plausible.io/docs/user-journeys",
+   "h1": "User journeys",
+   "http_status": "200",
+   "body_words": "1037",
+   "flags": ""
+  },
+  {
+   "page": "users-roles",
+   "url": "https://plausible.io/docs/users-roles",
+   "h1": "Invite team members or external guests and assign roles",
+   "http_status": "200",
+   "body_words": "2456",
+   "flags": ""
+  },
+  {
+   "page": "visibility",
+   "url": "https://plausible.io/docs/visibility",
+   "h1": "Open up your website stats to the public",
+   "http_status": "200",
+   "body_words": "174",
+   "flags": ""
+  },
+  {
+   "page": "webflow-integration",
+   "url": "https://plausible.io/docs/webflow-integration",
+   "h1": "Adding Plausible to Webflow",
+   "http_status": "200",
+   "body_words": "1609",
+   "flags": ""
+  },
+  {
+   "page": "website-settings",
+   "url": "https://plausible.io/docs/website-settings",
+   "h1": "Plausible website settings",
+   "http_status": "200",
+   "body_words": "218",
+   "flags": ""
+  },
+  {
+   "page": "white-label",
+   "url": "https://plausible.io/docs/white-label",
+   "h1": "Building a white-label analytics integration",
+   "http_status": "200",
+   "body_words": "1015",
+   "flags": ""
+  },
+  {
+   "page": "wix-integration",
+   "url": "https://plausible.io/docs/wix-integration",
+   "h1": "Adding Plausible to Wix",
+   "http_status": "200",
+   "body_words": "241",
+   "flags": ""
+  },
+  {
+   "page": "wordpress-integration",
+   "url": "https://plausible.io/docs/wordpress-integration",
+   "h1": "Adding Plausible to WordPress",
+   "http_status": "200",
+   "body_words": "2861",
+   "flags": ""
+  },
+  {
+   "page": "your-plausible-experience",
+   "url": "https://plausible.io/docs/your-plausible-experience",
+   "h1": "Feature overview",
+   "http_status": "200",
+   "body_words": "1170",
+   "flags": ""
+  }
+ ]
+}

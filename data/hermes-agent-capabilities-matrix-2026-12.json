@@ -1,0 +1,115 @@
+{
+  "dataset": "hermes-agent-capabilities-matrix-2026-12",
+  "schema_version": "1.0",
+  "name": "Hermes Agent Capability and Configuration Matrix (December 2026)",
+  "verified_date": "2026-12-27",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "count": 14,
+  "columns": [
+    "area",
+    "mechanism_and_scope",
+    "documented_defaults_and_limits",
+    "primary_source_urls",
+    "verified_date"
+  ],
+  "rows": [
+    {
+      "area": "Runtime and entry points",
+      "mechanism_and_scope": "Hermes Agent is built around an AIAgent facade with a prompt builder, provider resolution, tool dispatch and session storage. Entry points listed on the architecture page are CLI (cli.py), Gateway (gateway/run.py), ACP (acp_adapter/), Batch Runner, API Server and Python Library. Session storage uses SQLite plus FTS5; the tool registry is shown with 70+ tools and 28 toolsets, and three API modes are listed (chat_compl., codex_resp., anthropic).",
+      "documented_defaults_and_limits": "Tool backends listed on the diagram are Terminal (7 backends), Browser (5 backends), Web (4 backends), dynamic MCP, and file, vision and other tools. The tools page separately lists terminal backends local, docker, ssh, modal, daytona, vercel_sandbox plus singularity and sprites plugins.",
+      "primary_source_urls": "https://hermesagent.com/docs/developer-guide/architecture.md; https://hermesagent.com/docs/user-guide/features/tools.md",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "area": "Persistent memory",
+      "mechanism_and_scope": "Two files make up built-in memory, stored in ~/.hermes/memories/: MEMORY.md holds the agent's personal notes and USER.md holds the user profile. Both are injected into the system prompt as a frozen snapshot at session start, and the agent manages entries through the memory tool. Past conversations are stored in SQLite (~/.hermes/state.db) with FTS5 full-text search through session_search.",
+      "documented_defaults_and_limits": "MEMORY.md limit is 2,200 chars (~800 tokens); USER.md limit is 1,375 chars (~500 tokens). Memory does not auto-compact: when a write would exceed the limit the tool returns an error instead of silently dropping entries. memory.write_approval defaults to false; setting it true requires approval before saves. External memory providers (Honcho, Hindsight, Supermemory, Mem0, OpenViking, Holographic) run alongside built-in memory.",
+      "primary_source_urls": "https://hermesagent.com/docs/user-guide/features/memory.md",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "area": "Skills system",
+      "mechanism_and_scope": "Skills live in ~/.hermes/skills/ as the primary directory and source of truth and are compatible with the agentskills.io open standard. Progressive disclosure uses skills_list() (~3k tokens), skill_view(name) and skill_view(name, path). SKILL.md frontmatter includes name, description, version and optional platforms and metadata.hermes fields. Repos can carry project skills in <project-root>/.hermes/skills/ and <project-root>/.agents/skills/; external_dirs can add shared skill folders.",
+      "documented_defaults_and_limits": "Project skills are not auto-loaded from arbitrary cloned repos: the repo must be trusted with hermes skills trust. Project skill precedence is project -> local (~/.hermes/skills/) -> skills.create_dir -> external_dirs. A project skill whose scan verdict is dangerous is quarantined and refuses to load. skills.index_desc_limit defaults to 60 characters (range 60-1024).",
+      "primary_source_urls": "https://hermesagent.com/docs/user-guide/features/skills.md",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "area": "MCP integration",
+      "mechanism_and_scope": "MCP servers are configured under mcp_servers in ~/.hermes/config.yaml, with local stdio servers (command, args, env) and remote HTTP servers (url, headers) in the same config. HTTP servers that need OAuth set auth: oauth; Hermes handles discovery, client identification, PKCE, token exchange, refresh and step-up auth via the MCP Python SDK, preferring Client ID Metadata Documents and falling back to Dynamic Client Registration. MCP tools register as mcp_<server_name>_<tool_name>, with per-server filtering and utility wrappers for resources and prompts.",
+      "documented_defaults_and_limits": "Stdio servers receive only explicitly configured env plus a safe baseline rather than the full shell environment. Invisible Unicode TAG characters (U+E0000-E007F) are stripped from MCP tool results, resource content and tool descriptions. Protocol-reserved _meta keys are dropped; vendor namespaces are passed through. Per-server filtering can disable tools, whitelist tools or exclude glob patterns.",
+      "primary_source_urls": "https://hermesagent.com/docs/user-guide/features/mcp.md",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "area": "Messaging gateway",
+      "mechanism_and_scope": "The gateway is a single background process that connects configured platforms, handles sessions, runs cron jobs and delivers voice messages. The messaging page lists Telegram, Discord, Slack, WhatsApp, Signal, SMS, Email, Home Assistant, Mattermost, Matrix, DingTalk, Feishu/Lark, WeCom, Weixin, BlueBubbles (iMessage), QQ, Yuanbao, Microsoft Teams, LINE, ntfy, Google Chat and a browser, plus an A2A platform row.",
+      "documented_defaults_and_limits": "By default the gateway denies users who are not in an allowlist or paired via DM. Unknown users receive a one-time pairing code; codes expire after 1 hour, are rate-limited and use cryptographic randomness. A bot sender is admitted only through that platform's *_ALLOW_BOTS setting. gateway.bot_loop_guard max_hops defaults to 4 bot messages after the last human message. Admins and regular users are separated per scope; plain chat is unaffected by the split.",
+      "primary_source_urls": "https://hermesagent.com/docs/user-guide/messaging.md",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "area": "Security approvals and command policy",
+      "mechanism_and_scope": "Hermes uses a defense-in-depth security model. Dangerous commands are governed by approval modes (smart default, manual, off), a hardline blocklist, user-defined deny rules (approvals.deny fnmatch globs), a per-tool approval policy (approvals.tools allow/ask/deny) and an approval timeout. The approval prompt appears for dangerous command patterns and fail-closed matching.",
+      "documented_defaults_and_limits": "Smart mode uses an auxiliary LLM to assess risk and auto-denies genuinely dangerous commands; manual always prompts; off disables approval checks like --yolo. The hardline blocklist refuses catastrophic commands regardless of --yolo, approvals.mode off, cron approve mode or Always Allow. approvals.tools strictest matching rule wins: deny, then ask, then allow; ask fires even under --yolo. Approval timeout defaults to 300 seconds and an expired prompt denies the command by default. cron_mode, single_query_mode and unattended_mode default to deny.",
+      "primary_source_urls": "https://hermesagent.com/docs/user-guide/security.md",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "area": "Container isolation and terminal backends",
+      "mechanism_and_scope": "With terminal.backend docker, Hermes runs commands in hardened containers. The security page lists base flags --cap-drop ALL, --cap-add DAC_OVERRIDE, CHOWN, FOWNER, --security-opt no-new-privileges, --pids-limit 256, tmpfs /tmp size=512m and noexec /var/tmp size=256m. For production gateway deployments, docs recommend docker, modal, daytona or vercel_sandbox to isolate agent commands from the host.",
+      "documented_defaults_and_limits": "Container defaults are container_cpu 1, container_memory 5120 MB (default 5GB) and container_disk 51200 MB (default 50GB). Persistent mode bind-mounts /workspace and /root; ephemeral mode uses tmpfs and loses data on cleanup. docker_forward_env is an explicit allowlist and empty keeps secrets out, though names added there can be read and exfiltrated by container code. Container and cloud backends skip dangerous-command checks because the container is the boundary.",
+      "primary_source_urls": "https://hermesagent.com/docs/user-guide/security.md; https://hermesagent.com/docs/user-guide/features/tools.md",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "area": "Web search and extract providers",
+      "mechanism_and_scope": "Two model-callable tools, web_search and web_extract, are configured through a single backend selection. Providers listed are Firecrawl (default), SearXNG, Brave Search, DDGS (DuckDuckGo), Exa, Parallel, Tavily, Perplexity, Keenable, xAI (Grok) and OpenAI Native (Codex). Search and extract can use different providers independently.",
+      "documented_defaults_and_limits": "A fresh install with no web credentials rotates keyless free tiers across Exa, Parallel, Firecrawl and Keenable, retrying on the next vendor when rate-limited or refused. Brave Search free tier lists 2,000 queries/mo; Exa lists 1,000 searches/mo with a key. web_extract applies a deterministic character budget default 15,000 (clamped 2,000-500,000) and web.extract_timeout default 120 seconds. web.keyless_fallback can be false to disable the keyless tier.",
+      "primary_source_urls": "https://hermesagent.com/docs/user-guide/features/web-search.md",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "area": "Nous Tool Gateway",
+      "mechanism_and_scope": "The Tool Gateway is included with every paid Nous Portal subscription and routes web search and extract, image generation, text-to-speech and cloud browser automation through infrastructure Nous runs. It bills pay-as-you-use against the Nous subscription and lets users bring their own keys per tool.",
+      "documented_defaults_and_limits": "The gateway is one subscription, one signup and one key (Nous Portal OAuth covers every tool). Cloud browser automation uses headless cloud Chromium sessions via Browser Use driven by browser_exec over CDP. Users can route some tools through the gateway and keep their own keys for others.",
+      "primary_source_urls": "https://hermesagent.com/docs/user-guide/features/tool-gateway.md",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "area": "Context files",
+      "mechanism_and_scope": "Hermes automatically discovers and loads context files. Supported files are .hermes.md / HERMES.md (highest priority), AGENTS.override.md, AGENTS.md, CLAUDE.md, SOUL.md, .cursorrules and .cursor/rules/*.mdc. SOUL.md is global and loaded from HERMES_HOME/SOUL.md only.",
+      "documented_defaults_and_limits": "Only one project context type is loaded per session (first match wins): .hermes.md -> AGENTS.override.md -> AGENTS.md -> CLAUDE.md -> .cursorrules; SOUL.md is always loaded independently. Inside a git repository, Hermes loads a merged chain of AGENTS.md files from git root down to the working directory; outside a git repository only the working directory is checked.",
+      "primary_source_urls": "https://hermesagent.com/docs/user-guide/features/context-files.md",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "area": "Multiple agents and profiles",
+      "mechanism_and_scope": "An agent is a separate Hermes home directory under ~/.hermes/profiles/ holding its own config.yaml, .env, SOUL.md, memories, sessions, skills, cron jobs and state database. Creating an agent adds a command alias (for example 'coder chat').",
+      "documented_defaults_and_limits": "Docs warn never to point two agent processes at the same Hermes home: memory writes load back at session start and two writers compound each other. Agents that need shared memory should use an external memory provider instead.",
+      "primary_source_urls": "https://hermesagent.com/docs/user-guide/profiles.md",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "area": "Agent distributions and export files",
+      "mechanism_and_scope": "An agent distribution packages a complete Hermes agent (personality, skills, cron jobs, MCP connections, config) as a git repository; recipients install it with hermes profile install <repo> and update it with hermes profile update. Export files (.tar.gz) use /backup export and /backup import or hermes profile export and import, and also carry the desktop theme and layout.",
+      "documented_defaults_and_limits": "Distributions exclude credential stores and never ship memories, sessions or conversation history; export files also strip credentials. Recipients bring their own API keys (.env.EXAMPLE -> .env). The installer applies exclusions, not git add or git commit, so authors must exclude files themselves. Distributions need git and repo access; export re-sending is needed for updates and has no versioning.",
+      "primary_source_urls": "https://hermesagent.com/docs/user-guide/profile-distributions.md",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "area": "Platforms, installation and license",
+      "mechanism_and_scope": "Tier 1 platforms listed are macOS (Apple Silicon), Windows 10/11 (x86_64, aarch64), Linux/WSL2 (x86_64, aarch64) and Docker containers. Tier 2 lists Nix (macOS, Linux, NixOS) and Android/Termux (aarch64). Installation commands include install.sh on Linux/macOS/WSL2 and install.ps1 on native Windows; Hermes Agent is MIT licensed.",
+      "documented_defaults_and_limits": "macOS desktop bundle requires macOS 13 Ventura or later on Apple Silicon (arm64); Windows desktop bundles require Windows 11 22H2 or later (10.0.22621.0); Linux AppImages require Ubuntu 22.04/Debian 12 (glibc 2.35) on x86_64 or Ubuntu 24.04/Debian 13 (glibc 2.39) on arm64. Docker installs do not support hermes update. Unsupported: non-aarch64 Android/Termux, AUR installs, Intel macOS desktop bundles, Windows desktop bundles on Windows 10/11 earlier than 22H2, pypi and brew installs.",
+      "primary_source_urls": "https://hermesagent.com/docs/getting-started/platform-support.md; https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "area": "Model providers",
+      "mechanism_and_scope": "Hermes can use Nous Portal, OpenRouter, OpenAI, your own endpoint and many others, switched with hermes model without code changes or lock-in. Nous Portal subscriptions bundle model access and the Tool Gateway.",
+      "documented_defaults_and_limits": "The homepage describes Hermes Mobile, Desktop, CLI/TUI and the messaging gateway as interfaces on the same agent core. Paid Nous Portal plans include usage in Hermes Agent and access to 200+ models; the Free tier uses free models only.",
+      "primary_source_urls": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md; https://hermesagent.com/",
+      "verified_date": "2026-12-27"
+    }
+  ]
+}

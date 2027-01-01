@@ -1,0 +1,250 @@
+{
+ "name": "goatcounter-help-center-audit-2026-12",
+ "description": "Per-page audit of 29 publicly browseable GoatCounter documentation pages: HTTP status, H1 title, body word count, and observable documentation flags.",
+ "audit_date": "2026-12-31",
+ "pages_checked": 29,
+ "pages_http_200": 29,
+ "flagged_pages": 8,
+ "columns": [
+  "page",
+  "url",
+  "h1",
+  "http_status",
+  "body_words",
+  "flags"
+ ],
+ "rows": [
+  {
+   "page": "start",
+   "url": "https://www.goatcounter.com/help/start",
+   "h1": "Getting started",
+   "http_status": "200",
+   "body_words": "183",
+   "flags": ""
+  },
+  {
+   "page": "visitor-counter",
+   "url": "https://www.goatcounter.com/help/visitor-counter",
+   "h1": "Visitor counter",
+   "http_status": "200",
+   "body_words": "649",
+   "flags": ""
+  },
+  {
+   "page": "events",
+   "url": "https://www.goatcounter.com/help/events",
+   "h1": "Events",
+   "http_status": "200",
+   "body_words": "235",
+   "flags": ""
+  },
+  {
+   "page": "csp",
+   "url": "https://www.goatcounter.com/help/csp",
+   "h1": "Content-Security-Policy",
+   "http_status": "200",
+   "body_words": "84",
+   "flags": "csp_no_img_src"
+  },
+  {
+   "page": "js",
+   "url": "https://www.goatcounter.com/help/js",
+   "h1": "JavaScript API",
+   "http_status": "200",
+   "body_words": "842",
+   "flags": "http_scheme_reference; wrong_host_snippet"
+  },
+  {
+   "page": "pixel",
+   "url": "https://www.goatcounter.com/help/pixel",
+   "h1": "Tracking pixel",
+   "http_status": "200",
+   "body_words": "315",
+   "flags": "pixel_csp_img_src; pixel_screen_size_contradiction"
+  },
+  {
+   "page": "logfile",
+   "url": "https://www.goatcounter.com/help/logfile",
+   "h1": "Server logfiles",
+   "http_status": "200",
+   "body_words": "133",
+   "flags": ""
+  },
+  {
+   "page": "backend",
+   "url": "https://www.goatcounter.com/help/backend",
+   "h1": "From app backend or other sources",
+   "http_status": "200",
+   "body_words": "61",
+   "flags": ""
+  },
+  {
+   "page": "skip-dev",
+   "url": "https://www.goatcounter.com/help/skip-dev",
+   "h1": "Prevent tracking my own pageviews",
+   "http_status": "200",
+   "body_words": "143",
+   "flags": ""
+  },
+  {
+   "page": "skip-path",
+   "url": "https://www.goatcounter.com/help/skip-path",
+   "h1": "Prevent tracking specific paths",
+   "http_status": "200",
+   "body_words": "98",
+   "flags": "wrong_host_snippet"
+  },
+  {
+   "page": "path",
+   "url": "https://www.goatcounter.com/help/path",
+   "h1": "Control the path that's sent to GoatCounter",
+   "http_status": "200",
+   "body_words": "296",
+   "flags": "wrong_host_snippet"
+  },
+  {
+   "page": "modify",
+   "url": "https://www.goatcounter.com/help/modify",
+   "h1": "Change data before it's sent to GoatCounter",
+   "http_status": "200",
+   "body_words": "181",
+   "flags": ""
+  },
+  {
+   "page": "domains",
+   "url": "https://www.goatcounter.com/help/domains",
+   "h1": "Track multiple domains/sites",
+   "http_status": "200",
+   "body_words": "156",
+   "flags": ""
+  },
+  {
+   "page": "spa",
+   "url": "https://www.goatcounter.com/help/spa",
+   "h1": "Add GoatCounter to a SPA",
+   "http_status": "200",
+   "body_words": "32",
+   "flags": ""
+  },
+  {
+   "page": "campaigns",
+   "url": "https://www.goatcounter.com/help/campaigns",
+   "h1": "Track campaigns",
+   "http_status": "200",
+   "body_words": "71",
+   "flags": ""
+  },
+  {
+   "page": "countjs-versions",
+   "url": "https://www.goatcounter.com/help/countjs-versions",
+   "h1": "Use SRI with count.js",
+   "http_status": "200",
+   "body_words": "342",
+   "flags": "latest_no_hash"
+  },
+  {
+   "page": "countjs-host",
+   "url": "https://www.goatcounter.com/help/countjs-host",
+   "h1": "Host count.js somewhere else",
+   "http_status": "200",
+   "body_words": "119",
+   "flags": ""
+  },
+  {
+   "page": "frame",
+   "url": "https://www.goatcounter.com/help/frame",
+   "h1": "Embed GoatCounter in a frame",
+   "http_status": "200",
+   "body_words": "227",
+   "flags": ""
+  },
+  {
+   "page": "export-json",
+   "url": "https://www.goatcounter.com/help/export-json",
+   "h1": "JSON exports",
+   "http_status": "200",
+   "body_words": "868",
+   "flags": ""
+  },
+  {
+   "page": "export",
+   "url": "https://www.goatcounter.com/help/export",
+   "h1": "CSV exports",
+   "http_status": "200",
+   "body_words": "594",
+   "flags": "csv_screen_size_xy_scaling"
+  },
+  {
+   "page": "sessions",
+   "url": "https://www.goatcounter.com/help/sessions",
+   "h1": "Sessions and visitors",
+   "http_status": "200",
+   "body_words": "268",
+   "flags": ""
+  },
+  {
+   "page": "api",
+   "url": "https://www.goatcounter.com/help/api",
+   "h1": "JSON API",
+   "http_status": "200",
+   "body_words": "748",
+   "flags": ""
+  },
+  {
+   "page": "faq",
+   "url": "https://www.goatcounter.com/help/faq",
+   "h1": "FAQ",
+   "http_status": "200",
+   "body_words": "652",
+   "flags": "curly_quote_snippet"
+  },
+  {
+   "page": "translating",
+   "url": "https://www.goatcounter.com/help/translating",
+   "h1": "Translating GoatCounter",
+   "http_status": "200",
+   "body_words": "54",
+   "flags": ""
+  },
+  {
+   "page": "gdpr",
+   "url": "https://www.goatcounter.com/help/gdpr",
+   "h1": "GDPR consent notices",
+   "http_status": "200",
+   "body_words": "551",
+   "flags": ""
+  },
+  {
+   "page": "terms",
+   "url": "https://www.goatcounter.com/help/terms",
+   "h1": "Terms of use",
+   "http_status": "200",
+   "body_words": "383",
+   "flags": ""
+  },
+  {
+   "page": "privacy",
+   "url": "https://www.goatcounter.com/help/privacy",
+   "h1": "Privacy policy",
+   "http_status": "200",
+   "body_words": "632",
+   "flags": ""
+  },
+  {
+   "page": "contact",
+   "url": "https://www.goatcounter.com/contact",
+   "h1": "GoatCounter contact",
+   "http_status": "200",
+   "body_words": "82",
+   "flags": ""
+  },
+  {
+   "page": "contribute",
+   "url": "https://www.goatcounter.com/contribute",
+   "h1": "Contribute financially",
+   "http_status": "200",
+   "body_words": "49",
+   "flags": ""
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+page,url,h1,http_status,body_words,flags
+start,https://www.goatcounter.com/help/start,Getting started,200,183,
+visitor-counter,https://www.goatcounter.com/help/visitor-counter,Visitor counter,200,649,
+events,https://www.goatcounter.com/help/events,Events,200,235,
+csp,https://www.goatcounter.com/help/csp,Content-Security-Policy,200,84,csp_no_img_src
+js,https://www.goatcounter.com/help/js,JavaScript API,200,842,http_scheme_reference; wrong_host_snippet
+pixel,https://www.goatcounter.com/help/pixel,Tracking pixel,200,315,pixel_csp_img_src; pixel_screen_size_contradiction
+logfile,https://www.goatcounter.com/help/logfile,Server logfiles,200,133,
+backend,https://www.goatcounter.com/help/backend,From app backend or other sources,200,61,
+skip-dev,https://www.goatcounter.com/help/skip-dev,Prevent tracking my own pageviews,200,143,
+skip-path,https://www.goatcounter.com/help/skip-path,Prevent tracking specific paths,200,98,wrong_host_snippet
+path,https://www.goatcounter.com/help/path,Control the path that's sent to GoatCounter,200,296,wrong_host_snippet
+modify,https://www.goatcounter.com/help/modify,Change data before it's sent to GoatCounter,200,181,
+domains,https://www.goatcounter.com/help/domains,Track multiple domains/sites,200,156,
+spa,https://www.goatcounter.com/help/spa,Add GoatCounter to a SPA,200,32,
+campaigns,https://www.goatcounter.com/help/campaigns,Track campaigns,200,71,
+countjs-versions,https://www.goatcounter.com/help/countjs-versions,Use SRI with count.js,200,342,latest_no_hash
+countjs-host,https://www.goatcounter.com/help/countjs-host,Host count.js somewhere else,200,119,
+frame,https://www.goatcounter.com/help/frame,Embed GoatCounter in a frame,200,227,
+export-json,https://www.goatcounter.com/help/export-json,JSON exports,200,868,
+export,https://www.goatcounter.com/help/export,CSV exports,200,594,csv_screen_size_xy_scaling
+sessions,https://www.goatcounter.com/help/sessions,Sessions and visitors,200,268,
+api,https://www.goatcounter.com/help/api,JSON API,200,748,
+faq,https://www.goatcounter.com/help/faq,FAQ,200,652,curly_quote_snippet
+translating,https://www.goatcounter.com/help/translating,Translating GoatCounter,200,54,
+gdpr,https://www.goatcounter.com/help/gdpr,GDPR consent notices,200,551,
+terms,https://www.goatcounter.com/help/terms,Terms of use,200,383,
+privacy,https://www.goatcounter.com/help/privacy,Privacy policy,200,632,
+contact,https://www.goatcounter.com/contact,GoatCounter contact,200,82,
+contribute,https://www.goatcounter.com/contribute,Contribute financially,200,49,

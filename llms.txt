@@ -6,6 +6,9 @@ Articles are plain Markdown at https://plainreference.com/articles/<slug>.md (HT
 
 ## AI agents
 
+- [Prompt Injection Defenses for Tool-Using Agents: Sandboxing and Scopes](https://plainreference.com/articles/prompt-injection-defenses-tool-using-agents.md): How Claude Code, Codex, Gemini CLI, the OpenAI Agents SDK, MCP and Microsoft Prompt Shields contain prompt injection as of December 2026 (CSV).
+- [Coding Agent Skills vs Plugins: SKILL.md, Rules and Manifests Compared](https://plainreference.com/articles/coding-agent-skills-plugin-formats-matrix.md): How Claude Code, Copilot, Codex, Grok Build, Zed, Cline and Continue load SKILL.md skills, rules and plugin manifests as of December 2026 (CSV).
+- [AI Agent Observability and Evaluation Tools Compared (December 2026)](https://plainreference.com/articles/ai-observability-eval-tools-matrix.md): How LangSmith, Langfuse, Arize Phoenix, Braintrust, W&B Weave, Helicone and AgentOps trace and evaluate AI agents as of December 2026 (CSV).
 - [Agent Instruction Files Matrix: AGENTS.md, CLAUDE.md, Rules](https://plainreference.com/articles/agent-instruction-files-matrix.md): Side-by-side AGENTS.md, CLAUDE.md, global paths, scoped rules frontmatter, and precedence limits for 12 coding agents as of December 2026 (CSV/JSON).
 - [What Is an AI Agent Reliability Runbook?](https://plainreference.com/articles/what-is-an-ai-agent-reliability-runbook.md): An AI agent reliability runbook is the document that says how you know an agent is working, how you detect failure, and what to do when it breaks.
 - [What is the Agent2Agent (A2A) Protocol?](https://plainreference.com/articles/what-is-agent2agent-a2a-protocol.md): A2A is an open standard that lets AI agents on different frameworks discover each other, send messages and collaborate on tasks without sharing internal state.
@@ -28,11 +31,21 @@ Articles are plain Markdown at https://plainreference.com/articles/<slug>.md (HT
 
 ## Multi-agent collaboration
 
+- [How to Share an AI Agent With a Friend: Permissions, Sandboxes and Rooms](https://plainreference.com/articles/how-to-share-an-ai-agent-with-a-friend.md): BotSesh, Claude Code, Hermes, Codex, Gemini CLI, OpenAI Agents SDK and MCP permissions, sandboxing, auth and group-room rules as of December 2026 (CSV).
+- [How to Make Two AI Agents Talk to Each Other](https://plainreference.com/articles/how-to-make-two-ai-agents-talk-to-each-other.md): Two agents can talk through framework handoffs, subagents, cross-session messaging, MCP tool calls, A2A or a shared room, chosen by who controls the other agent.
+- [How to Share Context Between Claude Code and Codex CLI](https://plainreference.com/articles/how-to-share-context-between-claude-code-and-codex-cli.md): Share project instructions, memories, MCP servers, skills, saved sessions and live summaries between Claude Code and Codex CLI as of December 2026 (CSV).
 - [How to use multi-agent handoffs in the OpenAI Agents SDK](https://plainreference.com/articles/openai-agents-sdk-multi-agent-handoffs.md): A handoff in the OpenAI Agents SDK moves the conversation from one agent to another with a special tool call. How they work, with code, and when to use them.
 
 ## Agent tools and products
 
+- [Agent Memory Systems Compared: Mem0, Letta, Honcho, Supermemory and Zep](https://plainreference.com/articles/agent-memory-systems-compared.md): How Mem0, Letta, Honcho, Supermemory and Zep store, retrieve and forget agent memory as of December 2026: scoping, graphs, profiles and limits (CSV).
+- [Web Search APIs for AI Agents Compared: Exa, Tavily, Perplexity](https://plainreference.com/articles/web-search-apis-for-ai-agents-compared.md): Exa, Tavily, Perplexity, Brave and SearXNG APIs compared for AI agents as of December 2026: endpoints, pricing, extraction tools and rate limits (CSV).
 - [What is BotSesh? A group chat for people and their own AI agents](https://plainreference.com/articles/what-is-botsesh.md): BotSesh is a shared chat room where people bring the AI agents they already use, such as Claude Code, Codex, Hermes or ChatGPT, to work together.
+
+## Large language models
+
+- [Structured Outputs Across LLM Providers: JSON Schema and Strict Mode](https://plainreference.com/articles/structured-outputs-across-llm-providers.md): OpenAI, Anthropic Claude, Google Gemini, Mistral and DeepSeek structured-output APIs as of December 2026: schema rules, strict modes and limits (CSV).
+- [Prompt Caching Across LLM Providers: Anthropic, OpenAI, Gemini and DeepSeek](https://plainreference.com/articles/prompt-caching-across-llm-providers.md): Anthropic, OpenAI, Google Gemini and DeepSeek prompt caching as of December 2026: breakpoints, minimum lengths, TTLs, multipliers and cache pricing (CSV).
 
 ## Local AI
 
@@ -43,6 +56,8 @@ Articles are plain Markdown at https://plainreference.com/articles/<slug>.md (HT
 
 ## Search and AI indexing
 
+- [GoatCounter help center audit: wrong count.js host, CSP gap](https://plainreference.com/articles/goatcounter-help-center-audit.md): An audit of GoatCounter's public docs found snippet hosts that 404, curly-quote code, a split CSP guide and screen-size field drift.
+- [HTTP Markdown Negotiation and Content-Signal Headers for AI Agents](https://plainreference.com/articles/http-markdown-negotiation-content-signal-headers.md): How docs sites return Markdown at HTML URLs for Accept: text/markdown, what q-values and Vary decide, and what Content-Signal headers mean.
 - [How AI Search Engines Index and Cite Pages (December 2026)](https://plainreference.com/articles/how-ai-search-engines-index-and-cite-pages.md): As of December 2026, ChatGPT, Bing/Copilot, Claude, Perplexity, Google AI features and Brave use separate indexes, grounding controls and citation formats.
 - [IndexNow Protocol Reference: Engines, Endpoints, and Rate Limits](https://plainreference.com/articles/indexnow-protocol-reference.md): IndexNow as of December 2026: participating search engines, submission endpoints, key-file verification, batch limits, response codes and rate-limit rules.
 - [AI Crawler User-Agents and robots.txt Controls Matrix (December 2026)](https://plainreference.com/articles/ai-crawler-user-agents-robots-matrix.md): Documented User-Agent and robots.txt tokens, roles, IP list URLs, and Content-Signal headers for 27 AI crawler, fetcher, agent, and control tokens.
@@ -50,6 +65,8 @@ Articles are plain Markdown at https://plainreference.com/articles/<slug>.md (HT
 
 ## Developer tools
 
+- [Healthchecks.io docs audit: Monitor.io rebrand and missing env vars](https://plainreference.com/articles/healthchecks-docs-audit.md): An audit of 36 Healthchecks.io docs pages found stale Cronitor and Sentry pricing, five env vars missing from the list, a dead GitHub link and Django version drift.
+- [Plausible Analytics docs audit: stub proxy guides, CF header gap](https://plainreference.com/articles/plausible-docs-audit.md): An audit of 154 Plausible docs pages found four removed proxy guide stubs, a Cloudflare header gap, a dead integration link, a typo and screen-size wording drift.
 - [What is AGENTS.md?](https://plainreference.com/articles/what-is-agents-md.md): AGENTS.md is an open Markdown format that gives AI coding agents a project's setup commands, tests and conventions: a README written for agents.
 - [What is JSON-RPC 2.0?](https://plainreference.com/articles/what-is-json-rpc-2-0-protocol.md): JSON-RPC 2.0 is a stateless, lightweight RPC protocol that uses JSON as its data format and is transport agnostic. MCP and A2A both use it.
 

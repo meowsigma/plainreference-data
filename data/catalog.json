@@ -1,9 +1,449 @@
 {
   "name": "PlainReference Datasets",
   "url": "https://plainreference.com/datasets/",
-  "latest_content_date": "2026-12-20",
+  "latest_content_date": "2027-01-01",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "datasets": [
+    {
+      "slug": "healthchecks-docs-audit",
+      "title": "Healthchecks.io docs audit: Monitor.io rebrand and missing env vars",
+      "description": "An audit of 36 Healthchecks.io docs pages found stale Cronitor and Sentry pricing, five env vars missing from the list, a dead GitHub link and Django version drift.",
+      "article_url": "https://plainreference.com/articles/healthchecks-docs-audit/",
+      "markdown_url": "https://plainreference.com/articles/healthchecks-docs-audit.md",
+      "date_published": "2027-01-01",
+      "date_modified": "2027-01-01",
+      "tags": [
+        "dev-tools",
+        "web-indexing"
+      ],
+      "files": [
+        {
+          "path": "/data/healthchecks-docs-audit-2027-01.json",
+          "url": "https://plainreference.com/data/healthchecks-docs-audit-2027-01.json",
+          "name": "healthchecks-docs-audit-2027-01.json",
+          "encodingFormat": "application/json",
+          "bytes": 8052,
+          "sha256": "931c14cda477df2aa6658ee586a88b82e1fc149a50f63b4070b9bdb7cae7cbf9"
+        }
+      ]
+    },
+    {
+      "slug": "agent-memory-systems-compared",
+      "title": "Agent Memory Systems Matrix (December 2026)",
+      "description": "Source-verified deployment models, scoping identifiers, memory storage, retrieval and forgetting behavior, pricing and documented limits for Mem0 Platform, Mem0 Open Source, Letta, Honcho, Supermemory and Zep, as of December 2026.",
+      "article_url": "https://plainreference.com/articles/agent-memory-systems-compared/",
+      "markdown_url": "https://plainreference.com/articles/agent-memory-systems-compared.md",
+      "date_published": "2026-12-31",
+      "date_modified": "2026-12-31",
+      "tags": [
+        "agent-tools",
+        "ai-agents"
+      ],
+      "files": [
+        {
+          "path": "/data/agent-memory-systems-matrix-2026-12.csv",
+          "url": "https://plainreference.com/data/agent-memory-systems-matrix-2026-12.csv",
+          "name": "agent-memory-systems-matrix-2026-12.csv",
+          "encodingFormat": "text/csv",
+          "bytes": 14623,
+          "sha256": "03dd8f3a02d614fe230b4c55399ce749fe0ffc37cae4acf836c438389d1b1882",
+          "rows": 6
+        },
+        {
+          "path": "/data/agent-memory-systems-matrix-2026-12.json",
+          "url": "https://plainreference.com/data/agent-memory-systems-matrix-2026-12.json",
+          "name": "agent-memory-systems-matrix-2026-12.json",
+          "encodingFormat": "application/json",
+          "bytes": 16637,
+          "sha256": "8210c7199608e27f079751f8a7cd8988e874f0a88c1569709864a43135307a7f"
+        }
+      ]
+    },
+    {
+      "slug": "goatcounter-help-center-audit",
+      "title": "GoatCounter help center audit: wrong count.js host, CSP gap",
+      "description": "An audit of GoatCounter's public docs found snippet hosts that 404, curly-quote code, a split CSP guide and screen-size field drift.",
+      "article_url": "https://plainreference.com/articles/goatcounter-help-center-audit/",
+      "markdown_url": "https://plainreference.com/articles/goatcounter-help-center-audit.md",
+      "date_published": "2026-12-31",
+      "date_modified": "2026-12-31",
+      "tags": [
+        "web-indexing",
+        "dev-tools"
+      ],
+      "files": [
+        {
+          "path": "/data/goatcounter-help-center-audit-2026-12.csv",
+          "url": "https://plainreference.com/data/goatcounter-help-center-audit-2026-12.csv",
+          "name": "goatcounter-help-center-audit-2026-12.csv",
+          "encodingFormat": "text/csv",
+          "bytes": 2530,
+          "sha256": "88dfbc89f2ff150ac9cc27368f3ffa48d20a9ead8d62c251503fd2c4dda9babb",
+          "rows": 29
+        },
+        {
+          "path": "/data/goatcounter-help-center-audit-2026-12.json",
+          "url": "https://plainreference.com/data/goatcounter-help-center-audit-2026-12.json",
+          "name": "goatcounter-help-center-audit-2026-12.json",
+          "encodingFormat": "application/json",
+          "bytes": 5895,
+          "sha256": "88594578b86f2a0527ab7e898e42c38cf49b6423f143e38d91ccea6689ed74e5"
+        }
+      ]
+    },
+    {
+      "slug": "plausible-docs-audit",
+      "title": "Plausible Analytics docs audit: stub proxy guides, CF header gap",
+      "description": "An audit of 154 Plausible docs pages found four removed proxy guide stubs, a Cloudflare header gap, a dead integration link, a typo and screen-size wording drift.",
+      "article_url": "https://plainreference.com/articles/plausible-docs-audit/",
+      "markdown_url": "https://plainreference.com/articles/plausible-docs-audit.md",
+      "date_published": "2026-12-31",
+      "date_modified": "2026-12-31",
+      "tags": [
+        "dev-tools",
+        "web-indexing"
+      ],
+      "files": [
+        {
+          "path": "/data/plausible-docs-audit-2026-12.csv",
+          "url": "https://plainreference.com/data/plausible-docs-audit-2026-12.csv",
+          "name": "plausible-docs-audit-2026-12.csv",
+          "encodingFormat": "text/csv",
+          "bytes": 16148,
+          "sha256": "725799fc409de7ed43ac53727fb4f0a321e856a106cd9b2e3672bd1ae07e8f7d",
+          "rows": 154
+        },
+        {
+          "path": "/data/plausible-docs-audit-2026-12.json",
+          "url": "https://plainreference.com/data/plausible-docs-audit-2026-12.json",
+          "name": "plausible-docs-audit-2026-12.json",
+          "encodingFormat": "application/json",
+          "bytes": 33025,
+          "sha256": "42291815f7f9694c20d690773ca8427e2ec137c012f72e373df649d209077f7b"
+        }
+      ]
+    },
+    {
+      "slug": "prompt-injection-defenses-tool-using-agents",
+      "title": "Prompt Injection Defenses for Tool-Using Agents Matrix (December 2026)",
+      "description": "Source-verified sandboxing, approval and permission gates, input and output filtering, least-privilege controls and documented caveats for Claude Code, Anthropic API guidance, OpenAI Codex, the OpenAI Agents SDK, Gemini CLI, the MCP specification, Microsoft Prompt Shields and OWASP LLM01, as of December 2026.",
+      "article_url": "https://plainreference.com/articles/prompt-injection-defenses-tool-using-agents/",
+      "markdown_url": "https://plainreference.com/articles/prompt-injection-defenses-tool-using-agents.md",
+      "date_published": "2026-12-31",
+      "date_modified": "2026-12-31",
+      "tags": [
+        "ai-agents",
+        "llms"
+      ],
+      "files": [
+        {
+          "path": "/data/prompt-injection-defenses-matrix-2026-12.csv",
+          "url": "https://plainreference.com/data/prompt-injection-defenses-matrix-2026-12.csv",
+          "name": "prompt-injection-defenses-matrix-2026-12.csv",
+          "encodingFormat": "text/csv",
+          "bytes": 19815,
+          "sha256": "5d18d693086ffd3334cc3949454a3a2f67fb643d7054a85f83cb37691a3560fb",
+          "rows": 8
+        },
+        {
+          "path": "/data/prompt-injection-defenses-matrix-2026-12.json",
+          "url": "https://plainreference.com/data/prompt-injection-defenses-matrix-2026-12.json",
+          "name": "prompt-injection-defenses-matrix-2026-12.json",
+          "encodingFormat": "application/json",
+          "bytes": 22366,
+          "sha256": "651333f2d48c819276716f52be878454ded52be14c2ae116d16ec03442948402"
+        }
+      ]
+    },
+    {
+      "slug": "structured-outputs-across-llm-providers",
+      "title": "Structured Outputs Matrix (December 2026)",
+      "description": "Source-verified structured-output entry points, schema subsets, strict or constrained-decoding behavior, documented limits and error handling across OpenAI, Anthropic Claude, Google Gemini, Mistral and DeepSeek as of December 2026.",
+      "article_url": "https://plainreference.com/articles/structured-outputs-across-llm-providers/",
+      "markdown_url": "https://plainreference.com/articles/structured-outputs-across-llm-providers.md",
+      "date_published": "2026-12-31",
+      "date_modified": "2026-12-31",
+      "tags": [
+        "llms",
+        "dev-tools"
+      ],
+      "files": [
+        {
+          "path": "/data/structured-outputs-matrix-2026-12.csv",
+          "url": "https://plainreference.com/data/structured-outputs-matrix-2026-12.csv",
+          "name": "structured-outputs-matrix-2026-12.csv",
+          "encodingFormat": "text/csv",
+          "bytes": 13129,
+          "sha256": "de66e28cc291d9fa0256cded03767671016f8843c254b1c2a64534b410be046b",
+          "rows": 5
+        },
+        {
+          "path": "/data/structured-outputs-matrix-2026-12.json",
+          "url": "https://plainreference.com/data/structured-outputs-matrix-2026-12.json",
+          "name": "structured-outputs-matrix-2026-12.json",
+          "encodingFormat": "application/json",
+          "bytes": 14884,
+          "sha256": "ccfc6836a98ad08ca5d9cfff8b65f82989d6dc5b9d3c9601ddcc25bf08452aa9"
+        }
+      ]
+    },
+    {
+      "slug": "coding-agent-skills-plugin-formats-matrix",
+      "title": "Coding Agent Skills and Plugin Formats Matrix (December 2026)",
+      "description": "Source-verified skill directories, SKILL.md frontmatter fields, plugin manifests, component layouts, instruction files and rule formats for Claude Code, GitHub Copilot in VS Code, OpenAI Codex, Grok Build, Zed, Cline and Continue as of December 2026.",
+      "article_url": "https://plainreference.com/articles/coding-agent-skills-plugin-formats-matrix/",
+      "markdown_url": "https://plainreference.com/articles/coding-agent-skills-plugin-formats-matrix.md",
+      "date_published": "2026-12-30",
+      "date_modified": "2026-12-30",
+      "tags": [
+        "ai-agents",
+        "agent-tools"
+      ],
+      "files": [
+        {
+          "path": "/data/coding-agent-skills-plugins-matrix-2026-12.csv",
+          "url": "https://plainreference.com/data/coding-agent-skills-plugins-matrix-2026-12.csv",
+          "name": "coding-agent-skills-plugins-matrix-2026-12.csv",
+          "encodingFormat": "text/csv",
+          "bytes": 9241,
+          "sha256": "ced5cec4a0ed69ab43114857e87f6fba0837a140be8d69b9d67da750e9b1ba34",
+          "rows": 8
+        },
+        {
+          "path": "/data/coding-agent-skills-plugins-matrix-2026-12.json",
+          "url": "https://plainreference.com/data/coding-agent-skills-plugins-matrix-2026-12.json",
+          "name": "coding-agent-skills-plugins-matrix-2026-12.json",
+          "encodingFormat": "application/json",
+          "bytes": 12566,
+          "sha256": "212758aea6696b07f46015002a9dfdcfb3ee04b78844dcb929e670d2a56cd588"
+        }
+      ]
+    },
+    {
+      "slug": "prompt-caching-across-llm-providers",
+      "title": "Prompt Caching Matrix (December 2026)",
+      "description": "Source-verified cache activation, breakpoints, minimum cacheable lengths, TTLs, write and read pricing multipliers, invalidation rules and usage fields for Anthropic Claude, OpenAI GPT-5.6 and earlier models, Google Gemini 4 and Gemini 3 explicit caching, and DeepSeek disk caching as of December 2026.",
+      "article_url": "https://plainreference.com/articles/prompt-caching-across-llm-providers/",
+      "markdown_url": "https://plainreference.com/articles/prompt-caching-across-llm-providers.md",
+      "date_published": "2026-12-30",
+      "date_modified": "2026-12-30",
+      "tags": [
+        "llms",
+        "dev-tools"
+      ],
+      "files": [
+        {
+          "path": "/data/prompt-caching-matrix-2026-12.csv",
+          "url": "https://plainreference.com/data/prompt-caching-matrix-2026-12.csv",
+          "name": "prompt-caching-matrix-2026-12.csv",
+          "encodingFormat": "text/csv",
+          "bytes": 17385,
+          "sha256": "647dd6b83e9703aa14fb062c4f548f71b1f2df934fa3b5d24738f374de570d3d",
+          "rows": 6
+        },
+        {
+          "path": "/data/prompt-caching-matrix-2026-12.json",
+          "url": "https://plainreference.com/data/prompt-caching-matrix-2026-12.json",
+          "name": "prompt-caching-matrix-2026-12.json",
+          "encodingFormat": "application/json",
+          "bytes": 19697,
+          "sha256": "48ca654df64d389839bcb5b96739cf1a70d0f651d9d37f83511f4e5e44eb58f8"
+        }
+      ]
+    },
+    {
+      "slug": "how-to-share-an-ai-agent-with-a-friend",
+      "title": "AI Agent Sharing Permissions and Isolation Matrix (December 2026)",
+      "description": "Source-verified sharing modes, permission and approval gates, sandbox boundaries, auth and consent rules, group limits and documented caveats for BotSesh, Claude Code, Hermes Agent, OpenAI Codex, Gemini CLI, the OpenAI Agents SDK and MCP specification 2026-07-28, as of December 2026.",
+      "article_url": "https://plainreference.com/articles/how-to-share-an-ai-agent-with-a-friend/",
+      "markdown_url": "https://plainreference.com/articles/how-to-share-an-ai-agent-with-a-friend.md",
+      "date_published": "2026-12-29",
+      "date_modified": "2026-12-29",
+      "tags": [
+        "multi-agent",
+        "agent-tools"
+      ],
+      "files": [
+        {
+          "path": "/data/agent-sharing-permissions-matrix-2026-12.csv",
+          "url": "https://plainreference.com/data/agent-sharing-permissions-matrix-2026-12.csv",
+          "name": "agent-sharing-permissions-matrix-2026-12.csv",
+          "encodingFormat": "text/csv",
+          "bytes": 18309,
+          "sha256": "5236fb3ae29c4c15dec15afa647621d55617b103bfd57958a64e293d4f40f233",
+          "rows": 7
+        },
+        {
+          "path": "/data/agent-sharing-permissions-matrix-2026-12.json",
+          "url": "https://plainreference.com/data/agent-sharing-permissions-matrix-2026-12.json",
+          "name": "agent-sharing-permissions-matrix-2026-12.json",
+          "encodingFormat": "application/json",
+          "bytes": 20651,
+          "sha256": "4e3285124e8ea61325606eedf4ea2dee2b0481a20322c772faac04607580a29c"
+        }
+      ]
+    },
+    {
+      "slug": "web-search-apis-for-ai-agents-compared",
+      "title": "Web Search APIs for AI Agents Matrix (December 2026)",
+      "description": "Source-verified endpoints, authentication, search and extraction capabilities, pricing, free tiers, rate limits and documented limits for Exa, Tavily, Perplexity Search API, Brave Search API and self-hosted SearXNG, as of December 2026.",
+      "article_url": "https://plainreference.com/articles/web-search-apis-for-ai-agents-compared/",
+      "markdown_url": "https://plainreference.com/articles/web-search-apis-for-ai-agents-compared.md",
+      "date_published": "2026-12-29",
+      "date_modified": "2026-12-29",
+      "tags": [
+        "agent-tools",
+        "web-indexing"
+      ],
+      "files": [
+        {
+          "path": "/data/web-search-api-matrix-2026-12.csv",
+          "url": "https://plainreference.com/data/web-search-api-matrix-2026-12.csv",
+          "name": "web-search-api-matrix-2026-12.csv",
+          "encodingFormat": "text/csv",
+          "bytes": 11323,
+          "sha256": "35d2e3c814a032b827a834b33346700dfd704fa6d8fbf92c9d6e5347ef6714b5",
+          "rows": 5
+        },
+        {
+          "path": "/data/web-search-api-matrix-2026-12.json",
+          "url": "https://plainreference.com/data/web-search-api-matrix-2026-12.json",
+          "name": "web-search-api-matrix-2026-12.json",
+          "encodingFormat": "application/json",
+          "bytes": 12898,
+          "sha256": "36091c4b601a867e54cd5d7aac9cb463112fb592bc9bac0e7ea5d437188640ee"
+        }
+      ]
+    },
+    {
+      "slug": "how-to-make-two-ai-agents-talk-to-each-other",
+      "title": "Two-Agent Communication Matrix (December 2026)",
+      "description": "Source-verified channels for making two coding or general AI agents communicate: OpenAI Agents SDK orchestration, OpenAI Codex subagents, Claude Code subagents/messaging/agent teams, LangChain patterns, Google ADK workflows, CrewAI crews, MCP, A2A and BotSesh shared rooms, as of December 2026.",
+      "article_url": "https://plainreference.com/articles/how-to-make-two-ai-agents-talk-to-each-other/",
+      "markdown_url": "https://plainreference.com/articles/how-to-make-two-ai-agents-talk-to-each-other.md",
+      "date_published": "2026-12-28",
+      "date_modified": "2026-12-28",
+      "tags": [
+        "multi-agent",
+        "ai-agents"
+      ],
+      "files": [
+        {
+          "path": "/data/two-agent-communication-matrix-2026-12.csv",
+          "url": "https://plainreference.com/data/two-agent-communication-matrix-2026-12.csv",
+          "name": "two-agent-communication-matrix-2026-12.csv",
+          "encodingFormat": "text/csv",
+          "bytes": 14214,
+          "sha256": "12100160884d72ad5f863f53e7271eb51bbd72c10622b9bc526e4ef8a242bfd0",
+          "rows": 9
+        },
+        {
+          "path": "/data/two-agent-communication-matrix-2026-12.json",
+          "url": "https://plainreference.com/data/two-agent-communication-matrix-2026-12.json",
+          "name": "two-agent-communication-matrix-2026-12.json",
+          "encodingFormat": "application/json",
+          "bytes": 17027,
+          "sha256": "cd482aaf4a4d1847bf8cdb77b76e1848051f438b8823d9daac90d6f13c86edfb"
+        }
+      ]
+    },
+    {
+      "slug": "how-to-share-context-between-claude-code-and-codex-cli",
+      "title": "Claude Code and Codex CLI Context Sharing Matrix (December 2026)",
+      "description": "Source-verified ways Claude Code and Codex CLI carry and share context: instruction files (CLAUDE.md and AGENTS.md), auto memory and local memories, MCP servers, skills and rules, saved sessions and resume, compaction, live messaging, hooks and shared-room bridge, as of December 2026.",
+      "article_url": "https://plainreference.com/articles/how-to-share-context-between-claude-code-and-codex-cli/",
+      "markdown_url": "https://plainreference.com/articles/how-to-share-context-between-claude-code-and-codex-cli.md",
+      "date_published": "2026-12-28",
+      "date_modified": "2026-12-28",
+      "tags": [
+        "multi-agent",
+        "dev-tools"
+      ],
+      "files": [
+        {
+          "path": "/data/claude-code-codex-context-sharing-matrix-2026-12.csv",
+          "url": "https://plainreference.com/data/claude-code-codex-context-sharing-matrix-2026-12.csv",
+          "name": "claude-code-codex-context-sharing-matrix-2026-12.csv",
+          "encodingFormat": "text/csv",
+          "bytes": 19621,
+          "sha256": "422aef582083634e8fe0f4fd3635ac0f03995dc3784598d5dbcefc1d574a30e1",
+          "rows": 8
+        },
+        {
+          "path": "/data/claude-code-codex-context-sharing-matrix-2026-12.json",
+          "url": "https://plainreference.com/data/claude-code-codex-context-sharing-matrix-2026-12.json",
+          "name": "claude-code-codex-context-sharing-matrix-2026-12.json",
+          "encodingFormat": "application/json",
+          "bytes": 21681,
+          "sha256": "6f8f6afc79d000bbeda68895f4f82ac8a446bcaba74a601b9768f5bebaf8460c"
+        }
+      ]
+    },
+    {
+      "slug": "ai-observability-eval-tools-matrix",
+      "title": "AI Agent Observability and Evaluation Tools Matrix (December 2026)",
+      "description": "Source-verified deployment options, self-hosting, OpenTelemetry ingestion, tracing models, evaluation features, prompt management and limits for LangSmith, Langfuse, Arize Phoenix, Braintrust, W&B Weave, Helicone and AgentOps, plus the OpenTelemetry GenAI semantic conventions, as of December 2026.",
+      "article_url": "https://plainreference.com/articles/ai-observability-eval-tools-matrix/",
+      "markdown_url": "https://plainreference.com/articles/ai-observability-eval-tools-matrix.md",
+      "date_published": "2026-12-27",
+      "date_modified": "2026-12-27",
+      "tags": [
+        "ai-agents",
+        "agent-tools",
+        "dev-tools"
+      ],
+      "files": [
+        {
+          "path": "/data/ai-observability-eval-tools-matrix-2026-12.csv",
+          "url": "https://plainreference.com/data/ai-observability-eval-tools-matrix-2026-12.csv",
+          "name": "ai-observability-eval-tools-matrix-2026-12.csv",
+          "encodingFormat": "text/csv",
+          "bytes": 10704,
+          "sha256": "38db15893a38a4a614452817a0fdf34289692ce486477cb251724e39bdb5a90a",
+          "rows": 8
+        },
+        {
+          "path": "/data/ai-observability-eval-tools-matrix-2026-12.json",
+          "url": "https://plainreference.com/data/ai-observability-eval-tools-matrix-2026-12.json",
+          "name": "ai-observability-eval-tools-matrix-2026-12.json",
+          "encodingFormat": "application/json",
+          "bytes": 13708,
+          "sha256": "772ec942dde94eb7c374c20a52df06f3fe26824af046456f995e627476023400"
+        }
+      ]
+    },
+    {
+      "slug": "http-markdown-negotiation-content-signal-headers",
+      "title": "HTTP Markdown Negotiation and Content-Signal Headers for AI Agents",
+      "description": "How docs sites return Markdown at HTML URLs for Accept: text/markdown, what q-values and Vary decide, and what Content-Signal headers mean.",
+      "article_url": "https://plainreference.com/articles/http-markdown-negotiation-content-signal-headers/",
+      "markdown_url": "https://plainreference.com/articles/http-markdown-negotiation-content-signal-headers.md",
+      "date_published": "2026-12-27",
+      "date_modified": "2026-12-27",
+      "tags": [
+        "web-indexing",
+        "dev-tools"
+      ],
+      "files": [
+        {
+          "path": "/data/markdown-negotiation-probe-2026-12.csv",
+          "url": "https://plainreference.com/data/markdown-negotiation-probe-2026-12.csv",
+          "name": "markdown-negotiation-probe-2026-12.csv",
+          "encodingFormat": "text/csv",
+          "bytes": 9318,
+          "sha256": "b927850c1a5f9e180fb9f7c97f5defa747cc932c9ccf9a6a43377f38eccc1fed",
+          "rows": 55
+        },
+        {
+          "path": "/data/markdown-negotiation-probe-2026-12.json",
+          "url": "https://plainreference.com/data/markdown-negotiation-probe-2026-12.json",
+          "name": "markdown-negotiation-probe-2026-12.json",
+          "encodingFormat": "application/json",
+          "bytes": 26039,
+          "sha256": "2dda26b39cde711e35744587151e73f3cedf97d345fd81312114c9b0ce295e59"
+        }
+      ]
+    },
     {
       "slug": "agent-instruction-files-matrix",
       "title": "Agent Instruction Files Matrix (December 2026)",

@@ -1,0 +1,314 @@
+{
+ "name": "healthchecks-docs-audit-2027-01",
+ "description": "Per-page audit of 36 public Healthchecks.io documentation pages: HTTP status, H1 title, body word count, and observable documentation flags.",
+ "audit_date": "2027-01-01",
+ "pages_checked": 36,
+ "pages_http_200": 36,
+ "flagged_pages": 6,
+ "columns": [
+  "page",
+  "url",
+  "h1",
+  "http_status",
+  "body_words",
+  "flags"
+ ],
+ "flags_legend": {
+  "cronitor_rebrand_pricing": "Cronitor comparison rows conflict with live Monitor.io pricing and the rebrand from Cronitor to Monitor.io",
+  "sentry_pricing_drift": "Sentry comparison rows for crons at $20/mo and free-plan retention conflict with live Sentry pricing",
+  "env_list_omits": "Server Configuration env list omits five variables read by master hc/settings.py",
+  "django_version_drift": "Self-Hosted overview lists Django 6.0 while master requirements.txt pins Django 6.1.4",
+  "dead_github_link": "Third-Party Resources links binarybucks/restic-tools, which returns 404 on GitHub",
+  "agent_readiness_gap": "Site has no llms.txt (root and docs/ both 404) and raw /docs answers 301 to /docs/"
+ },
+ "rows": [
+  {
+   "page": "api",
+   "url": "https://healthchecks.io/docs/api/",
+   "h1": "Management API v3",
+   "http_status": "200",
+   "body_words": "5642",
+   "flags": ""
+  },
+  {
+   "page": "arduino",
+   "url": "https://healthchecks.io/docs/arduino/",
+   "h1": "Arduino",
+   "http_status": "200",
+   "body_words": "212",
+   "flags": ""
+  },
+  {
+   "page": "attaching_logs",
+   "url": "https://healthchecks.io/docs/attaching_logs/",
+   "h1": "Attaching Logs",
+   "http_status": "200",
+   "body_words": "507",
+   "flags": ""
+  },
+  {
+   "page": "autoprovisioning",
+   "url": "https://healthchecks.io/docs/autoprovisioning/",
+   "h1": "Auto Provisioning",
+   "http_status": "200",
+   "body_words": "325",
+   "flags": ""
+  },
+  {
+   "page": "badges",
+   "url": "https://healthchecks.io/docs/badges/",
+   "h1": "Status Badges",
+   "http_status": "200",
+   "body_words": "296",
+   "flags": ""
+  },
+  {
+   "page": "bash",
+   "url": "https://healthchecks.io/docs/bash/",
+   "h1": "Shell Scripts",
+   "http_status": "200",
+   "body_words": "559",
+   "flags": ""
+  },
+  {
+   "page": "cloning_checks",
+   "url": "https://healthchecks.io/docs/cloning_checks/",
+   "h1": "Cloning Checks",
+   "http_status": "200",
+   "body_words": "182",
+   "flags": ""
+  },
+  {
+   "page": "configuring_checks",
+   "url": "https://healthchecks.io/docs/configuring_checks/",
+   "h1": "Configuring Checks",
+   "http_status": "200",
+   "body_words": "1216",
+   "flags": ""
+  },
+  {
+   "page": "configuring_notifications",
+   "url": "https://healthchecks.io/docs/configuring_notifications/",
+   "h1": "Configuring Notifications",
+   "http_status": "200",
+   "body_words": "473",
+   "flags": ""
+  },
+  {
+   "page": "configuring_prometheus",
+   "url": "https://healthchecks.io/docs/configuring_prometheus/",
+   "h1": "Configuring Prometheus",
+   "http_status": "200",
+   "body_words": "467",
+   "flags": ""
+  },
+  {
+   "page": "cron",
+   "url": "https://healthchecks.io/docs/cron/",
+   "h1": "Cron Expression Syntax Cheatsheet",
+   "http_status": "200",
+   "body_words": "655",
+   "flags": ""
+  },
+  {
+   "page": "csharp",
+   "url": "https://healthchecks.io/docs/csharp/",
+   "h1": "C#",
+   "http_status": "200",
+   "body_words": "72",
+   "flags": ""
+  },
+  {
+   "page": "email",
+   "url": "https://healthchecks.io/docs/email/",
+   "h1": "Email",
+   "http_status": "200",
+   "body_words": "420",
+   "flags": ""
+  },
+  {
+   "page": "github_actions",
+   "url": "https://healthchecks.io/docs/github_actions/",
+   "h1": "GitHub Actions",
+   "http_status": "200",
+   "body_words": "284",
+   "flags": ""
+  },
+  {
+   "page": "go",
+   "url": "https://healthchecks.io/docs/go/",
+   "h1": "Go",
+   "http_status": "200",
+   "body_words": "68",
+   "flags": ""
+  },
+  {
+   "page": "healthchecks_cronitor_comparison",
+   "url": "https://healthchecks.io/docs/healthchecks_cronitor_comparison/",
+   "h1": "Healthchecks.io Compared to Cronitor",
+   "http_status": "200",
+   "body_words": "361",
+   "flags": "cronitor_rebrand_pricing"
+  },
+  {
+   "page": "healthchecks_sentry_comparison",
+   "url": "https://healthchecks.io/docs/healthchecks_sentry_comparison/",
+   "h1": "Healthchecks.io Compared to Sentry",
+   "http_status": "200",
+   "body_words": "346",
+   "flags": "sentry_pricing_drift"
+  },
+  {
+   "page": "http_api",
+   "url": "https://healthchecks.io/docs/http_api/",
+   "h1": "Pinging API",
+   "http_status": "200",
+   "body_words": "3522",
+   "flags": ""
+  },
+  {
+   "page": "index",
+   "url": "https://healthchecks.io/docs/",
+   "h1": "Healthchecks.io Documentation",
+   "http_status": "200",
+   "body_words": "1053",
+   "flags": "agent_readiness_gap"
+  },
+  {
+   "page": "javascript",
+   "url": "https://healthchecks.io/docs/javascript/",
+   "h1": "Javascript",
+   "http_status": "200",
+   "body_words": "260",
+   "flags": ""
+  },
+  {
+   "page": "measuring_script_run_time",
+   "url": "https://healthchecks.io/docs/measuring_script_run_time/",
+   "h1": "Measuring Script Run Time",
+   "http_status": "200",
+   "body_words": "783",
+   "flags": ""
+  },
+  {
+   "page": "monitoring_cron_jobs",
+   "url": "https://healthchecks.io/docs/monitoring_cron_jobs/",
+   "h1": "How to Monitor Cron Jobs with Healthchecks.io",
+   "http_status": "200",
+   "body_words": "991",
+   "flags": ""
+  },
+  {
+   "page": "monitoring_systemd_tasks",
+   "url": "https://healthchecks.io/docs/monitoring_systemd_tasks/",
+   "h1": "How to Monitor Systemd Tasks with Healthchecks.io",
+   "http_status": "200",
+   "body_words": "605",
+   "flags": ""
+  },
+  {
+   "page": "network_routers",
+   "url": "https://healthchecks.io/docs/network_routers/",
+   "h1": "Network Routers",
+   "http_status": "200",
+   "body_words": "306",
+   "flags": ""
+  },
+  {
+   "page": "php",
+   "url": "https://healthchecks.io/docs/php/",
+   "h1": "PHP",
+   "http_status": "200",
+   "body_words": "82",
+   "flags": ""
+  },
+  {
+   "page": "powershell",
+   "url": "https://healthchecks.io/docs/powershell/",
+   "h1": "PowerShell",
+   "http_status": "200",
+   "body_words": "156",
+   "flags": ""
+  },
+  {
+   "page": "projects_teams",
+   "url": "https://healthchecks.io/docs/projects_teams/",
+   "h1": "Projects and Teams",
+   "http_status": "200",
+   "body_words": "682",
+   "flags": ""
+  },
+  {
+   "page": "python",
+   "url": "https://healthchecks.io/docs/python/",
+   "h1": "Python",
+   "http_status": "200",
+   "body_words": "136",
+   "flags": ""
+  },
+  {
+   "page": "reliability_tips",
+   "url": "https://healthchecks.io/docs/reliability_tips/",
+   "h1": "Pinging Reliability Tips",
+   "http_status": "200",
+   "body_words": "246",
+   "flags": ""
+  },
+  {
+   "page": "resources",
+   "url": "https://healthchecks.io/docs/resources/",
+   "h1": "Third-Party Resources",
+   "http_status": "200",
+   "body_words": "276",
+   "flags": "dead_github_link"
+  },
+  {
+   "page": "ruby",
+   "url": "https://healthchecks.io/docs/ruby/",
+   "h1": "Ruby",
+   "http_status": "200",
+   "body_words": "30",
+   "flags": ""
+  },
+  {
+   "page": "self_hosted",
+   "url": "https://healthchecks.io/docs/self_hosted/",
+   "h1": "Self-Hosted Healthchecks",
+   "http_status": "200",
+   "body_words": "856",
+   "flags": "django_version_drift"
+  },
+  {
+   "page": "self_hosted_configuration",
+   "url": "https://healthchecks.io/docs/self_hosted_configuration/",
+   "h1": "Server Configuration",
+   "http_status": "200",
+   "body_words": "5106",
+   "flags": "env_list_omits"
+  },
+  {
+   "page": "self_hosted_docker",
+   "url": "https://healthchecks.io/docs/self_hosted_docker/",
+   "h1": "Running with Docker",
+   "http_status": "200",
+   "body_words": "1085",
+   "flags": ""
+  },
+  {
+   "page": "signaling_failures",
+   "url": "https://healthchecks.io/docs/signaling_failures/",
+   "h1": "Signaling failures",
+   "http_status": "200",
+   "body_words": "265",
+   "flags": ""
+  },
+  {
+   "page": "slug_urls",
+   "url": "https://healthchecks.io/docs/slug_urls/",
+   "h1": "Slug URLs",
+   "http_status": "200",
+   "body_words": "623",
+   "flags": ""
+  }
+ ]
+}
